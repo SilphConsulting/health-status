@@ -1,0 +1,83 @@
+{
+ "updated": 1796857192,
+ "gpu": {
+  "util": 0,
+  "vram_used": 874,
+  "vram_total": 12227,
+  "temp": 30
+ },
+ "ram": {
+  "pct": 6
+ },
+ "ollama_loaded": [],
+ "active_model": "claude-sonnet-5-5",
+ "usage_month": [
+  {
+   "model": "claude-sonnet-5-5",
+   "provider": "anthropic",
+   "calls": 257,
+   "input": 724,
+   "output": 118308,
+   "cache_read": 25838689,
+   "cache_write": 1084284,
+   "cost": 13.59
+  },
+  {
+   "model": "qwen36-moe-64k:latest",
+   "provider": "custom",
+   "calls": 1,
+   "input": 10534,
+   "output": 22,
+   "cache_read": 0,
+   "cache_write": 0,
+   "cost": 0
+  }
+ ],
+ "cloud_cost_month": 13.59,
+ "cloud_tokens_month": 27042005,
+ "budget_usd": 20.0,
+ "jobs_total": 7,
+ "jobs_done": 0,
+ "current": {
+  "n": 1,
+  "name": "Statute check (FL 456.47, NH RSA 329:1-d)",
+  "eta_min": 59
+ },
+ "headline": "Setting up. Build starts with the statute check.",
+ "blockers": [
+  "Firebase project not visible to CLI yet (building on local emulator)"
+ ],
+ "log": [
+  "Dec 9: GitHub, Google Cloud, boot task and update pause set up"
+ ],
+ "jobs": [
+  {
+   "name": "Statute check (FL 456.47, NH RSA 329:1-d)",
+   "status": "running"
+  },
+  {
+   "name": "M1: sign-in, roles, installable app shell",
+   "status": "todo"
+  },
+  {
+   "name": "M2: questionnaire + rules engine + tests",
+   "status": "todo"
+  },
+  {
+   "name": "M2: guided photo capture",
+   "status": "todo"
+  },
+  {
+   "name": "M3: physician review queue",
+   "status": "todo"
+  },
+  {
+   "name": "M3: AI summaries (fake data)",
+   "status": "todo"
+  },
+  {
+   "name": "Staging deploy + audit",
+   "status": "todo"
+  }
+ ]
+}

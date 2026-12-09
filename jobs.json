@@ -1,0 +1,41 @@
+{
+ "headline": "Setting up. Build starts with the statute check.",
+ "blockers": [
+  "Firebase project not visible to CLI yet (building on local emulator)"
+ ],
+ "jobs": [
+  {
+   "name": "Statute check (FL 456.47, NH RSA 329:1-d)",
+   "status": "running",
+   "started": 1796857147.7217069,
+   "est_minutes": 60
+  },
+  {
+   "name": "M1: sign-in, roles, installable app shell",
+   "status": "todo"
+  },
+  {
+   "name": "M2: questionnaire + rules engine + tests",
+   "status": "todo"
+  },
+  {
+   "name": "M2: guided photo capture",
+   "status": "todo"
+  },
+  {
+   "name": "M3: physician review queue",
+   "status": "todo"
+  },
+  {
+   "name": "M3: AI summaries (fake data)",
+   "status": "todo"
+  },
+  {
+   "name": "Staging deploy + audit",
+   "status": "todo"
+  }
+ ],
+ "log": [
+  "Dec 9: GitHub, Google Cloud, boot task and update pause set up"
+ ]
+}

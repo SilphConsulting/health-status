@@ -1,0 +1,45 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes"><meta name="theme-color" content="#0b1210">
+<title>Health PWA Build</title>
+<style>
+:root{--bg:#0b1210;--card:#131d1a;--line:#1f2e29;--ink:#e8f1ee;--mute:#7f9690;--g:#2fd6a3;--a:#f5b94a;--r:#ff6b6b}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(1200px 600px at 50% -200px,#12352c,var(--bg));color:var(--ink);font:15px/1.4 -apple-system,system-ui,sans-serif;padding:max(16px,env(safe-area-inset-top)) 16px 40px}
+main{max-width:560px;margin:0 auto}h1{font-size:20px;margin:6px 0 2px}.sub{color:var(--mute);font-size:13px;margin-bottom:14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px 16px;margin:10px 0}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}.grid .card{margin:0}
+.lbl{color:var(--mute);font-size:12px;text-transform:uppercase;letter-spacing:.06em}.big{font-size:28px;font-weight:700;margin:2px 0 8px}
+.bar{height:8px;border-radius:99px;background:#0b1512;overflow:hidden}.bar i{display:block;height:100%;border-radius:99px;background:var(--g);transition:width .6s}
+.pill{display:inline-block;padding:3px 10px;border-radius:99px;font-size:13px;background:#0b1512;border:1px solid var(--line)}
+.job{display:flex;gap:10px;align-items:center;padding:6px 0;border-bottom:1px solid var(--line);font-size:14px}.job:last-child{border:0}
+.dot{width:10px;height:10px;border-radius:50%;background:#2a3a35;flex:none}.done .dot{background:var(--g)}.running .dot{background:var(--a);box-shadow:0 0 8px var(--a)}
+.done{color:var(--mute)}.warn{color:var(--a)}ul{margin:6px 0 0;padding-left:18px;color:var(--mute);font-size:13px}
+</style></head><body><main>
+<h1>Health PWA build</h1><div class="sub" id="upd">loading…</div>
+<div class="card"><div class="lbl">Now</div><div class="big" id="head" style="font-size:18px;font-weight:600"></div>
+<div class="lbl">Job <span id="jn"></span></div><div id="jname" style="margin:2px 0 8px"></div>
+<div class="bar"><i id="jbar"></i></div><div class="sub" style="margin:6px 0 0" id="eta"></div></div>
+<div class="grid"><div class="card"><div class="lbl">GPU</div><div class="big" id="gpu"></div><div class="bar"><i id="gbar"></i></div><div class="sub" id="gsub" style="margin:6px 0 0"></div></div>
+<div class="card"><div class="lbl">RAM</div><div class="big" id="ram"></div><div class="bar"><i id="rbar"></i></div></div></div>
+<div class="card"><div class="lbl">Model</div><div style="margin:6px 0"><span class="pill" id="model"></span> <span class="pill" id="local"></span></div></div>
+<div class="card"><div class="lbl">Claude usage this month (estimate)</div><div class="big" id="cost"></div><div class="bar"><i id="cbar"></i></div><div class="sub" style="margin:6px 0 0" id="tok"></div></div>
+<div class="card"><div class="lbl">Jobs</div><div id="jobs"></div></div>
+<div class="card" id="bl"><div class="lbl">Needs you</div><ul id="blu"></ul></div>
+<div class="card"><div class="lbl">Recent</div><ul id="log"></ul></div>
+</main><script>
+const $=i=>document.getElementById(i),col=p=>p>85?'var(--r)':p>60?'var(--a)':'var(--g)';
+function bar(id,p){const e=$(id);e.style.width=Math.min(100,p)+'%';e.style.background=col(p)}
+async function go(){try{const d=await (await fetch('status.json?'+Date.now())).json();
+const age=Math.round((Date.now()/1000-d.updated)/60);$('upd').textContent='Updated '+(age<1?'just now':age+' min ago')+(age>15?' (stale: desktop may be offline)':'');
+$('head').textContent=d.headline;$('jn').textContent=d.current?d.current.n+' of '+d.jobs_total:d.jobs_done+' of '+d.jobs_total+' done';
+$('jname').textContent=d.current?d.current.name:'Idle';bar('jbar',100*d.jobs_done/d.jobs_total);$('jbar').style.background='var(--g)';
+$('eta').textContent=d.current&&d.current.eta_min!=null?'About '+d.current.eta_min+' min left on this job (estimate)':'';
+if(d.gpu){$('gpu').textContent=d.gpu.util+'%';bar('gbar',d.gpu.util);$('gsub').textContent=Math.round(100*d.gpu.vram_used/d.gpu.vram_total)+'% VRAM · '+d.gpu.temp+'°C'}
+$('ram').textContent=d.ram.pct+'%';bar('rbar',d.ram.pct);
+$('model').textContent=d.active_model?'Active: '+d.active_model:'Idle';$('local').textContent=d.ollama_loaded.length?'Local loaded: '+d.ollama_loaded[0]:'Local: not loaded';
+const pc=100*d.cloud_cost_month/d.budget_usd;$('cost').textContent='$'+d.cloud_cost_month.toFixed(2)+' / $'+d.budget_usd;bar('cbar',pc);
+$('tok').textContent=(d.cloud_tokens_month/1e6).toFixed(1)+'M tokens (mostly cached). Dollar figure is estimated from list prices, not your real plan meter.';
+$('jobs').innerHTML=d.jobs.map(j=>`<div class="job ${j.status}"><span class="dot"></span>${j.name}</div>`).join('');
+$('blu').innerHTML=d.blockers.length?d.blockers.map(b=>`<li class="warn">${b}</li>`).join(''):'<li>Nothing right now</li>';
+$('log').innerHTML=d.log.slice().reverse().map(l=>`<li>${l}</li>`).join('')}catch(e){$('upd').textContent='Could not load status'}}
+go();setInterval(go,60000)</script></body></html>

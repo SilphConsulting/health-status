@@ -49,7 +49,7 @@ const stale = ageMin > 15;
 
 const head = w.addStack();
 head.centerAlignContent();
-txt(head, "HEALTH PWA // BUILD", 11, ORANGE, true);
+txt(head, "HEALTH PWA-SILPH BUILD", 11, ORANGE, true);
 head.addSpacer();
 txt(head, stale ? "STALE " + ageMin + "m" : df.string(new Date(d.updated * 1000)), 10, stale ? RED : DIM, true);
 w.addSpacer(6);

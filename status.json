@@ -1,8 +1,8 @@
 {
- "updated": 1796857938,
+ "updated": 1796858298,
  "gpu": {
   "util": 0,
-  "vram_used": 879,
+  "vram_used": 948,
   "vram_total": 12227,
   "temp": 30
  },
@@ -10,7 +10,7 @@
   "pct": 7
  },
  "ollama_loaded": [],
- "active_model": "claude-sonnet-5-5",
+ "active_model": null,
  "usage_month": [
   {
    "model": "claude-sonnet-5-5",
@@ -41,7 +41,7 @@
  "current": {
   "n": 1,
   "name": "Statute check (FL 456.47, NH RSA 329:1-d)",
-  "eta_min": 47
+  "eta_min": 41
  },
  "headline": "Setting up. Build starts with the statute check.",
  "blockers": [

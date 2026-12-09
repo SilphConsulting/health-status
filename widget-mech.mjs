@@ -2,6 +2,7 @@ const STATUS_URL = "https://silphconsulting.github.io/health-status/status.json"
 const d = await new Request(STATUS_URL).loadJSON();
 const STEEL = "#9aa7b0", ORANGE = "#ff8a1f", LED = "#5dff8f", RED = "#ff4d3d", INK = "#e6ebee", DIM = "#5b6770", TRACK = "#262d33";
 function mono(sz, b) { return b ? Font.boldMonospacedSystemFont(sz) : Font.regularMonospacedSystemFont(sz); }
+function mul(a, b) { return a / (1 / b); }
 function lvl(p) { return p > 85 ? RED : (p > 60 ? ORANGE : LED); }
 const w = new ListWidget();
 const g = new LinearGradient();
@@ -25,7 +26,7 @@ function bar(p, wd, ht, c) {
   dc.setFillColor(new Color(TRACK));
   dc.fillRect(new Rect(0, 0, wd, ht));
   dc.setFillColor(new Color(c));
-  dc.fillRect(new Rect(0, 0, Math.max(0, Math.min(100, p)) / 100 * wd, ht));
+  dc.fillRect(new Rect(0, 0, mul(Math.max(0, Math.min(100, p)) / 100, wd), ht));
   return dc.getImage();
 }
 function segs(done, total, wd, ht) {
@@ -34,11 +35,11 @@ function segs(done, total, wd, ht) {
   dc.opaque = false;
   dc.respectScreenScale = true;
   const gap = 3;
-  const sw = (wd - gap * (total - 1)) / total;
+  const sw = (wd - mul(gap, total - 1)) / total;
   for (let i = 0; i < total; i++) {
     const c = i < done ? LED : (i == done ? ORANGE : TRACK);
     dc.setFillColor(new Color(c));
-    dc.fillRect(new Rect(i * (sw + gap), 0, sw, ht));
+    dc.fillRect(new Rect(mul(i, sw + gap), 0, sw, ht));
   }
   return dc.getImage();
 }
@@ -51,7 +52,7 @@ const head = w.addStack();
 head.centerAlignContent();
 txt(head, "HEALTH PWA-SILPH BUILD", 11, ORANGE, true);
 head.addSpacer();
-txt(head, stale ? "STALE " + ageMin + "m" : df.string(new Date(d.updated * 1000)), 10, stale ? RED : DIM, true);
+txt(head, stale ? "STALE " + ageMin + "m" : df.string(new Date(mul(d.updated, 1000))), 10, stale ? RED : DIM, true);
 w.addSpacer(6);
 
 const job = w.addStack();
@@ -71,9 +72,9 @@ w.addSpacer(9);
 
 const row = w.addStack();
 const gpuP = d.gpu ? d.gpu.util : 0;
-const claudeP = 100 * d.cloud_cost_month / d.budget_usd;
+const claudeP = mul(d.cloud_cost_month / d.budget_usd, 100);
 const cols = [
-  ["GPU", gpuP + "%", gpuP, d.gpu ? Math.round(100 * d.gpu.vram_used / d.gpu.vram_total) + "% VRAM" : ""],
+  ["GPU", gpuP + "%", gpuP, d.gpu ? Math.round(mul(d.gpu.vram_used / d.gpu.vram_total, 100)) + "% VRAM" : ""],
   ["RAM", d.ram.pct + "%", d.ram.pct, ""],
   ["CLAUDE", "$" + d.cloud_cost_month.toFixed(1), claudeP, "OF $" + d.budget_usd]
 ];
@@ -98,6 +99,6 @@ foot.addSpacer();
 if (d.blockers.length) txt(foot, "! " + d.blockers.length + " NEEDS YOU", 10, RED, true);
 else txt(foot, "ALL CLEAR", 10, LED, true);
 
-w.refreshAfterDate = new Date(Date.now() + 15 * 60000);
+w.refreshAfterDate = new Date(Date.now() + 900000);
 if (config.runsInWidget) Script.setWidget(w); else w.presentMedium();
 Script.complete();

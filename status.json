@@ -1,8 +1,8 @@
 {
- "updated": 1796873418,
+ "updated": 1796873554,
  "gpu": {
   "util": 0,
-  "vram_used": 911,
+  "vram_used": 915,
   "vram_total": 12227,
   "temp": 30
  },
@@ -10,17 +10,17 @@
   "pct": 7
  },
  "ollama_loaded": [],
- "active_model": null,
+ "active_model": "claude-sonnet-5-5",
  "usage_month": [
   {
    "model": "claude-sonnet-5-5",
    "provider": "anthropic",
-   "calls": 324,
-   "input": 900,
-   "output": 179838,
-   "cache_read": 37656360,
-   "cache_write": 1421651,
-   "cost": 19.33
+   "calls": 334,
+   "input": 922,
+   "output": 183546,
+   "cache_read": 39884442,
+   "cache_write": 1431970,
+   "cost": 20.09
   },
   {
    "model": "qwen36-moe-64k:latest",
@@ -33,41 +33,42 @@
    "cost": 0
   }
  ],
- "cloud_cost_month": 19.33,
- "cloud_tokens_month": 39258749,
+ "cloud_cost_month": 20.09,
+ "cloud_tokens_month": 41500880,
  "budget_usd": 20.0,
  "jobs_total": 7,
- "jobs_done": 0,
+ "jobs_done": 1,
  "current": {
-  "n": 1,
-  "name": "Statute check (FL/NH: 8 of ~12 statutes done)",
-  "eta_min": 0
+  "n": 2,
+  "name": "M1: sign-in, roles, installable app shell",
+  "eta_min": 120
  },
  "plan": {
   "weekly_pct": 10,
-  "session_pct": 11,
+  "session_pct": 12,
   "weekly_reset": "Mon 4:00 AM",
   "session_reset": "Wed 11:00 PM",
-  "as_of": "Dec 9 10:30 PM",
+  "as_of": "Dec 9 10:32 PM",
   "live": true
  },
- "headline": "Statute check: 12 findings so far. Finishing the last few, then milestone 1.",
+ "headline": "M1: Flutter web app scaffolded and compiling. Next: sign-in and roles on the emulator.",
  "blockers": [
   "Firebase project not visible to CLI yet (building on local emulator)"
  ],
  "log": [
   "Dec 9: GitHub, Google Cloud, boot task and update pause set up",
   "Dec 9: checked FL 456.47 and NH RSA 329:1-d against the spec, 7 findings",
-  "Dec 9: round 2 of statute check done: 12 findings total"
+  "Dec 9: round 2 of statute check done: 12 findings total",
+  "Dec 9: Flutter web scaffold builds (release). Statute check closed with findings file."
  ],
  "jobs": [
   {
-   "name": "Statute check (FL/NH: 8 of ~12 statutes done)",
-   "status": "running"
+   "name": "Statute check (12 findings; 4 small items open)",
+   "status": "done"
   },
   {
    "name": "M1: sign-in, roles, installable app shell",
-   "status": "todo"
+   "status": "running"
   },
   {
    "name": "M2: questionnaire + rules engine + tests",

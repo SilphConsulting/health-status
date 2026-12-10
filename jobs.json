@@ -1,18 +1,20 @@
 {
- "headline": "Statute check: 12 findings so far. Finishing the last few, then milestone 1.",
+ "headline": "M1: Flutter web app scaffolded and compiling. Next: sign-in and roles on the emulator.",
  "blockers": [
   "Firebase project not visible to CLI yet (building on local emulator)"
  ],
  "jobs": [
   {
-   "name": "Statute check (FL/NH: 8 of ~12 statutes done)",
-   "status": "running",
+   "name": "Statute check (12 findings; 4 small items open)",
+   "status": "done",
    "started": 1796863713.1920066,
    "est_minutes": 60
   },
   {
    "name": "M1: sign-in, roles, installable app shell",
-   "status": "todo"
+   "status": "running",
+   "started": 1796873554.5820422,
+   "est_minutes": 120
   },
   {
    "name": "M2: questionnaire + rules engine + tests",
@@ -38,7 +40,8 @@
  "log": [
   "Dec 9: GitHub, Google Cloud, boot task and update pause set up",
   "Dec 9: checked FL 456.47 and NH RSA 329:1-d against the spec, 7 findings",
-  "Dec 9: round 2 of statute check done: 12 findings total"
+  "Dec 9: round 2 of statute check done: 12 findings total",
+  "Dec 9: Flutter web scaffold builds (release). Statute check closed with findings file."
  ],
  "plan": {
   "weekly_pct": 10,

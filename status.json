@@ -1,5 +1,5 @@
 {
- "updated": 1796922378,
+ "updated": 1796922379,
  "gpu": {
   "util": 0,
   "vram_used": 1122,
@@ -47,15 +47,15 @@
   "as_of": "Dec 10 12:06 PM",
   "live": true
  },
- "headline": "Connected flow live on staging: patient to physician decision to patient result, plus admin home. 56 tests pass.",
+ "headline": "Age and home state now come from a (test) ID check. 60 tests pass. Staging updated.",
  "blockers": [],
  "log": [
-  "Dec 10: M5 follow-up core built: photo timeline; refill reminders and check-in schedule stay off until owners set intervals; any reported side effect goes to a physician; 53 app tests pass",
   "Dec 10: Re-verified everything: analyze clean, 53 app tests and 22 rules tests pass, repo clean. Only public deploy and Lighthouse remain, both held (no Linux Chrome libraries, no public deploy before counsel)",
   "Dec 10: Downloaded a Linux Chrome for Lighthouse but it lacks system libraries (libnspr4 etc.) and I have no root to install them; audit stays local-only, public deploy still deferred",
   "Dec 10: Private staging preview deployed (unlisted URL, noindex, expires in 30 days). Lighthouse on mobile settings: accessibility 100, best practices 81, performance 56 (Flutter web load time)",
   "Dec 10: Bruno tried staging: patient flow ends at 'physician will review', physician can only claim, admin is empty. Photos, summary, checkout and follow-up exist as tested modules but are not connected. Added job 10 to wire them together.",
-  "Dec 10: Wired end to end. Patient: questions, photos, consent, sandbox payment, status screen. Physician: visit page with plain-language flags, claim, approve or decline. Patient sees the decision. Admin home. Sign-in polish. 56 app tests pass (3 end-to-end)."
+  "Dec 10: Wired end to end. Patient: questions, photos, consent, sandbox payment, status screen. Physician: visit page with plain-language flags, claim, approve or decline. Patient sees the decision. Admin home. Sign-in polish. 56 app tests pass (3 end-to-end).",
+  "Dec 10: Intake now starts with an ID check (test IDs); age and home state come from it, current-state question kept. 60 app tests pass."
  ],
  "jobs": [
   {

@@ -1,13 +1,13 @@
 {
- "updated": 1796887391,
+ "updated": 1796887458,
  "gpu": {
   "util": 0,
-  "vram_used": 1003,
+  "vram_used": 1004,
   "vram_total": 12227,
   "temp": 31
  },
  "ram": {
-  "pct": 8
+  "pct": 7
  },
  "ollama_loaded": [],
  "active_model": "claude-sonnet-5-5",
@@ -15,12 +15,12 @@
   {
    "model": "claude-sonnet-5-5",
    "provider": "anthropic",
-   "calls": 450,
-   "input": 6171,
-   "output": 273509,
-   "cache_read": 58398412,
-   "cache_write": 1740433,
-   "cost": 28.17
+   "calls": 451,
+   "input": 6173,
+   "output": 273826,
+   "cache_read": 58434108,
+   "cache_write": 1740916,
+   "cost": 28.18
   },
   {
    "model": "qwen36-moe-64k:latest",
@@ -33,22 +33,22 @@
    "cost": 0
   }
  ],
- "cloud_cost_month": 28.17,
- "cloud_tokens_month": 60418525,
+ "cloud_cost_month": 28.18,
+ "cloud_tokens_month": 60455023,
  "budget_usd": 20.0,
  "jobs_total": 7,
  "jobs_done": 2,
  "current": {
   "n": 3,
   "name": "M2: questionnaire + rules engine + tests (engine done, questionnaire screens next)",
-  "eta_min": 72
+  "eta_min": 71
  },
  "plan": {
   "weekly_pct": 12,
   "session_pct": 12,
-  "weekly_reset": "Mon 3:59 AM",
-  "session_reset": "Thu 4:09 AM",
-  "as_of": "Dec 10 2:23 AM",
+  "weekly_reset": "Mon 4:00 AM",
+  "session_reset": "Thu 4:10 AM",
+  "as_of": "Dec 10 2:24 AM",
   "live": true
  },
  "headline": "M2: questionnaire model (eligibility, hair module, history, pregnancy) now feeds the draft rules engine; 28 app tests pass. Next: questionnaire screens.",

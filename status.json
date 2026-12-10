@@ -1,10 +1,10 @@
 {
- "updated": 1796908698,
+ "updated": 1796909058,
  "gpu": {
   "util": 0,
-  "vram_used": 11144,
+  "vram_used": 11149,
   "vram_total": 12227,
-  "temp": 30
+  "temp": 29
  },
  "ram": {
   "pct": 32
@@ -12,7 +12,7 @@
  "ollama_loaded": [
   "qwen36-moe-64k:latest"
  ],
- "active_model": "claude-sonnet-5-5",
+ "active_model": null,
  "usage_month": [
   {
    "model": "claude-sonnet-5-5",

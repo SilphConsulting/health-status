@@ -1,8 +1,8 @@
 {
- "updated": 1796923818,
+ "updated": 1796923855,
  "gpu": {
   "util": 0,
-  "vram_used": 1158,
+  "vram_used": 1160,
   "vram_total": 12227,
   "temp": 29
  },
@@ -15,12 +15,12 @@
   {
    "model": "claude-sonnet-5-5",
    "provider": "anthropic",
-   "calls": 729,
-   "input": 22971,
-   "output": 481748,
-   "cache_read": 89308306,
-   "cache_write": 2792179,
-   "cost": 44.56
+   "calls": 730,
+   "input": 22973,
+   "output": 482967,
+   "cache_read": 89620879,
+   "cache_write": 2795129,
+   "cost": 44.68
   },
   {
    "model": "qwen36-moe-64k:latest",
@@ -33,8 +33,8 @@
    "cost": 0
   }
  ],
- "cloud_cost_month": 44.56,
- "cloud_tokens_month": 92605204,
+ "cloud_cost_month": 44.68,
+ "cloud_tokens_month": 92921948,
  "budget_usd": 20.0,
  "jobs_total": 10,
  "jobs_done": 10,
@@ -47,15 +47,15 @@
   "as_of": "Dec 10 12:30 PM",
   "live": true
  },
- "headline": "Prescriptions built: combos, full Rx review, patient pharmacy list. 65 tests pass. Staging updated.",
+ "headline": "Quick SIG entry (1 PO QD) and 30/60/90-day quantity autofill added. 70 tests pass.",
  "blockers": [],
  "log": [
-  "Dec 10: Downloaded a Linux Chrome for Lighthouse but it lacks system libraries (libnspr4 etc.) and I have no root to install them; audit stays local-only, public deploy still deferred",
   "Dec 10: Private staging preview deployed (unlisted URL, noindex, expires in 30 days). Lighthouse on mobile settings: accessibility 100, best practices 81, performance 56 (Flutter web load time)",
   "Dec 10: Bruno tried staging: patient flow ends at 'physician will review', physician can only claim, admin is empty. Photos, summary, checkout and follow-up exist as tested modules but are not connected. Added job 10 to wire them together.",
   "Dec 10: Wired end to end. Patient: questions, photos, consent, sandbox payment, status screen. Physician: visit page with plain-language flags, claim, approve or decline. Patient sees the decision. Admin home. Sign-in polish. 56 app tests pass (3 end-to-end).",
   "Dec 10: Intake now starts with an ID check (test IDs); age and home state come from it, current-state question kept. 60 app tests pass.",
-  "Dec 10: Physician can prescribe combinations; review page shows patient name/DOB/address, prescriber license/NPI, pharmacy, SIG, quantity, days supply, refills. Patient sees the Rx, can change pharmacy, and the preference is saved. 65 app tests pass."
+  "Dec 10: Physician can prescribe combinations; review page shows patient name/DOB/address, prescriber license/NPI, pharmacy, SIG, quantity, days supply, refills. Patient sees the Rx, can change pharmacy, and the preference is saved. 65 app tests pass.",
+  "Dec 10: Physicians can type SIG abbreviations (1 PO QD, 1 PO BID, 1 ML TOP BID...) that expand to full directions; picking 30, 60 or 90 days fills the quantity from the SIG. 70 app tests pass."
  ],
  "jobs": [
   {

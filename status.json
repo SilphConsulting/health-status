@@ -1,26 +1,26 @@
 {
- "updated": 1796916618,
+ "updated": 1796916978,
  "gpu": {
   "util": 0,
-  "vram_used": 975,
+  "vram_used": 977,
   "vram_total": 12227,
   "temp": 29
  },
  "ram": {
-  "pct": 6
+  "pct": 7
  },
  "ollama_loaded": [],
- "active_model": null,
+ "active_model": "claude-sonnet-5-5",
  "usage_month": [
   {
    "model": "claude-sonnet-5-5",
    "provider": "anthropic",
-   "calls": 626,
-   "input": 18999,
-   "output": 363991,
-   "cache_read": 68745977,
-   "cache_write": 2311845,
-   "cost": 34.81
+   "calls": 642,
+   "input": 19041,
+   "output": 368614,
+   "cache_read": 71167039,
+   "cache_write": 2478068,
+   "cost": 36.23
   },
   {
    "model": "qwen36-moe-64k:latest",
@@ -33,18 +33,18 @@
    "cost": 0
   }
  ],
- "cloud_cost_month": 34.81,
- "cloud_tokens_month": 71440812,
+ "cloud_cost_month": 36.23,
+ "cloud_tokens_month": 74032762,
  "budget_usd": 20.0,
  "jobs_total": 9,
  "jobs_done": 8,
  "current": null,
  "plan": {
   "weekly_pct": 14,
-  "session_pct": 1,
+  "session_pct": 4,
   "weekly_reset": "Mon 4:00 AM",
   "session_reset": "Thu 3:00 PM",
-  "as_of": "Dec 10 10:30 AM",
+  "as_of": "Dec 10 10:36 AM",
   "live": true
  },
  "headline": "M5 follow-up core built, 53 app tests pass. Next: staging deploy + audit (Lighthouse needs Linux Chrome).",

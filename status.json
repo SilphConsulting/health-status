@@ -1,8 +1,8 @@
 {
- "updated": 1796929218,
+ "updated": 1796929579,
  "gpu": {
   "util": 0,
-  "vram_used": 1162,
+  "vram_used": 1166,
   "vram_total": 12227,
   "temp": 29
  },
@@ -42,9 +42,9 @@
  "plan": {
   "weekly_pct": 16,
   "session_pct": 23,
-  "weekly_reset": "Mon 4:00 AM",
-  "session_reset": "Thu 3:00 PM",
-  "as_of": "Dec 10 2:00 PM",
+  "weekly_reset": "Mon 3:59 AM",
+  "session_reset": "Thu 2:59 PM",
+  "as_of": "Dec 10 2:06 PM",
   "live": true
  },
  "headline": "Premium look added (ivory and ink, serif headings, minimal). 70 tests pass. Staging updated.",

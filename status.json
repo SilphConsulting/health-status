@@ -1,16 +1,16 @@
 {
- "updated": 1796887819,
+ "updated": 1796888178,
  "gpu": {
   "util": 0,
-  "vram_used": 1011,
+  "vram_used": 1013,
   "vram_total": 12227,
-  "temp": 31
+  "temp": 29
  },
  "ram": {
   "pct": 7
  },
  "ollama_loaded": [],
- "active_model": "claude-sonnet-5-5",
+ "active_model": null,
  "usage_month": [
   {
    "model": "claude-sonnet-5-5",
@@ -41,14 +41,14 @@
  "current": {
   "n": 3,
   "name": "M2: questionnaire + rules engine + tests (engine done, questionnaire screens next)",
-  "eta_min": 65
+  "eta_min": 59
  },
  "plan": {
   "weekly_pct": 12,
   "session_pct": 12,
-  "weekly_reset": "Mon 3:59 AM",
-  "session_reset": "Thu 4:09 AM",
-  "as_of": "Dec 10 2:30 AM",
+  "weekly_reset": "Mon 4:00 AM",
+  "session_reset": "Thu 4:10 AM",
+  "as_of": "Dec 10 2:36 AM",
   "live": true
  },
  "headline": "M2: questionnaire model (eligibility, hair module, history, pregnancy) now feeds the draft rules engine; 28 app tests pass. Next: questionnaire screens.",

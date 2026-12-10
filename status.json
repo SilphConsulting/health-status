@@ -1,10 +1,10 @@
 {
- "updated": 1796923855,
+ "updated": 1796924178,
  "gpu": {
-  "util": 0,
-  "vram_used": 1160,
+  "util": 3,
+  "vram_used": 1206,
   "vram_total": 12227,
-  "temp": 29
+  "temp": 31
  },
  "ram": {
   "pct": 7
@@ -15,12 +15,12 @@
   {
    "model": "claude-sonnet-5-5",
    "provider": "anthropic",
-   "calls": 730,
-   "input": 22973,
-   "output": 482967,
-   "cache_read": 89620879,
-   "cache_write": 2795129,
-   "cost": 44.68
+   "calls": 731,
+   "input": 22975,
+   "output": 483710,
+   "cache_read": 89936402,
+   "cache_write": 2796435,
+   "cost": 44.79
   },
   {
    "model": "qwen36-moe-64k:latest",
@@ -33,8 +33,8 @@
    "cost": 0
   }
  ],
- "cloud_cost_month": 44.68,
- "cloud_tokens_month": 92921948,
+ "cloud_cost_month": 44.79,
+ "cloud_tokens_month": 93239522,
  "budget_usd": 20.0,
  "jobs_total": 10,
  "jobs_done": 10,
@@ -44,7 +44,7 @@
   "session_pct": 19,
   "weekly_reset": "Mon 4:00 AM",
   "session_reset": "Thu 3:00 PM",
-  "as_of": "Dec 10 12:30 PM",
+  "as_of": "Dec 10 12:36 PM",
   "live": true
  },
  "headline": "Quick SIG entry (1 PO QD) and 30/60/90-day quantity autofill added. 70 tests pass.",

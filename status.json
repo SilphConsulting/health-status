@@ -1,8 +1,8 @@
 {
- "updated": 1796907258,
+ "updated": 1796907618,
  "gpu": {
   "util": 0,
-  "vram_used": 1180,
+  "vram_used": 1182,
   "vram_total": 12227,
   "temp": 29
  },
@@ -42,9 +42,9 @@
  "plan": {
   "weekly_pct": 13,
   "session_pct": 10,
-  "weekly_reset": "Mon 3:59 AM",
-  "session_reset": "Thu 9:39 AM",
-  "as_of": "Dec 10 7:54 AM",
+  "weekly_reset": "Mon 4:00 AM",
+  "session_reset": "Thu 9:40 AM",
+  "as_of": "Dec 10 8:00 AM",
   "live": true
  },
  "headline": "M4 fake checkout and prescribing interface built, 48 app tests pass. Next: M5 follow-up, Lighthouse.",

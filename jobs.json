@@ -1,11 +1,11 @@
 {
- "headline": "Setting up. Build starts with the statute check.",
+ "headline": "Statute check: FL 456.47 and NH 329:1-d done, 7 findings. Rest of the statutes next.",
  "blockers": [
   "Firebase project not visible to CLI yet (building on local emulator)"
  ],
  "jobs": [
   {
-   "name": "Statute check (FL 456.47, NH RSA 329:1-d)",
+   "name": "Statute check (FL/NH: 2 of ~12 statutes done)",
    "status": "running",
    "started": 1796863713.1920066,
    "est_minutes": 60
@@ -36,7 +36,8 @@
   }
  ],
  "log": [
-  "Dec 9: GitHub, Google Cloud, boot task and update pause set up"
+  "Dec 9: GitHub, Google Cloud, boot task and update pause set up",
+  "Dec 9: checked FL 456.47 and NH RSA 329:1-d against the spec, 7 findings"
  ],
  "plan": {
   "weekly_pct": 10,

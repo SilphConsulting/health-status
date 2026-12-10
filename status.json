@@ -1,13 +1,13 @@
 {
- "updated": 1796867298,
+ "updated": 1796867565,
  "gpu": {
   "util": 0,
-  "vram_used": 985,
+  "vram_used": 987,
   "vram_total": 12227,
   "temp": 30
  },
  "ram": {
-  "pct": 7
+  "pct": 6
  },
  "ollama_loaded": [],
  "active_model": "claude-sonnet-5-5",
@@ -15,12 +15,12 @@
   {
    "model": "claude-sonnet-5-5",
    "provider": "anthropic",
-   "calls": 305,
-   "input": 854,
-   "output": 161830,
-   "cache_read": 33688962,
-   "cache_write": 1360325,
-   "cost": 17.64
+   "calls": 308,
+   "input": 862,
+   "output": 165876,
+   "cache_read": 34246315,
+   "cache_write": 1375807,
+   "cost": 17.92
   },
   {
    "model": "qwen36-moe-64k:latest",
@@ -33,34 +33,35 @@
    "cost": 0
   }
  ],
- "cloud_cost_month": 17.64,
- "cloud_tokens_month": 35211971,
+ "cloud_cost_month": 17.92,
+ "cloud_tokens_month": 35788860,
  "budget_usd": 20.0,
  "jobs_total": 7,
  "jobs_done": 0,
  "current": {
   "n": 1,
-  "name": "Statute check (FL 456.47, NH RSA 329:1-d)",
+  "name": "Statute check (FL/NH: 2 of ~12 statutes done)",
   "eta_min": 0
  },
  "plan": {
   "weekly_pct": 10,
-  "session_pct": 8,
-  "weekly_reset": "Mon 4:00 AM",
-  "session_reset": "Wed 11:00 PM",
-  "as_of": "Dec 9 8:48 PM",
+  "session_pct": 9,
+  "weekly_reset": "Mon 3:59 AM",
+  "session_reset": "Wed 10:59 PM",
+  "as_of": "Dec 9 8:52 PM",
   "live": true
  },
- "headline": "Setting up. Build starts with the statute check.",
+ "headline": "Statute check: FL 456.47 and NH 329:1-d done, 7 findings. Rest of the statutes next.",
  "blockers": [
   "Firebase project not visible to CLI yet (building on local emulator)"
  ],
  "log": [
-  "Dec 9: GitHub, Google Cloud, boot task and update pause set up"
+  "Dec 9: GitHub, Google Cloud, boot task and update pause set up",
+  "Dec 9: checked FL 456.47 and NH RSA 329:1-d against the spec, 7 findings"
  ],
  "jobs": [
   {
-   "name": "Statute check (FL 456.47, NH RSA 329:1-d)",
+   "name": "Statute check (FL/NH: 2 of ~12 statutes done)",
    "status": "running"
   },
   {

@@ -1,8 +1,8 @@
 {
- "updated": 1796864778,
+ "updated": 1796865138,
  "gpu": {
   "util": 0,
-  "vram_used": 977,
+  "vram_used": 980,
   "vram_total": 12227,
   "temp": 30
  },
@@ -41,14 +41,14 @@
  "current": {
   "n": 1,
   "name": "Statute check (FL 456.47, NH RSA 329:1-d)",
-  "eta_min": 42
+  "eta_min": 36
  },
  "plan": {
   "weekly_pct": 10,
   "session_pct": 8,
   "weekly_reset": "Mon 4:00 AM",
   "session_reset": "Wed 11:00 PM",
-  "as_of": "Dec 9 8:06 PM",
+  "as_of": "Dec 9 8:12 PM",
   "live": true
  },
  "headline": "Setting up. Build starts with the statute check.",

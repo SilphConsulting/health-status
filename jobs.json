@@ -1,5 +1,5 @@
 {
- "headline": "M1: sign-in screen and role-based app shell built on fake accounts; all tests pass. Next: wire real Firebase Auth emulator, then M2.",
+ "headline": "M1: sign-in screen and role-based app shell built on fake accounts; all tests pass. Emulator sign-in wired. M1 done; next: M2 questionnaire and rules engine (DRAFT rules).",
  "blockers": [],
  "jobs": [
   {
@@ -10,7 +10,7 @@
   },
   {
    "name": "M1: sign-in, roles, installable app shell",
-   "status": "running",
+   "status": "done",
    "started": 1796873554.5820422,
    "est_minutes": 120
   },
@@ -42,7 +42,8 @@
   "Dec 9: Flutter web scaffold builds (release). Statute check closed with findings file.",
   "Dec 9: Firestore rules for patient/physician/admin roles, 15 emulator tests pass",
   "Dec 9: Firebase project linked (new project id ...-956fb); Windows pause set to Dec 24",
-  "Dec 9: App now has sign-in screen and role-based home (patient/physician/admin) on fake accounts; 2 app tests + 15 rules tests pass"
+  "Dec 9: App now has sign-in screen and role-based home (patient/physician/admin) on fake accounts; 2 app tests + 15 rules tests pass",
+  "Dec 10: App can now sign in against the local Firebase emulator (role read from the users record); build, analysis and all tests pass"
  ],
  "plan": {
   "weekly_pct": 10,

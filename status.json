@@ -1,8 +1,8 @@
 {
- "updated": 1796881698,
+ "updated": 1796881805,
  "gpu": {
   "util": 0,
-  "vram_used": 1194,
+  "vram_used": 1197,
   "vram_total": 12227,
   "temp": 29
  },
@@ -10,17 +10,17 @@
   "pct": 7
  },
  "ollama_loaded": [],
- "active_model": null,
+ "active_model": "claude-sonnet-5-5",
  "usage_month": [
   {
    "model": "claude-sonnet-5-5",
    "provider": "anthropic",
-   "calls": 416,
-   "input": 2375,
-   "output": 255164,
-   "cache_read": 57238295,
-   "cache_write": 1623302,
-   "cost": 27.09
+   "calls": 429,
+   "input": 3643,
+   "output": 260522,
+   "cache_read": 57612379,
+   "cache_write": 1663577,
+   "cost": 27.44
   },
   {
    "model": "qwen36-moe-64k:latest",
@@ -33,33 +33,29 @@
    "cost": 0
   }
  ],
- "cloud_cost_month": 27.09,
- "cloud_tokens_month": 59119136,
+ "cloud_cost_month": 27.44,
+ "cloud_tokens_month": 59540121,
  "budget_usd": 20.0,
  "jobs_total": 7,
- "jobs_done": 1,
- "current": {
-  "n": 2,
-  "name": "M1: sign-in, roles, installable app shell",
-  "eta_min": 0
- },
+ "jobs_done": 2,
+ "current": null,
  "plan": {
-  "weekly_pct": 11,
-  "session_pct": 8,
+  "weekly_pct": 12,
+  "session_pct": 9,
   "weekly_reset": "Mon 4:00 AM",
   "session_reset": "Thu 4:10 AM",
-  "as_of": "Dec 10 12:48 AM",
+  "as_of": "Dec 10 12:50 AM",
   "live": true
  },
- "headline": "M1: sign-in screen and role-based app shell built on fake accounts; all tests pass. Next: wire real Firebase Auth emulator, then M2.",
+ "headline": "M1: sign-in screen and role-based app shell built on fake accounts; all tests pass. Emulator sign-in wired. M1 done; next: M2 questionnaire and rules engine (DRAFT rules).",
  "blockers": [],
  "log": [
-  "Dec 9: checked FL 456.47 and NH RSA 329:1-d against the spec, 7 findings",
   "Dec 9: round 2 of statute check done: 12 findings total",
   "Dec 9: Flutter web scaffold builds (release). Statute check closed with findings file.",
   "Dec 9: Firestore rules for patient/physician/admin roles, 15 emulator tests pass",
   "Dec 9: Firebase project linked (new project id ...-956fb); Windows pause set to Dec 24",
-  "Dec 9: App now has sign-in screen and role-based home (patient/physician/admin) on fake accounts; 2 app tests + 15 rules tests pass"
+  "Dec 9: App now has sign-in screen and role-based home (patient/physician/admin) on fake accounts; 2 app tests + 15 rules tests pass",
+  "Dec 10: App can now sign in against the local Firebase emulator (role read from the users record); build, analysis and all tests pass"
  ],
  "jobs": [
   {
@@ -68,7 +64,7 @@
   },
   {
    "name": "M1: sign-in, roles, installable app shell",
-   "status": "running"
+   "status": "done"
   },
   {
    "name": "M2: questionnaire + rules engine + tests",

@@ -1,10 +1,10 @@
 {
- "updated": 1796879179,
+ "updated": 1796879538,
  "gpu": {
-  "util": 1,
-  "vram_used": 1313,
+  "util": 5,
+  "vram_used": 1241,
   "vram_total": 12227,
-  "temp": 33
+  "temp": 34
  },
  "ram": {
   "pct": 7
@@ -15,12 +15,12 @@
   {
    "model": "claude-sonnet-5-5",
    "provider": "anthropic",
-   "calls": 411,
-   "input": 2357,
-   "output": 252752,
-   "cache_read": 55892857,
-   "cache_write": 1619553,
-   "cost": 26.64
+   "calls": 414,
+   "input": 2367,
+   "output": 254952,
+   "cache_read": 56697739,
+   "cache_write": 1621891,
+   "cost": 26.92
   },
   {
    "model": "qwen36-moe-64k:latest",
@@ -33,22 +33,22 @@
    "cost": 0
   }
  ],
- "cloud_cost_month": 26.64,
- "cloud_tokens_month": 57767519,
+ "cloud_cost_month": 26.92,
+ "cloud_tokens_month": 58576949,
  "budget_usd": 20.0,
  "jobs_total": 7,
  "jobs_done": 1,
  "current": {
   "n": 2,
   "name": "M1: sign-in, roles, installable app shell",
-  "eta_min": 26
+  "eta_min": 20
  },
  "plan": {
   "weekly_pct": 11,
   "session_pct": 8,
-  "weekly_reset": "Mon 3:59 AM",
-  "session_reset": "Thu 4:09 AM",
-  "as_of": "Dec 10 12:06 AM",
+  "weekly_reset": "Mon 4:00 AM",
+  "session_reset": "Thu 4:10 AM",
+  "as_of": "Dec 10 12:12 AM",
   "live": true
  },
  "headline": "M1: sign-in screen and role-based app shell built on fake accounts; all tests pass. Next: wire real Firebase Auth emulator, then M2.",

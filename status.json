@@ -1,8 +1,8 @@
 {
- "updated": 1796899338,
+ "updated": 1796899698,
  "gpu": {
   "util": 0,
-  "vram_used": 1103,
+  "vram_used": 1108,
   "vram_total": 12227,
   "temp": 29
  },
@@ -44,7 +44,7 @@
   "session_pct": 3,
   "weekly_reset": "Mon 4:00 AM",
   "session_reset": "Thu 9:40 AM",
-  "as_of": "Dec 10 5:42 AM",
+  "as_of": "Dec 10 5:48 AM",
   "live": true
  },
  "headline": "M3 AI summaries done on fake data; 42 app + 22 rules tests pass. Next: staging deploy + audit.",

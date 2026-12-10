@@ -1,8 +1,8 @@
 {
- "updated": 1796940738,
+ "updated": 1796941098,
  "gpu": {
   "util": 0,
-  "vram_used": 1101,
+  "vram_used": 1103,
   "vram_total": 12227,
   "temp": 29
  },
@@ -15,12 +15,12 @@
   {
    "model": "claude-sonnet-5-5",
    "provider": "anthropic",
-   "calls": 817,
-   "input": 30637,
-   "output": 516210,
-   "cache_read": 96963348,
-   "cache_write": 3092875,
-   "cost": 48.52
+   "calls": 820,
+   "input": 30647,
+   "output": 517904,
+   "cache_read": 97341894,
+   "cache_write": 3097704,
+   "cost": 48.68
   },
   {
    "model": "qwen36-moe-64k:latest",
@@ -33,8 +33,8 @@
    "cost": 0
   }
  ],
- "cloud_cost_month": 48.52,
- "cloud_tokens_month": 100603070,
+ "cloud_cost_month": 48.68,
+ "cloud_tokens_month": 100988149,
  "budget_usd": 20.0,
  "jobs_total": 10,
  "jobs_done": 10,
@@ -44,7 +44,7 @@
   "session_pct": 5,
   "weekly_reset": "Mon 4:00 AM",
   "session_reset": "Thu 8:00 PM",
-  "as_of": "Dec 10 5:12 PM",
+  "as_of": "Dec 10 5:18 PM",
   "live": true
  },
  "headline": "Premium look added (ivory and ink, serif headings, minimal). 70 tests pass. Staging updated.",

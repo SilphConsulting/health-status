@@ -1,8 +1,8 @@
 {
- "updated": 1796885298,
+ "updated": 1796885658,
  "gpu": {
   "util": 0,
-  "vram_used": 1011,
+  "vram_used": 1013,
   "vram_total": 12227,
   "temp": 29
  },
@@ -41,14 +41,14 @@
  "current": {
   "n": 3,
   "name": "M2: questionnaire + rules engine + tests (engine done, questionnaire screens next)",
-  "eta_min": 107
+  "eta_min": 101
  },
  "plan": {
   "weekly_pct": 12,
   "session_pct": 11,
   "weekly_reset": "Mon 4:00 AM",
   "session_reset": "Thu 4:10 AM",
-  "as_of": "Dec 10 1:48 AM",
+  "as_of": "Dec 10 1:54 AM",
   "live": true
  },
  "headline": "M1 done. M2 started: safety rules engine built from the spec table (DRAFT, awaiting physician sign-off) with 21 passing tests; next: questionnaire screens.",

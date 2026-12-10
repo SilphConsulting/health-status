@@ -1,8 +1,8 @@
 {
- "updated": 1796921298,
+ "updated": 1796921500,
  "gpu": {
   "util": 0,
-  "vram_used": 1096,
+  "vram_used": 1101,
   "vram_total": 12227,
   "temp": 29
  },
@@ -15,12 +15,12 @@
   {
    "model": "claude-sonnet-5-5",
    "provider": "anthropic",
-   "calls": 677,
-   "input": 21611,
-   "output": 388261,
-   "cache_read": 76580248,
-   "cache_write": 2591527,
-   "cost": 38.58
+   "calls": 685,
+   "input": 21627,
+   "output": 414604,
+   "cache_read": 78482071,
+   "cache_write": 2636339,
+   "cost": 39.71
   },
   {
    "model": "qwen36-moe-64k:latest",
@@ -33,29 +33,29 @@
    "cost": 0
   }
  ],
- "cloud_cost_month": 38.58,
- "cloud_tokens_month": 79581647,
+ "cloud_cost_month": 39.71,
+ "cloud_tokens_month": 81554641,
  "budget_usd": 20.0,
  "jobs_total": 10,
- "jobs_done": 9,
+ "jobs_done": 10,
  "current": null,
  "plan": {
-  "weekly_pct": 14,
-  "session_pct": 8,
+  "weekly_pct": 15,
+  "session_pct": 10,
   "weekly_reset": "Mon 4:00 AM",
   "session_reset": "Thu 3:00 PM",
-  "as_of": "Dec 10 11:48 AM",
+  "as_of": "Dec 10 11:51 AM",
   "live": true
  },
- "headline": "Modules built and tested, but not yet connected into one flow. Next: wiring patient to physician end to end.",
+ "headline": "Connected flow live on staging: patient to physician decision to patient result, plus admin home. 56 tests pass.",
  "blockers": [],
  "log": [
-  "Dec 10: Tried Lighthouse with the Windows Chrome from WSL; it cannot launch from there. Needs a Linux Chrome or a desktop-side task, retry later",
   "Dec 10: M5 follow-up core built: photo timeline; refill reminders and check-in schedule stay off until owners set intervals; any reported side effect goes to a physician; 53 app tests pass",
   "Dec 10: Re-verified everything: analyze clean, 53 app tests and 22 rules tests pass, repo clean. Only public deploy and Lighthouse remain, both held (no Linux Chrome libraries, no public deploy before counsel)",
   "Dec 10: Downloaded a Linux Chrome for Lighthouse but it lacks system libraries (libnspr4 etc.) and I have no root to install them; audit stays local-only, public deploy still deferred",
   "Dec 10: Private staging preview deployed (unlisted URL, noindex, expires in 30 days). Lighthouse on mobile settings: accessibility 100, best practices 81, performance 56 (Flutter web load time)",
-  "Dec 10: Bruno tried staging: patient flow ends at 'physician will review', physician can only claim, admin is empty. Photos, summary, checkout and follow-up exist as tested modules but are not connected. Added job 10 to wire them together."
+  "Dec 10: Bruno tried staging: patient flow ends at 'physician will review', physician can only claim, admin is empty. Photos, summary, checkout and follow-up exist as tested modules but are not connected. Added job 10 to wire them together.",
+  "Dec 10: Wired end to end. Patient: questions, photos, consent, sandbox payment, status screen. Physician: visit page with plain-language flags, claim, approve or decline. Patient sees the decision. Admin home. Sign-in polish. 56 app tests pass (3 end-to-end)."
  ],
  "jobs": [
   {
@@ -96,7 +96,7 @@
   },
   {
    "name": "Wire it end to end: patient flow, physician decision, admin home, UI polish",
-   "status": "todo"
+   "status": "done"
   }
  ]
 }

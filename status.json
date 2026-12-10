@@ -1,26 +1,26 @@
 {
- "updated": 1796889978,
+ "updated": 1796890225,
  "gpu": {
   "util": 0,
-  "vram_used": 1026,
+  "vram_used": 1027,
   "vram_total": 12227,
   "temp": 29
  },
  "ram": {
-  "pct": 7
+  "pct": 8
  },
  "ollama_loaded": [],
- "active_model": null,
+ "active_model": "claude-sonnet-5-5",
  "usage_month": [
   {
    "model": "claude-sonnet-5-5",
    "provider": "anthropic",
-   "calls": 451,
-   "input": 6173,
-   "output": 273826,
-   "cache_read": 58434108,
-   "cache_write": 1740916,
-   "cost": 28.18
+   "calls": 461,
+   "input": 7435,
+   "output": 281512,
+   "cache_read": 58677686,
+   "cache_write": 1779427,
+   "cost": 28.52
   },
   {
    "model": "qwen36-moe-64k:latest",
@@ -33,33 +33,29 @@
    "cost": 0
   }
  ],
- "cloud_cost_month": 28.18,
- "cloud_tokens_month": 60455023,
+ "cloud_cost_month": 28.52,
+ "cloud_tokens_month": 60746060,
  "budget_usd": 20.0,
  "jobs_total": 7,
- "jobs_done": 2,
- "current": {
-  "n": 3,
-  "name": "M2: questionnaire + rules engine + tests (engine done, questionnaire screens next)",
-  "eta_min": 29
- },
+ "jobs_done": 3,
+ "current": null,
  "plan": {
   "weekly_pct": 12,
-  "session_pct": 12,
+  "session_pct": 13,
   "weekly_reset": "Mon 4:00 AM",
   "session_reset": "Thu 4:10 AM",
-  "as_of": "Dec 10 3:06 AM",
+  "as_of": "Dec 10 3:10 AM",
   "live": true
  },
- "headline": "M2: questionnaire model (eligibility, hair module, history, pregnancy) now feeds the draft rules engine; 28 app tests pass. Next: questionnaire screens.",
+ "headline": "M2: patient intake questionnaire screens work end to end on the draft rules engine; 30 app tests pass. Next: guided photo capture.",
  "blockers": [],
  "log": [
-  "Dec 9: Firestore rules for patient/physician/admin roles, 15 emulator tests pass",
   "Dec 9: Firebase project linked (new project id ...-956fb); Windows pause set to Dec 24",
   "Dec 9: App now has sign-in screen and role-based home (patient/physician/admin) on fake accounts; 2 app tests + 15 rules tests pass",
   "Dec 10: App can now sign in against the local Firebase emulator (role read from the users record); build, analysis and all tests pass",
   "Dec 10: Safety rules engine written from the spec table (7 medications, red flags, eligibility stops), marked DRAFT pending Marcelo and Arty; 19 new tests, 21 app tests pass",
-  "Dec 10: Questionnaire model (age/state/sex, hair-loss module, history, pregnancy branch) maps answers to rule facts; 7 new tests, 28 total pass"
+  "Dec 10: Questionnaire model (age/state/sex, hair-loss module, history, pregnancy branch) maps answers to rule facts; 7 new tests, 28 total pass",
+  "Dec 10: Questionnaire screens built (one question at a time, neutral outcome message, no reason shown to patient); linked from patient home; 30 app tests pass"
  ],
  "jobs": [
   {
@@ -71,8 +67,8 @@
    "status": "done"
   },
   {
-   "name": "M2: questionnaire + rules engine + tests (engine done, questionnaire screens next)",
-   "status": "running"
+   "name": "M2: questionnaire + rules engine + tests",
+   "status": "done"
   },
   {
    "name": "M2: guided photo capture",

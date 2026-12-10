@@ -1,5 +1,5 @@
 {
- "headline": "M2: questionnaire model (eligibility, hair module, history, pregnancy) now feeds the draft rules engine; 28 app tests pass. Next: questionnaire screens.",
+ "headline": "M2: patient intake questionnaire screens work end to end on the draft rules engine; 30 app tests pass. Next: guided photo capture.",
  "blockers": [],
  "jobs": [
   {
@@ -15,14 +15,15 @@
    "est_minutes": 120
   },
   {
-   "name": "M2: questionnaire + rules engine + tests (engine done, questionnaire screens next)",
-   "status": "running",
+   "name": "M2: questionnaire + rules engine + tests",
+   "status": "done",
    "started": 1796884500,
    "est_minutes": 120
   },
   {
    "name": "M2: guided photo capture",
-   "status": "todo"
+   "status": "todo",
+   "est_minutes": 90
   },
   {
    "name": "M3: physician review queue",
@@ -47,7 +48,8 @@
   "Dec 9: App now has sign-in screen and role-based home (patient/physician/admin) on fake accounts; 2 app tests + 15 rules tests pass",
   "Dec 10: App can now sign in against the local Firebase emulator (role read from the users record); build, analysis and all tests pass",
   "Dec 10: Safety rules engine written from the spec table (7 medications, red flags, eligibility stops), marked DRAFT pending Marcelo and Arty; 19 new tests, 21 app tests pass",
-  "Dec 10: Questionnaire model (age/state/sex, hair-loss module, history, pregnancy branch) maps answers to rule facts; 7 new tests, 28 total pass"
+  "Dec 10: Questionnaire model (age/state/sex, hair-loss module, history, pregnancy branch) maps answers to rule facts; 7 new tests, 28 total pass",
+  "Dec 10: Questionnaire screens built (one question at a time, neutral outcome message, no reason shown to patient); linked from patient home; 30 app tests pass"
  ],
  "plan": {
   "weekly_pct": 10,

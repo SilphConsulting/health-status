@@ -1,13 +1,13 @@
 {
- "updated": 1796907978,
+ "updated": 1796908338,
  "gpu": {
-  "util": 29,
-  "vram_used": 11133,
+  "util": 61,
+  "vram_used": 11140,
   "vram_total": 12227,
   "temp": 45
  },
  "ram": {
-  "pct": 19
+  "pct": 33
  },
  "ollama_loaded": [
   "qwen36-moe-64k:latest"
@@ -17,26 +17,26 @@
   {
    "model": "claude-sonnet-5-5",
    "provider": "anthropic",
-   "calls": 585,
-   "input": 15181,
-   "output": 352206,
-   "cache_read": 67176450,
-   "cache_write": 2198912,
-   "cost": 33.73
+   "calls": 587,
+   "input": 15189,
+   "output": 352361,
+   "cache_read": 67473444,
+   "cache_write": 2199932,
+   "cost": 33.82
   },
   {
    "model": "qwen36-moe-64k:latest",
    "provider": "custom",
-   "calls": 8,
-   "input": 44997,
-   "output": 5006,
-   "cache_read": 24892,
+   "calls": 16,
+   "input": 156863,
+   "output": 16339,
+   "cache_read": 151579,
    "cache_write": 0,
    "cost": 0
   }
  ],
- "cloud_cost_month": 33.73,
- "cloud_tokens_month": 69742749,
+ "cloud_cost_month": 33.82,
+ "cloud_tokens_month": 70040926,
  "budget_usd": 20.0,
  "jobs_total": 8,
  "jobs_done": 7,
@@ -44,9 +44,9 @@
  "plan": {
   "weekly_pct": 13,
   "session_pct": 11,
-  "weekly_reset": "Mon 3:59 AM",
-  "session_reset": "Thu 9:39 AM",
-  "as_of": "Dec 10 8:06 AM",
+  "weekly_reset": "Mon 4:00 AM",
+  "session_reset": "Thu 9:40 AM",
+  "as_of": "Dec 10 8:12 AM",
   "live": true
  },
  "headline": "M4 fake checkout and prescribing interface built, 48 app tests pass. Next: M5 follow-up, Lighthouse.",

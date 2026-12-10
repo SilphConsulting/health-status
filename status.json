@@ -1,8 +1,8 @@
 {
- "updated": 1796909778,
+ "updated": 1796909827,
  "gpu": {
   "util": 0,
-  "vram_used": 11159,
+  "vram_used": 11130,
   "vram_total": 12227,
   "temp": 29
  },
@@ -12,17 +12,17 @@
  "ollama_loaded": [
   "qwen36-moe-64k:latest"
  ],
- "active_model": null,
+ "active_model": "claude-sonnet-5-5",
  "usage_month": [
   {
    "model": "claude-sonnet-5-5",
    "provider": "anthropic",
-   "calls": 590,
-   "input": 15199,
-   "output": 353350,
-   "cache_read": 67922652,
-   "cache_write": 2202983,
-   "cost": 33.98
+   "calls": 599,
+   "input": 16459,
+   "output": 357535,
+   "cache_read": 68145539,
+   "cache_write": 2236938,
+   "cost": 34.24
   },
   {
    "model": "qwen36-moe-64k:latest",
@@ -35,29 +35,29 @@
    "cost": 0
   }
  ],
- "cloud_cost_month": 33.98,
- "cloud_tokens_month": 70494184,
+ "cloud_cost_month": 34.24,
+ "cloud_tokens_month": 70756471,
  "budget_usd": 20.0,
- "jobs_total": 8,
- "jobs_done": 7,
+ "jobs_total": 9,
+ "jobs_done": 8,
  "current": null,
  "plan": {
-  "weekly_pct": 10,
-  "session_pct": 6,
-  "weekly_reset": "Mon 3:59 AM",
-  "as_of": "Dec 9 7:47 PM",
-  "live": false,
-  "err": "HTTPError: HTTP Error 429: Too Many Requests"
+  "weekly_pct": 13,
+  "session_pct": 12,
+  "weekly_reset": "Mon 4:00 AM",
+  "session_reset": "Thu 9:40 AM",
+  "as_of": "Dec 10 8:37 AM",
+  "live": true
  },
- "headline": "M4 fake checkout and prescribing interface built, 48 app tests pass. Next: M5 follow-up, Lighthouse.",
+ "headline": "M5 follow-up core built, 53 app tests pass. Next: staging deploy + audit (Lighthouse needs Linux Chrome).",
  "blockers": [],
  "log": [
-  "Dec 10: Guided photo capture built (hair front/top/crown, skin front/left/right, outline, retake, fake camera source for tests); 33 app tests pass",
   "Dec 10: Physician review queue built: visit rules limit doctors to their licensed states, claim and decide only; queue sorts urgent first then oldest; 22 rules tests and 37 app tests pass",
   "Dec 10: AI intake summary built on a fake model: flags copied from the rules engine only, prompt carries no flags, unsafe model text falls back to a plain template; 42 app tests pass",
   "Dec 10: Local audit done (analyze clean, 42 tests, release build, PWA manifest ok); Lighthouse needs Chrome, public deploy deferred",
   "Dec 10: M4 started vendor-neutral: consent and payment gate (unset price blocks checkout), receipts with no drug or condition names, physician-signature check, pharmacy-choice notice, all on fake vendors; 48 app tests pass",
-  "Dec 10: Tried Lighthouse with the Windows Chrome from WSL; it cannot launch from there. Needs a Linux Chrome or a desktop-side task, retry later"
+  "Dec 10: Tried Lighthouse with the Windows Chrome from WSL; it cannot launch from there. Needs a Linux Chrome or a desktop-side task, retry later",
+  "Dec 10: M5 follow-up core built: photo timeline; refill reminders and check-in schedule stay off until owners set intervals; any reported side effect goes to a physician; 53 app tests pass"
  ],
  "jobs": [
   {
@@ -86,6 +86,10 @@
   },
   {
    "name": "M4: checkout gate + e-prescribing interface (fake vendors)",
+   "status": "done"
+  },
+  {
+   "name": "M5: follow-up core (timeline, reminders, check-ins)",
    "status": "done"
   },
   {

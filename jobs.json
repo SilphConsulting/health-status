@@ -1,5 +1,5 @@
 {
- "headline": "M4 fake checkout and prescribing interface built, 48 app tests pass. Next: M5 follow-up, Lighthouse.",
+ "headline": "M5 follow-up core built, 53 app tests pass. Next: staging deploy + audit (Lighthouse needs Linux Chrome).",
  "blockers": [],
  "jobs": [
   {
@@ -45,6 +45,12 @@
    "est_minutes": 45
   },
   {
+   "name": "M5: follow-up core (timeline, reminders, check-ins)",
+   "status": "done",
+   "started": 1796909827.6296113,
+   "est_minutes": 30
+  },
+  {
    "name": "Staging deploy + audit",
    "status": "todo",
    "started": 1796901393.809871,
@@ -68,7 +74,8 @@
   "Dec 10: AI intake summary built on a fake model: flags copied from the rules engine only, prompt carries no flags, unsafe model text falls back to a plain template; 42 app tests pass",
   "Dec 10: Local audit done (analyze clean, 42 tests, release build, PWA manifest ok); Lighthouse needs Chrome, public deploy deferred",
   "Dec 10: M4 started vendor-neutral: consent and payment gate (unset price blocks checkout), receipts with no drug or condition names, physician-signature check, pharmacy-choice notice, all on fake vendors; 48 app tests pass",
-  "Dec 10: Tried Lighthouse with the Windows Chrome from WSL; it cannot launch from there. Needs a Linux Chrome or a desktop-side task, retry later"
+  "Dec 10: Tried Lighthouse with the Windows Chrome from WSL; it cannot launch from there. Needs a Linux Chrome or a desktop-side task, retry later",
+  "Dec 10: M5 follow-up core built: photo timeline; refill reminders and check-in schedule stay off until owners set intervals; any reported side effect goes to a physician; 53 app tests pass"
  ],
  "plan": {
   "weekly_pct": 10,

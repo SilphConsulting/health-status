@@ -1,8 +1,8 @@
 {
- "updated": 1796873554,
+ "updated": 1796873683,
  "gpu": {
   "util": 0,
-  "vram_used": 915,
+  "vram_used": 920,
   "vram_total": 12227,
   "temp": 30
  },
@@ -15,12 +15,12 @@
   {
    "model": "claude-sonnet-5-5",
    "provider": "anthropic",
-   "calls": 334,
-   "input": 922,
-   "output": 183546,
-   "cache_read": 39884442,
-   "cache_write": 1431970,
-   "cost": 20.09
+   "calls": 338,
+   "input": 930,
+   "output": 188891,
+   "cache_read": 40808097,
+   "cache_write": 1439509,
+   "cost": 20.48
   },
   {
    "model": "qwen36-moe-64k:latest",
@@ -33,25 +33,25 @@
    "cost": 0
   }
  ],
- "cloud_cost_month": 20.09,
- "cloud_tokens_month": 41500880,
+ "cloud_cost_month": 20.48,
+ "cloud_tokens_month": 42437427,
  "budget_usd": 20.0,
  "jobs_total": 7,
  "jobs_done": 1,
  "current": {
   "n": 2,
   "name": "M1: sign-in, roles, installable app shell",
-  "eta_min": 120
+  "eta_min": 118
  },
  "plan": {
   "weekly_pct": 10,
-  "session_pct": 12,
+  "session_pct": 13,
   "weekly_reset": "Mon 4:00 AM",
   "session_reset": "Wed 11:00 PM",
-  "as_of": "Dec 9 10:32 PM",
+  "as_of": "Dec 9 10:34 PM",
   "live": true
  },
- "headline": "M1: Flutter web app scaffolded and compiling. Next: sign-in and roles on the emulator.",
+ "headline": "M1: roles and security rules done with 15/15 tests passing. Next: sign-in screens.",
  "blockers": [
   "Firebase project not visible to CLI yet (building on local emulator)"
  ],
@@ -59,7 +59,8 @@
   "Dec 9: GitHub, Google Cloud, boot task and update pause set up",
   "Dec 9: checked FL 456.47 and NH RSA 329:1-d against the spec, 7 findings",
   "Dec 9: round 2 of statute check done: 12 findings total",
-  "Dec 9: Flutter web scaffold builds (release). Statute check closed with findings file."
+  "Dec 9: Flutter web scaffold builds (release). Statute check closed with findings file.",
+  "Dec 9: Firestore rules for patient/physician/admin roles, 15 emulator tests pass"
  ],
  "jobs": [
   {

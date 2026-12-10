@@ -1,8 +1,8 @@
 {
- "updated": 1796883858,
+ "updated": 1796884218,
  "gpu": {
   "util": 0,
-  "vram_used": 1003,
+  "vram_used": 1005,
   "vram_total": 12227,
   "temp": 29
  },
@@ -44,7 +44,7 @@
   "session_pct": 10,
   "weekly_reset": "Mon 4:00 AM",
   "session_reset": "Thu 4:10 AM",
-  "as_of": "Dec 10 1:24 AM",
+  "as_of": "Dec 10 1:30 AM",
   "live": true
  },
  "headline": "M1: sign-in screen and role-based app shell built on fake accounts; all tests pass. Emulator sign-in wired. M1 done; next: M2 questionnaire and rules engine (DRAFT rules).",

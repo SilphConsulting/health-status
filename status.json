@@ -1,8 +1,8 @@
 {
- "updated": 1796922757,
+ "updated": 1796923098,
  "gpu": {
   "util": 0,
-  "vram_used": 1131,
+  "vram_used": 1135,
   "vram_total": 12227,
   "temp": 29
  },
@@ -15,12 +15,12 @@
   {
    "model": "claude-sonnet-5-5",
    "provider": "anthropic",
-   "calls": 718,
-   "input": 21703,
-   "output": 463668,
-   "cache_read": 86788790,
-   "cache_write": 2728857,
-   "cost": 43.29
+   "calls": 723,
+   "input": 21715,
+   "output": 469439,
+   "cache_read": 88348960,
+   "cache_write": 2756960,
+   "cost": 43.95
   },
   {
    "model": "qwen36-moe-64k:latest",
@@ -33,18 +33,18 @@
    "cost": 0
   }
  ],
- "cloud_cost_month": 43.29,
- "cloud_tokens_month": 90003018,
+ "cloud_cost_month": 43.95,
+ "cloud_tokens_month": 91597074,
  "budget_usd": 20.0,
  "jobs_total": 10,
  "jobs_done": 10,
  "current": null,
  "plan": {
   "weekly_pct": 15,
-  "session_pct": 17,
+  "session_pct": 18,
   "weekly_reset": "Mon 4:00 AM",
   "session_reset": "Thu 3:00 PM",
-  "as_of": "Dec 10 12:12 PM",
+  "as_of": "Dec 10 12:18 PM",
   "live": true
  },
  "headline": "Prescriptions built: combos, full Rx review, patient pharmacy list. 65 tests pass. Staging updated.",

@@ -1,10 +1,10 @@
 {
- "updated": 1796911938,
+ "updated": 1796912298,
  "gpu": {
   "util": 0,
-  "vram_used": 11142,
+  "vram_used": 11146,
   "vram_total": 12227,
-  "temp": 31
+  "temp": 30
  },
  "ram": {
   "pct": 21
@@ -44,9 +44,9 @@
  "plan": {
   "weekly_pct": 13,
   "session_pct": 12,
-  "weekly_reset": "Mon 3:59 AM",
-  "session_reset": "Thu 9:39 AM",
-  "as_of": "Dec 10 9:12 AM",
+  "weekly_reset": "Mon 4:00 AM",
+  "session_reset": "Thu 9:40 AM",
+  "as_of": "Dec 10 9:18 AM",
   "live": true
  },
  "headline": "M5 follow-up core built, 53 app tests pass. Next: staging deploy + audit (Lighthouse needs Linux Chrome).",

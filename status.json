@@ -1,17 +1,15 @@
 {
- "updated": 1796913378,
+ "updated": 1796913738,
  "gpu": {
   "util": 0,
-  "vram_used": 11160,
+  "vram_used": 943,
   "vram_total": 12227,
   "temp": 29
  },
  "ram": {
-  "pct": 21
+  "pct": 7
  },
- "ollama_loaded": [
-  "qwen36-moe-64k:latest"
- ],
+ "ollama_loaded": [],
  "active_model": null,
  "usage_month": [
   {
@@ -42,12 +40,12 @@
  "jobs_done": 8,
  "current": null,
  "plan": {
-  "weekly_pct": 13,
-  "session_pct": 13,
-  "weekly_reset": "Mon 4:00 AM",
-  "session_reset": "Thu 9:40 AM",
-  "as_of": "Dec 10 9:36 AM",
-  "live": true
+  "weekly_pct": 10,
+  "session_pct": 6,
+  "weekly_reset": "Mon 3:59 AM",
+  "as_of": "Dec 9 7:47 PM",
+  "live": false,
+  "err": "TypeError: fromisoformat: argument must be str"
  },
  "headline": "M5 follow-up core built, 53 app tests pass. Next: staging deploy + audit (Lighthouse needs Linux Chrome).",
  "blockers": [],

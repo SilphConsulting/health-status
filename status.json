@@ -1,8 +1,8 @@
 {
- "updated": 1796888538,
+ "updated": 1796888898,
  "gpu": {
   "util": 0,
-  "vram_used": 1017,
+  "vram_used": 1019,
   "vram_total": 12227,
   "temp": 29
  },
@@ -41,14 +41,14 @@
  "current": {
   "n": 3,
   "name": "M2: questionnaire + rules engine + tests (engine done, questionnaire screens next)",
-  "eta_min": 53
+  "eta_min": 47
  },
  "plan": {
   "weekly_pct": 12,
   "session_pct": 12,
   "weekly_reset": "Mon 4:00 AM",
   "session_reset": "Thu 4:10 AM",
-  "as_of": "Dec 10 2:42 AM",
+  "as_of": "Dec 10 2:48 AM",
   "live": true
  },
  "headline": "M2: questionnaire model (eligibility, hair module, history, pregnancy) now feeds the draft rules engine; 28 app tests pass. Next: questionnaire screens.",

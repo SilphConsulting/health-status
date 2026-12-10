@@ -1,8 +1,8 @@
 {
- "updated": 1796877378,
+ "updated": 1796877738,
  "gpu": {
-  "util": 5,
-  "vram_used": 1145,
+  "util": 3,
+  "vram_used": 1150,
   "vram_total": 12227,
   "temp": 31
  },
@@ -41,14 +41,14 @@
  "current": {
   "n": 2,
   "name": "M1: sign-in, roles, installable app shell",
-  "eta_min": 56
+  "eta_min": 50
  },
  "plan": {
   "weekly_pct": 11,
   "session_pct": 4,
   "weekly_reset": "Mon 4:00 AM",
   "session_reset": "Thu 4:10 AM",
-  "as_of": "Dec 9 11:36 PM",
+  "as_of": "Dec 9 11:42 PM",
   "live": true
  },
  "headline": "M1: roles and security rules done with 15/15 tests passing. Next: sign-in screens.",

@@ -1,8 +1,8 @@
 {
- "updated": 1796898258,
+ "updated": 1796898618,
  "gpu": {
   "util": 0,
-  "vram_used": 1089,
+  "vram_used": 1093,
   "vram_total": 12227,
   "temp": 29
  },
@@ -44,7 +44,7 @@
   "session_pct": 2,
   "weekly_reset": "Mon 4:00 AM",
   "session_reset": "Thu 9:40 AM",
-  "as_of": "Dec 10 5:24 AM",
+  "as_of": "Dec 10 5:30 AM",
   "live": true
  },
  "headline": "M3 review queue done on fake data; 37 app + 22 rules tests pass. Next: AI summaries (fake data).",

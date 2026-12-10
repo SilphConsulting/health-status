@@ -1,8 +1,8 @@
 {
- "updated": 1796882058,
+ "updated": 1796882418,
  "gpu": {
   "util": 0,
-  "vram_used": 1200,
+  "vram_used": 1203,
   "vram_total": 12227,
   "temp": 29
  },
@@ -10,7 +10,7 @@
   "pct": 7
  },
  "ollama_loaded": [],
- "active_model": "claude-sonnet-5-5",
+ "active_model": null,
  "usage_month": [
   {
    "model": "claude-sonnet-5-5",
@@ -42,9 +42,9 @@
  "plan": {
   "weekly_pct": 12,
   "session_pct": 9,
-  "weekly_reset": "Mon 3:59 AM",
-  "session_reset": "Thu 4:09 AM",
-  "as_of": "Dec 10 12:54 AM",
+  "weekly_reset": "Mon 4:00 AM",
+  "session_reset": "Thu 4:10 AM",
+  "as_of": "Dec 10 1:00 AM",
   "live": true
  },
  "headline": "M1: sign-in screen and role-based app shell built on fake accounts; all tests pass. Emulator sign-in wired. M1 done; next: M2 questionnaire and rules engine (DRAFT rules).",

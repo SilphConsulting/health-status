@@ -1,8 +1,8 @@
 {
- "updated": 1796928858,
+ "updated": 1796929185,
  "gpu": {
   "util": 0,
-  "vram_used": 1159,
+  "vram_used": 1162,
   "vram_total": 12227,
   "temp": 29
  },
@@ -10,17 +10,17 @@
   "pct": 6
  },
  "ollama_loaded": [],
- "active_model": null,
+ "active_model": "claude-sonnet-5-5",
  "usage_month": [
   {
    "model": "claude-sonnet-5-5",
    "provider": "anthropic",
-   "calls": 735,
-   "input": 24225,
-   "output": 484135,
-   "cache_read": 90296414,
-   "cache_write": 2822193,
-   "cost": 45.01
+   "calls": 750,
+   "input": 25499,
+   "output": 493038,
+   "cache_read": 91251336,
+   "cache_write": 2928059,
+   "cost": 45.83
   },
   {
    "model": "qwen36-moe-64k:latest",
@@ -33,29 +33,29 @@
    "cost": 0
   }
  ],
- "cloud_cost_month": 45.01,
- "cloud_tokens_month": 93626967,
+ "cloud_cost_month": 45.83,
+ "cloud_tokens_month": 94697932,
  "budget_usd": 20.0,
  "jobs_total": 10,
  "jobs_done": 10,
  "current": null,
  "plan": {
   "weekly_pct": 16,
-  "session_pct": 21,
+  "session_pct": 23,
   "weekly_reset": "Mon 4:00 AM",
   "session_reset": "Thu 3:00 PM",
-  "as_of": "Dec 10 1:54 PM",
+  "as_of": "Dec 10 1:59 PM",
   "live": true
  },
- "headline": "Quick SIG entry (1 PO QD) and 30/60/90-day quantity autofill added. 70 tests pass.",
+ "headline": "Premium look added (ivory and ink, serif headings, minimal). 70 tests pass. Staging updated.",
  "blockers": [],
  "log": [
-  "Dec 10: Private staging preview deployed (unlisted URL, noindex, expires in 30 days). Lighthouse on mobile settings: accessibility 100, best practices 81, performance 56 (Flutter web load time)",
   "Dec 10: Bruno tried staging: patient flow ends at 'physician will review', physician can only claim, admin is empty. Photos, summary, checkout and follow-up exist as tested modules but are not connected. Added job 10 to wire them together.",
   "Dec 10: Wired end to end. Patient: questions, photos, consent, sandbox payment, status screen. Physician: visit page with plain-language flags, claim, approve or decline. Patient sees the decision. Admin home. Sign-in polish. 56 app tests pass (3 end-to-end).",
   "Dec 10: Intake now starts with an ID check (test IDs); age and home state come from it, current-state question kept. 60 app tests pass.",
   "Dec 10: Physician can prescribe combinations; review page shows patient name/DOB/address, prescriber license/NPI, pharmacy, SIG, quantity, days supply, refills. Patient sees the Rx, can change pharmacy, and the preference is saved. 65 app tests pass.",
-  "Dec 10: Physicians can type SIG abbreviations (1 PO QD, 1 PO BID, 1 ML TOP BID...) that expand to full directions; picking 30, 60 or 90 days fills the quantity from the SIG. 70 app tests pass."
+  "Dec 10: Physicians can type SIG abbreviations (1 PO QD, 1 PO BID, 1 ML TOP BID...) that expand to full directions; picking 30, 60 or 90 days fills the quantity from the SIG. 70 app tests pass.",
+  "Dec 10: New visual theme across patient, physician and admin screens; fonts bundled, no third-party font loading."
  ],
  "jobs": [
   {

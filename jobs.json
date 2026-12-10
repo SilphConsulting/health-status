@@ -1,5 +1,5 @@
 {
- "headline": "Quick SIG entry (1 PO QD) and 30/60/90-day quantity autofill added. 70 tests pass.",
+ "headline": "Premium look added (ivory and ink, serif headings, minimal). 70 tests pass. Staging updated.",
  "blockers": [],
  "jobs": [
   {
@@ -88,7 +88,8 @@
   "Dec 10: Wired end to end. Patient: questions, photos, consent, sandbox payment, status screen. Physician: visit page with plain-language flags, claim, approve or decline. Patient sees the decision. Admin home. Sign-in polish. 56 app tests pass (3 end-to-end).",
   "Dec 10: Intake now starts with an ID check (test IDs); age and home state come from it, current-state question kept. 60 app tests pass.",
   "Dec 10: Physician can prescribe combinations; review page shows patient name/DOB/address, prescriber license/NPI, pharmacy, SIG, quantity, days supply, refills. Patient sees the Rx, can change pharmacy, and the preference is saved. 65 app tests pass.",
-  "Dec 10: Physicians can type SIG abbreviations (1 PO QD, 1 PO BID, 1 ML TOP BID...) that expand to full directions; picking 30, 60 or 90 days fills the quantity from the SIG. 70 app tests pass."
+  "Dec 10: Physicians can type SIG abbreviations (1 PO QD, 1 PO BID, 1 ML TOP BID...) that expand to full directions; picking 30, 60 or 90 days fills the quantity from the SIG. 70 app tests pass.",
+  "Dec 10: New visual theme across patient, physician and admin screens; fonts bundled, no third-party font loading."
  ],
  "plan": {
   "weekly_pct": 10,

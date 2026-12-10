@@ -1,8 +1,8 @@
 {
- "updated": 1796901858,
+ "updated": 1796902218,
  "gpu": {
   "util": 0,
-  "vram_used": 1124,
+  "vram_used": 1127,
   "vram_total": 12227,
   "temp": 29
  },
@@ -10,7 +10,7 @@
   "pct": 7
  },
  "ollama_loaded": [],
- "active_model": "claude-sonnet-5-5",
+ "active_model": null,
  "usage_month": [
   {
    "model": "claude-sonnet-5-5",
@@ -42,9 +42,9 @@
  "plan": {
   "weekly_pct": 12,
   "session_pct": 4,
-  "weekly_reset": "Mon 3:59 AM",
-  "session_reset": "Thu 9:39 AM",
-  "as_of": "Dec 10 6:24 AM",
+  "weekly_reset": "Mon 4:00 AM",
+  "session_reset": "Thu 9:40 AM",
+  "as_of": "Dec 10 6:30 AM",
   "live": true
  },
  "headline": "Local audit clean, 42 app + 22 rules tests pass. Next: Lighthouse via Chrome, M4 sandbox prescribing.",

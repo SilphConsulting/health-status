@@ -1,8 +1,8 @@
 {
- "updated": 1796866938,
+ "updated": 1796867298,
  "gpu": {
   "util": 0,
-  "vram_used": 983,
+  "vram_used": 985,
   "vram_total": 12227,
   "temp": 30
  },
@@ -10,17 +10,17 @@
   "pct": 7
  },
  "ollama_loaded": [],
- "active_model": null,
+ "active_model": "claude-sonnet-5-5",
  "usage_month": [
   {
    "model": "claude-sonnet-5-5",
    "provider": "anthropic",
-   "calls": 304,
-   "input": 852,
-   "output": 161829,
-   "cache_read": 33507770,
+   "calls": 305,
+   "input": 854,
+   "output": 161830,
+   "cache_read": 33688962,
    "cache_write": 1360325,
-   "cost": 17.58
+   "cost": 17.64
   },
   {
    "model": "qwen36-moe-64k:latest",
@@ -33,22 +33,22 @@
    "cost": 0
   }
  ],
- "cloud_cost_month": 17.58,
- "cloud_tokens_month": 35030776,
+ "cloud_cost_month": 17.64,
+ "cloud_tokens_month": 35211971,
  "budget_usd": 20.0,
  "jobs_total": 7,
  "jobs_done": 0,
  "current": {
   "n": 1,
   "name": "Statute check (FL 456.47, NH RSA 329:1-d)",
-  "eta_min": 6
+  "eta_min": 0
  },
  "plan": {
   "weekly_pct": 10,
   "session_pct": 8,
   "weekly_reset": "Mon 4:00 AM",
   "session_reset": "Wed 11:00 PM",
-  "as_of": "Dec 9 8:42 PM",
+  "as_of": "Dec 9 8:48 PM",
   "live": true
  },
  "headline": "Setting up. Build starts with the statute check.",

@@ -1,8 +1,8 @@
 {
- "updated": 1796898979,
+ "updated": 1796899338,
  "gpu": {
   "util": 0,
-  "vram_used": 1099,
+  "vram_used": 1103,
   "vram_total": 12227,
   "temp": 29
  },
@@ -10,7 +10,7 @@
   "pct": 7
  },
  "ollama_loaded": [],
- "active_model": "claude-sonnet-5-5",
+ "active_model": null,
  "usage_month": [
   {
    "model": "claude-sonnet-5-5",
@@ -42,9 +42,9 @@
  "plan": {
   "weekly_pct": 12,
   "session_pct": 3,
-  "weekly_reset": "Mon 3:59 AM",
-  "session_reset": "Thu 9:39 AM",
-  "as_of": "Dec 10 5:36 AM",
+  "weekly_reset": "Mon 4:00 AM",
+  "session_reset": "Thu 9:40 AM",
+  "as_of": "Dec 10 5:42 AM",
   "live": true
  },
  "headline": "M3 AI summaries done on fake data; 42 app + 22 rules tests pass. Next: staging deploy + audit.",

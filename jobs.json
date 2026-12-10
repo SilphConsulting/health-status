@@ -1,5 +1,5 @@
 {
- "headline": "M1: sign-in screen and role-based app shell built on fake accounts; all tests pass. Emulator sign-in wired. M1 done; next: M2 questionnaire and rules engine (DRAFT rules).",
+ "headline": "M1 done. M2 started: safety rules engine built from the spec table (DRAFT, awaiting physician sign-off) with 21 passing tests; next: questionnaire screens.",
  "blockers": [],
  "jobs": [
   {
@@ -15,8 +15,10 @@
    "est_minutes": 120
   },
   {
-   "name": "M2: questionnaire + rules engine + tests",
-   "status": "todo"
+   "name": "M2: questionnaire + rules engine + tests (engine done, questionnaire screens next)",
+   "status": "running",
+   "started": 1796884500,
+   "est_minutes": 120
   },
   {
    "name": "M2: guided photo capture",

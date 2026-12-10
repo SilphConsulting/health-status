@@ -1,8 +1,6 @@
 {
  "headline": "M1: roles and security rules done with 15/15 tests passing. Next: sign-in screens.",
- "blockers": [
-  "Firebase project not visible to CLI yet (building on local emulator)"
- ],
+ "blockers": [],
  "jobs": [
   {
    "name": "Statute check (12 findings; 4 small items open)",
@@ -42,7 +40,8 @@
   "Dec 9: checked FL 456.47 and NH RSA 329:1-d against the spec, 7 findings",
   "Dec 9: round 2 of statute check done: 12 findings total",
   "Dec 9: Flutter web scaffold builds (release). Statute check closed with findings file.",
-  "Dec 9: Firestore rules for patient/physician/admin roles, 15 emulator tests pass"
+  "Dec 9: Firestore rules for patient/physician/admin roles, 15 emulator tests pass",
+  "Dec 9: Firebase project linked (new project id ...-956fb); Windows pause set to Dec 24"
  ],
  "plan": {
   "weekly_pct": 10,

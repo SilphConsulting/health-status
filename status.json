@@ -1,8 +1,8 @@
 {
- "updated": 1796921658,
+ "updated": 1796922018,
  "gpu": {
   "util": 0,
-  "vram_used": 1107,
+  "vram_used": 1110,
   "vram_total": 12227,
   "temp": 29
  },
@@ -42,9 +42,9 @@
  "plan": {
   "weekly_pct": 15,
   "session_pct": 12,
-  "weekly_reset": "Mon 3:59 AM",
-  "session_reset": "Thu 2:59 PM",
-  "as_of": "Dec 10 11:54 AM",
+  "weekly_reset": "Mon 4:00 AM",
+  "session_reset": "Thu 3:00 PM",
+  "as_of": "Dec 10 12:00 PM",
   "live": true
  },
  "headline": "Connected flow live on staging: patient to physician decision to patient result, plus admin home. 56 tests pass.",

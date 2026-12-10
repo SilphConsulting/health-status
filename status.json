@@ -1,8 +1,8 @@
 {
- "updated": 1796876298,
+ "updated": 1796876658,
  "gpu": {
-  "util": 7,
-  "vram_used": 1415,
+  "util": 0,
+  "vram_used": 1086,
   "vram_total": 12227,
   "temp": 32
  },
@@ -15,12 +15,12 @@
   {
    "model": "claude-sonnet-5-5",
    "provider": "anthropic",
-   "calls": 361,
-   "input": 988,
-   "output": 211120,
-   "cache_read": 46418441,
-   "cache_write": 1489502,
-   "cost": 22.68
+   "calls": 371,
+   "input": 1012,
+   "output": 227748,
+   "cache_read": 49081870,
+   "cache_write": 1529526,
+   "cost": 23.88
   },
   {
    "model": "qwen36-moe-64k:latest",
@@ -33,22 +33,22 @@
    "cost": 0
   }
  ],
- "cloud_cost_month": 22.68,
- "cloud_tokens_month": 48120051,
+ "cloud_cost_month": 23.88,
+ "cloud_tokens_month": 50840156,
  "budget_usd": 20.0,
  "jobs_total": 7,
  "jobs_done": 1,
  "current": {
   "n": 2,
   "name": "M1: sign-in, roles, installable app shell",
-  "eta_min": 74
+  "eta_min": 68
  },
  "plan": {
   "weekly_pct": 11,
-  "session_pct": 1,
+  "session_pct": 3,
   "weekly_reset": "Mon 4:00 AM",
   "session_reset": "Thu 4:10 AM",
-  "as_of": "Dec 9 11:18 PM",
+  "as_of": "Dec 9 11:24 PM",
   "live": true
  },
  "headline": "M1: roles and security rules done with 15/15 tests passing. Next: sign-in screens.",

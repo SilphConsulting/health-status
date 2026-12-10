@@ -1,8 +1,8 @@
 {
- "updated": 1796909827,
+ "updated": 1796910138,
  "gpu": {
   "util": 0,
-  "vram_used": 11130,
+  "vram_used": 11141,
   "vram_total": 12227,
   "temp": 29
  },
@@ -17,12 +17,12 @@
   {
    "model": "claude-sonnet-5-5",
    "provider": "anthropic",
-   "calls": 599,
-   "input": 16459,
-   "output": 357535,
-   "cache_read": 68145539,
-   "cache_write": 2236938,
-   "cost": 34.24
+   "calls": 600,
+   "input": 16461,
+   "output": 357819,
+   "cache_read": 68179494,
+   "cache_write": 2237084,
+   "cost": 34.26
   },
   {
    "model": "qwen36-moe-64k:latest",
@@ -35,8 +35,8 @@
    "cost": 0
   }
  ],
- "cloud_cost_month": 34.24,
- "cloud_tokens_month": 70756471,
+ "cloud_cost_month": 34.26,
+ "cloud_tokens_month": 70790858,
  "budget_usd": 20.0,
  "jobs_total": 9,
  "jobs_done": 8,
@@ -44,9 +44,9 @@
  "plan": {
   "weekly_pct": 13,
   "session_pct": 12,
-  "weekly_reset": "Mon 4:00 AM",
-  "session_reset": "Thu 9:40 AM",
-  "as_of": "Dec 10 8:37 AM",
+  "weekly_reset": "Mon 3:59 AM",
+  "session_reset": "Thu 9:39 AM",
+  "as_of": "Dec 10 8:42 AM",
   "live": true
  },
  "headline": "M5 follow-up core built, 53 app tests pass. Next: staging deploy + audit (Lighthouse needs Linux Chrome).",

@@ -40,7 +40,9 @@
   },
   {
    "name": "Staging deploy + audit",
-   "status": "todo"
+   "status": "running",
+   "started": 1796901393.809871,
+   "est_minutes": 40
   }
  ],
  "log": [

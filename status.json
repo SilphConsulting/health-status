@@ -1,26 +1,26 @@
 {
- "updated": 1796901138,
+ "updated": 1796901498,
  "gpu": {
   "util": 0,
-  "vram_used": 1113,
+  "vram_used": 1120,
   "vram_total": 12227,
   "temp": 29
  },
  "ram": {
-  "pct": 7
+  "pct": 8
  },
  "ollama_loaded": [],
- "active_model": null,
+ "active_model": "claude-sonnet-5-5",
  "usage_month": [
   {
    "model": "claude-sonnet-5-5",
    "provider": "anthropic",
-   "calls": 499,
-   "input": 11237,
-   "output": 307573,
-   "cache_read": 59937848,
-   "cache_write": 1911564,
-   "cost": 29.8
+   "calls": 509,
+   "input": 12499,
+   "output": 310025,
+   "cache_read": 60156878,
+   "cache_write": 1938692,
+   "cost": 30.01
   },
   {
    "model": "qwen36-moe-64k:latest",
@@ -33,18 +33,22 @@
    "cost": 0
   }
  ],
- "cloud_cost_month": 29.8,
- "cloud_tokens_month": 62168222,
+ "cloud_cost_month": 30.01,
+ "cloud_tokens_month": 62418094,
  "budget_usd": 20.0,
  "jobs_total": 7,
  "jobs_done": 6,
- "current": null,
+ "current": {
+  "n": 7,
+  "name": "Staging deploy + audit",
+  "eta_min": 38
+ },
  "plan": {
   "weekly_pct": 12,
-  "session_pct": 3,
+  "session_pct": 4,
   "weekly_reset": "Mon 4:00 AM",
   "session_reset": "Thu 9:40 AM",
-  "as_of": "Dec 10 6:12 AM",
+  "as_of": "Dec 10 6:18 AM",
   "live": true
  },
  "headline": "M3 AI summaries done on fake data; 42 app + 22 rules tests pass. Next: staging deploy + audit.",
@@ -84,7 +88,7 @@
   },
   {
    "name": "Staging deploy + audit",
-   "status": "todo"
+   "status": "running"
   }
  ]
 }

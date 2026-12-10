@@ -1,13 +1,13 @@
 {
- "updated": 1796932819,
+ "updated": 1796933179,
  "gpu": {
   "util": 0,
-  "vram_used": 1210,
+  "vram_used": 1218,
   "vram_total": 12227,
   "temp": 29
  },
  "ram": {
-  "pct": 16
+  "pct": 7
  },
  "ollama_loaded": [],
  "active_model": "claude-sonnet-5-5",
@@ -15,12 +15,12 @@
   {
    "model": "claude-sonnet-5-5",
    "provider": "anthropic",
-   "calls": 760,
-   "input": 26765,
-   "output": 496925,
-   "cache_read": 91953317,
-   "cache_write": 2959995,
-   "cost": 46.22
+   "calls": 768,
+   "input": 26787,
+   "output": 500230,
+   "cache_read": 92476618,
+   "cache_write": 2984046,
+   "cost": 46.52
   },
   {
    "model": "qwen36-moe-64k:latest",
@@ -33,19 +33,19 @@
    "cost": 0
   }
  ],
- "cloud_cost_month": 46.22,
- "cloud_tokens_month": 95437002,
+ "cloud_cost_month": 46.52,
+ "cloud_tokens_month": 95987681,
  "budget_usd": 20.0,
  "jobs_total": 10,
  "jobs_done": 10,
  "current": null,
  "plan": {
-  "weekly_pct": 10,
-  "session_pct": 6,
+  "weekly_pct": 16,
+  "session_pct": 1,
   "weekly_reset": "Mon 3:59 AM",
-  "as_of": "Dec 9 7:47 PM",
-  "live": false,
-  "err": "TypeError: fromisoformat: argument must be str"
+  "session_reset": "Thu 7:59 PM",
+  "as_of": "Dec 10 3:06 PM",
+  "live": true
  },
  "headline": "Premium look added (ivory and ink, serif headings, minimal). 70 tests pass. Staging updated.",
  "blockers": [],

@@ -1,13 +1,13 @@
 {
- "updated": 1796931378,
+ "updated": 1796931738,
  "gpu": {
   "util": 0,
-  "vram_used": 1195,
+  "vram_used": 1198,
   "vram_total": 12227,
   "temp": 29
  },
  "ram": {
-  "pct": 6
+  "pct": 7
  },
  "ollama_loaded": [],
  "active_model": null,
@@ -44,7 +44,7 @@
   "session_pct": 23,
   "weekly_reset": "Mon 4:00 AM",
   "session_reset": "Thu 3:00 PM",
-  "as_of": "Dec 10 2:36 PM",
+  "as_of": "Dec 10 2:42 PM",
   "live": true
  },
  "headline": "Premium look added (ivory and ink, serif headings, minimal). 70 tests pass. Staging updated.",

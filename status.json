@@ -1,5 +1,5 @@
 {
- "updated": 1796870178,
+ "updated": 1796870406,
  "gpu": {
   "util": 0,
   "vram_used": 977,
@@ -10,17 +10,17 @@
   "pct": 7
  },
  "ollama_loaded": [],
- "active_model": null,
+ "active_model": "claude-sonnet-5-5",
  "usage_month": [
   {
    "model": "claude-sonnet-5-5",
    "provider": "anthropic",
-   "calls": 310,
-   "input": 866,
-   "output": 166914,
-   "cache_read": 34643233,
-   "cache_write": 1380146,
-   "cost": 18.07
+   "calls": 317,
+   "input": 882,
+   "output": 173784,
+   "cache_read": 36098250,
+   "cache_write": 1394151,
+   "cost": 18.67
   },
   {
    "model": "qwen36-moe-64k:latest",
@@ -33,35 +33,36 @@
    "cost": 0
   }
  ],
- "cloud_cost_month": 18.07,
- "cloud_tokens_month": 36191159,
+ "cloud_cost_month": 18.67,
+ "cloud_tokens_month": 37667067,
  "budget_usd": 20.0,
  "jobs_total": 7,
  "jobs_done": 0,
  "current": {
   "n": 1,
-  "name": "Statute check (FL/NH: 2 of ~12 statutes done)",
+  "name": "Statute check (FL/NH: 8 of ~12 statutes done)",
   "eta_min": 0
  },
  "plan": {
   "weekly_pct": 10,
-  "session_pct": 9,
-  "weekly_reset": "Mon 4:00 AM",
-  "session_reset": "Wed 11:00 PM",
-  "as_of": "Dec 9 9:36 PM",
+  "session_pct": 10,
+  "weekly_reset": "Mon 3:59 AM",
+  "session_reset": "Wed 10:59 PM",
+  "as_of": "Dec 9 9:40 PM",
   "live": true
  },
- "headline": "Statute check: FL 456.47 and NH 329:1-d done, 7 findings. Rest of the statutes next.",
+ "headline": "Statute check: 12 findings so far. Finishing the last few, then milestone 1.",
  "blockers": [
   "Firebase project not visible to CLI yet (building on local emulator)"
  ],
  "log": [
   "Dec 9: GitHub, Google Cloud, boot task and update pause set up",
-  "Dec 9: checked FL 456.47 and NH RSA 329:1-d against the spec, 7 findings"
+  "Dec 9: checked FL 456.47 and NH RSA 329:1-d against the spec, 7 findings",
+  "Dec 9: round 2 of statute check done: 12 findings total"
  ],
  "jobs": [
   {
-   "name": "Statute check (FL/NH: 2 of ~12 statutes done)",
+   "name": "Statute check (FL/NH: 8 of ~12 statutes done)",
    "status": "running"
   },
   {

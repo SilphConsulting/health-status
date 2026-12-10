@@ -1,26 +1,26 @@
 {
- "updated": 1796887098,
+ "updated": 1796887391,
  "gpu": {
   "util": 0,
-  "vram_used": 1033,
+  "vram_used": 1003,
   "vram_total": 12227,
-  "temp": 29
+  "temp": 31
  },
  "ram": {
-  "pct": 7
+  "pct": 8
  },
  "ollama_loaded": [],
- "active_model": null,
+ "active_model": "claude-sonnet-5-5",
  "usage_month": [
   {
    "model": "claude-sonnet-5-5",
    "provider": "anthropic",
-   "calls": 442,
-   "input": 4913,
-   "output": 268865,
-   "cache_read": 58214989,
-   "cache_write": 1704737,
-   "cost": 27.9
+   "calls": 450,
+   "input": 6171,
+   "output": 273509,
+   "cache_read": 58398412,
+   "cache_write": 1740433,
+   "cost": 28.17
   },
   {
    "model": "qwen36-moe-64k:latest",
@@ -33,33 +33,33 @@
    "cost": 0
   }
  ],
- "cloud_cost_month": 27.9,
- "cloud_tokens_month": 60193504,
+ "cloud_cost_month": 28.17,
+ "cloud_tokens_month": 60418525,
  "budget_usd": 20.0,
  "jobs_total": 7,
  "jobs_done": 2,
  "current": {
   "n": 3,
   "name": "M2: questionnaire + rules engine + tests (engine done, questionnaire screens next)",
-  "eta_min": 77
+  "eta_min": 72
  },
  "plan": {
   "weekly_pct": 12,
-  "session_pct": 11,
-  "weekly_reset": "Mon 4:00 AM",
-  "session_reset": "Thu 4:10 AM",
-  "as_of": "Dec 10 2:18 AM",
+  "session_pct": 12,
+  "weekly_reset": "Mon 3:59 AM",
+  "session_reset": "Thu 4:09 AM",
+  "as_of": "Dec 10 2:23 AM",
   "live": true
  },
- "headline": "M1 done. M2 started: safety rules engine built from the spec table (DRAFT, awaiting physician sign-off) with 21 passing tests; next: questionnaire screens.",
+ "headline": "M2: questionnaire model (eligibility, hair module, history, pregnancy) now feeds the draft rules engine; 28 app tests pass. Next: questionnaire screens.",
  "blockers": [],
  "log": [
-  "Dec 9: Flutter web scaffold builds (release). Statute check closed with findings file.",
   "Dec 9: Firestore rules for patient/physician/admin roles, 15 emulator tests pass",
   "Dec 9: Firebase project linked (new project id ...-956fb); Windows pause set to Dec 24",
   "Dec 9: App now has sign-in screen and role-based home (patient/physician/admin) on fake accounts; 2 app tests + 15 rules tests pass",
   "Dec 10: App can now sign in against the local Firebase emulator (role read from the users record); build, analysis and all tests pass",
-  "Dec 10: Safety rules engine written from the spec table (7 medications, red flags, eligibility stops), marked DRAFT pending Marcelo and Arty; 19 new tests, 21 app tests pass"
+  "Dec 10: Safety rules engine written from the spec table (7 medications, red flags, eligibility stops), marked DRAFT pending Marcelo and Arty; 19 new tests, 21 app tests pass",
+  "Dec 10: Questionnaire model (age/state/sex, hair-loss module, history, pregnancy branch) maps answers to rule facts; 7 new tests, 28 total pass"
  ],
  "jobs": [
   {

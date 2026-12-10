@@ -1,5 +1,5 @@
 {
- "headline": "M1 done. M2 started: safety rules engine built from the spec table (DRAFT, awaiting physician sign-off) with 21 passing tests; next: questionnaire screens.",
+ "headline": "M2: questionnaire model (eligibility, hair module, history, pregnancy) now feeds the draft rules engine; 28 app tests pass. Next: questionnaire screens.",
  "blockers": [],
  "jobs": [
   {
@@ -46,7 +46,8 @@
   "Dec 9: Firebase project linked (new project id ...-956fb); Windows pause set to Dec 24",
   "Dec 9: App now has sign-in screen and role-based home (patient/physician/admin) on fake accounts; 2 app tests + 15 rules tests pass",
   "Dec 10: App can now sign in against the local Firebase emulator (role read from the users record); build, analysis and all tests pass",
-  "Dec 10: Safety rules engine written from the spec table (7 medications, red flags, eligibility stops), marked DRAFT pending Marcelo and Arty; 19 new tests, 21 app tests pass"
+  "Dec 10: Safety rules engine written from the spec table (7 medications, red flags, eligibility stops), marked DRAFT pending Marcelo and Arty; 19 new tests, 21 app tests pass",
+  "Dec 10: Questionnaire model (age/state/sex, hair-loss module, history, pregnancy branch) maps answers to rule facts; 7 new tests, 28 total pass"
  ],
  "plan": {
   "weekly_pct": 10,

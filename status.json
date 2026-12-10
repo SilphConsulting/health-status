@@ -1,8 +1,8 @@
 {
- "updated": 1796909418,
+ "updated": 1796909778,
  "gpu": {
   "util": 0,
-  "vram_used": 11151,
+  "vram_used": 11159,
   "vram_total": 12227,
   "temp": 29
  },
@@ -47,7 +47,7 @@
   "weekly_reset": "Mon 3:59 AM",
   "as_of": "Dec 9 7:47 PM",
   "live": false,
-  "err": "HTTPError: HTTP Error 401: Unauthorized"
+  "err": "HTTPError: HTTP Error 429: Too Many Requests"
  },
  "headline": "M4 fake checkout and prescribing interface built, 48 app tests pass. Next: M5 follow-up, Lighthouse.",
  "blockers": [],

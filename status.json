@@ -1,8 +1,8 @@
 {
- "updated": 1796863338,
+ "updated": 1796863698,
  "gpu": {
   "util": 0,
-  "vram_used": 971,
+  "vram_used": 973,
   "vram_total": 12227,
   "temp": 30
  },
@@ -10,17 +10,17 @@
   "pct": 7
  },
  "ollama_loaded": [],
- "active_model": null,
+ "active_model": "claude-sonnet-5-5",
  "usage_month": [
   {
    "model": "claude-sonnet-5-5",
    "provider": "anthropic",
-   "calls": 296,
-   "input": 830,
-   "output": 154850,
-   "cache_read": 32249838,
-   "cache_write": 1190323,
-   "cost": 16.46
+   "calls": 297,
+   "input": 834,
+   "output": 155335,
+   "cache_read": 32435732,
+   "cache_write": 1192191,
+   "cost": 16.53
   },
   {
    "model": "qwen36-moe-64k:latest",
@@ -33,8 +33,8 @@
    "cost": 0
   }
  ],
- "cloud_cost_month": 16.46,
- "cloud_tokens_month": 33595841,
+ "cloud_cost_month": 16.53,
+ "cloud_tokens_month": 33784092,
  "budget_usd": 20.0,
  "jobs_total": 7,
  "jobs_done": 0,

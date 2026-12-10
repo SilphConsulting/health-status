@@ -1,8 +1,8 @@
 {
- "updated": 1796878818,
+ "updated": 1796878949,
  "gpu": {
-  "util": 0,
-  "vram_used": 1319,
+  "util": 1,
+  "vram_used": 1350,
   "vram_total": 12227,
   "temp": 32
  },
@@ -15,12 +15,12 @@
   {
    "model": "claude-sonnet-5-5",
    "provider": "anthropic",
-   "calls": 399,
-   "input": 2331,
-   "output": 245265,
-   "cache_read": 55259121,
-   "cache_write": 1605434,
-   "cost": 26.28
+   "calls": 410,
+   "input": 2355,
+   "output": 252433,
+   "cache_read": 55853948,
+   "cache_write": 1618189,
+   "cost": 26.62
   },
   {
    "model": "qwen36-moe-64k:latest",
@@ -33,33 +33,33 @@
    "cost": 0
   }
  ],
- "cloud_cost_month": 26.28,
- "cloud_tokens_month": 57112151,
+ "cloud_cost_month": 26.62,
+ "cloud_tokens_month": 57726925,
  "budget_usd": 20.0,
  "jobs_total": 7,
  "jobs_done": 1,
  "current": {
   "n": 2,
   "name": "M1: sign-in, roles, installable app shell",
-  "eta_min": 32
+  "eta_min": 30
  },
  "plan": {
   "weekly_pct": 11,
-  "session_pct": 7,
+  "session_pct": 8,
   "weekly_reset": "Mon 4:00 AM",
   "session_reset": "Thu 4:10 AM",
-  "as_of": "Dec 10 12:00 AM",
+  "as_of": "Dec 10 12:02 AM",
   "live": true
  },
- "headline": "M1: roles and security rules done with 15/15 tests passing. Next: sign-in screens.",
+ "headline": "M1: sign-in screen and role-based app shell built on fake accounts; all tests pass. Next: wire real Firebase Auth emulator, then M2.",
  "blockers": [],
  "log": [
-  "Dec 9: GitHub, Google Cloud, boot task and update pause set up",
   "Dec 9: checked FL 456.47 and NH RSA 329:1-d against the spec, 7 findings",
   "Dec 9: round 2 of statute check done: 12 findings total",
   "Dec 9: Flutter web scaffold builds (release). Statute check closed with findings file.",
   "Dec 9: Firestore rules for patient/physician/admin roles, 15 emulator tests pass",
-  "Dec 9: Firebase project linked (new project id ...-956fb); Windows pause set to Dec 24"
+  "Dec 9: Firebase project linked (new project id ...-956fb); Windows pause set to Dec 24",
+  "Dec 9: App now has sign-in screen and role-based home (patient/physician/admin) on fake accounts; 2 app tests + 15 rules tests pass"
  ],
  "jobs": [
   {

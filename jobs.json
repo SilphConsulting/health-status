@@ -1,5 +1,5 @@
 {
- "headline": "M3 AI summaries done on fake data; 42 app + 22 rules tests pass. Next: staging deploy + audit.",
+ "headline": "Local audit clean, 42 app + 22 rules tests pass. Next: Lighthouse via Chrome, M4 sandbox prescribing.",
  "blockers": [],
  "jobs": [
   {
@@ -40,7 +40,7 @@
   },
   {
    "name": "Staging deploy + audit",
-   "status": "running",
+   "status": "todo",
    "started": 1796901393.809871,
    "est_minutes": 40
   }
@@ -59,7 +59,8 @@
   "Dec 10: Questionnaire screens built (one question at a time, neutral outcome message, no reason shown to patient); linked from patient home; 30 app tests pass",
   "Dec 10: Guided photo capture built (hair front/top/crown, skin front/left/right, outline, retake, fake camera source for tests); 33 app tests pass",
   "Dec 10: Physician review queue built: visit rules limit doctors to their licensed states, claim and decide only; queue sorts urgent first then oldest; 22 rules tests and 37 app tests pass",
-  "Dec 10: AI intake summary built on a fake model: flags copied from the rules engine only, prompt carries no flags, unsafe model text falls back to a plain template; 42 app tests pass"
+  "Dec 10: AI intake summary built on a fake model: flags copied from the rules engine only, prompt carries no flags, unsafe model text falls back to a plain template; 42 app tests pass",
+  "Dec 10: Local audit done (analyze clean, 42 tests, release build, PWA manifest ok); Lighthouse needs Chrome, public deploy deferred"
  ],
  "plan": {
   "weekly_pct": 10,

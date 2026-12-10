@@ -1,18 +1,16 @@
 {
- "updated": 1796910138,
+ "updated": 1796910498,
  "gpu": {
   "util": 0,
-  "vram_used": 11141,
+  "vram_used": 927,
   "vram_total": 12227,
   "temp": 29
  },
  "ram": {
-  "pct": 32
+  "pct": 7
  },
- "ollama_loaded": [
-  "qwen36-moe-64k:latest"
- ],
- "active_model": "claude-sonnet-5-5",
+ "ollama_loaded": [],
+ "active_model": null,
  "usage_month": [
   {
    "model": "claude-sonnet-5-5",
@@ -44,9 +42,9 @@
  "plan": {
   "weekly_pct": 13,
   "session_pct": 12,
-  "weekly_reset": "Mon 3:59 AM",
-  "session_reset": "Thu 9:39 AM",
-  "as_of": "Dec 10 8:42 AM",
+  "weekly_reset": "Mon 4:00 AM",
+  "session_reset": "Thu 9:40 AM",
+  "as_of": "Dec 10 8:48 AM",
   "live": true
  },
  "headline": "M5 follow-up core built, 53 app tests pass. Next: staging deploy + audit (Lighthouse needs Linux Chrome).",

@@ -1,8 +1,8 @@
 {
- "updated": 1796904018,
+ "updated": 1796904278,
  "gpu": {
   "util": 0,
-  "vram_used": 1149,
+  "vram_used": 1152,
   "vram_total": 12227,
   "temp": 29
  },
@@ -15,12 +15,12 @@
   {
    "model": "claude-sonnet-5-5",
    "provider": "anthropic",
-   "calls": 517,
-   "input": 12519,
-   "output": 313539,
-   "cache_read": 60511927,
-   "cache_write": 2024257,
-   "cost": 30.49
+   "calls": 528,
+   "input": 13785,
+   "output": 316180,
+   "cache_read": 60870474,
+   "cache_write": 2053538,
+   "cost": 30.75
   },
   {
    "model": "qwen36-moe-64k:latest",
@@ -33,29 +33,29 @@
    "cost": 0
   }
  ],
- "cloud_cost_month": 30.49,
- "cloud_tokens_month": 62862242,
+ "cloud_cost_month": 30.75,
+ "cloud_tokens_month": 63253977,
  "budget_usd": 20.0,
  "jobs_total": 7,
  "jobs_done": 6,
  "current": null,
  "plan": {
   "weekly_pct": 13,
-  "session_pct": 5,
+  "session_pct": 6,
   "weekly_reset": "Mon 4:00 AM",
   "session_reset": "Thu 9:40 AM",
-  "as_of": "Dec 10 7:00 AM",
+  "as_of": "Dec 10 7:04 AM",
   "live": true
  },
  "headline": "Local audit clean, 42 app + 22 rules tests pass. Next: Lighthouse via Chrome, M4 sandbox prescribing.",
  "blockers": [],
  "log": [
-  "Dec 10: Questionnaire model (age/state/sex, hair-loss module, history, pregnancy branch) maps answers to rule facts; 7 new tests, 28 total pass",
   "Dec 10: Questionnaire screens built (one question at a time, neutral outcome message, no reason shown to patient); linked from patient home; 30 app tests pass",
   "Dec 10: Guided photo capture built (hair front/top/crown, skin front/left/right, outline, retake, fake camera source for tests); 33 app tests pass",
   "Dec 10: Physician review queue built: visit rules limit doctors to their licensed states, claim and decide only; queue sorts urgent first then oldest; 22 rules tests and 37 app tests pass",
   "Dec 10: AI intake summary built on a fake model: flags copied from the rules engine only, prompt carries no flags, unsafe model text falls back to a plain template; 42 app tests pass",
-  "Dec 10: Local audit done (analyze clean, 42 tests, release build, PWA manifest ok); Lighthouse needs Chrome, public deploy deferred"
+  "Dec 10: Local audit done (analyze clean, 42 tests, release build, PWA manifest ok); Lighthouse needs Chrome, public deploy deferred",
+  "Dec 10: Tried Lighthouse with the Windows Chrome from WSL; it cannot launch from there. Needs a Linux Chrome or a desktop-side task, retry later"
  ],
  "jobs": [
   {

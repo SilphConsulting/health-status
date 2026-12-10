@@ -1,8 +1,8 @@
 {
- "updated": 1796868018,
+ "updated": 1796868378,
  "gpu": {
   "util": 0,
-  "vram_used": 988,
+  "vram_used": 990,
   "vram_total": 12227,
   "temp": 30
  },
@@ -10,7 +10,7 @@
   "pct": 7
  },
  "ollama_loaded": [],
- "active_model": "claude-sonnet-5-5",
+ "active_model": null,
  "usage_month": [
   {
    "model": "claude-sonnet-5-5",
@@ -48,7 +48,7 @@
   "session_pct": 9,
   "weekly_reset": "Mon 4:00 AM",
   "session_reset": "Wed 11:00 PM",
-  "as_of": "Dec 9 9:00 PM",
+  "as_of": "Dec 9 9:06 PM",
   "live": true
  },
  "headline": "Statute check: FL 456.47 and NH 329:1-d done, 7 findings. Rest of the statutes next.",

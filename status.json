@@ -1,8 +1,8 @@
 {
- "updated": 1796893219,
+ "updated": 1796893578,
  "gpu": {
   "util": 0,
-  "vram_used": 1051,
+  "vram_used": 1054,
   "vram_total": 12227,
   "temp": 29
  },
@@ -42,9 +42,9 @@
  "plan": {
   "weekly_pct": 12,
   "session_pct": 14,
-  "weekly_reset": "Mon 3:59 AM",
-  "session_reset": "Thu 4:09 AM",
-  "as_of": "Dec 10 4:00 AM",
+  "weekly_reset": "Mon 4:00 AM",
+  "session_reset": "Thu 4:10 AM",
+  "as_of": "Dec 10 4:06 AM",
   "live": true
  },
  "headline": "M2 complete: intake questionnaire and guided photos work on fake data; 33 app tests pass. Next: M3 physician review queue.",

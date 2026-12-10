@@ -1,13 +1,13 @@
 {
- "updated": 1796933538,
+ "updated": 1796933899,
  "gpu": {
   "util": 0,
-  "vram_used": 1221,
+  "vram_used": 1227,
   "vram_total": 12227,
   "temp": 29
  },
  "ram": {
-  "pct": 15
+  "pct": 7
  },
  "ollama_loaded": [],
  "active_model": "claude-sonnet-5-5",
@@ -15,12 +15,12 @@
   {
    "model": "claude-sonnet-5-5",
    "provider": "anthropic",
-   "calls": 771,
-   "input": 26799,
-   "output": 502223,
-   "cache_read": 92778697,
-   "cache_write": 2985604,
-   "cost": 46.64
+   "calls": 776,
+   "input": 26811,
+   "output": 504163,
+   "cache_read": 93306393,
+   "cache_write": 2995199,
+   "cost": 46.87
   },
   {
    "model": "qwen36-moe-64k:latest",
@@ -33,18 +33,18 @@
    "cost": 0
   }
  ],
- "cloud_cost_month": 46.64,
- "cloud_tokens_month": 96293323,
+ "cloud_cost_month": 46.87,
+ "cloud_tokens_month": 96832566,
  "budget_usd": 20.0,
  "jobs_total": 10,
  "jobs_done": 10,
  "current": null,
  "plan": {
   "weekly_pct": 16,
-  "session_pct": 1,
-  "weekly_reset": "Mon 4:00 AM",
-  "session_reset": "Thu 8:00 PM",
-  "as_of": "Dec 10 3:12 PM",
+  "session_pct": 2,
+  "weekly_reset": "Mon 3:59 AM",
+  "session_reset": "Thu 7:59 PM",
+  "as_of": "Dec 10 3:18 PM",
   "live": true
  },
  "headline": "Premium look added (ivory and ink, serif headings, minimal). 70 tests pass. Staging updated.",

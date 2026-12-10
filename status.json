@@ -1,5 +1,5 @@
 {
- "updated": 1796870898,
+ "updated": 1796871258,
  "gpu": {
   "util": 0,
   "vram_used": 981,
@@ -10,7 +10,7 @@
   "pct": 7
  },
  "ollama_loaded": [],
- "active_model": "claude-sonnet-5-5",
+ "active_model": null,
  "usage_month": [
   {
    "model": "claude-sonnet-5-5",
@@ -48,7 +48,7 @@
   "session_pct": 11,
   "weekly_reset": "Mon 4:00 AM",
   "session_reset": "Wed 11:00 PM",
-  "as_of": "Dec 9 9:48 PM",
+  "as_of": "Dec 9 9:54 PM",
   "live": true
  },
  "headline": "Statute check: 12 findings so far. Finishing the last few, then milestone 1.",

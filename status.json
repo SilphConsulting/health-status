@@ -1,5 +1,5 @@
 {
- "updated": 1796867565,
+ "updated": 1796867658,
  "gpu": {
   "util": 0,
   "vram_used": 987,
@@ -7,7 +7,7 @@
   "temp": 30
  },
  "ram": {
-  "pct": 6
+  "pct": 7
  },
  "ollama_loaded": [],
  "active_model": "claude-sonnet-5-5",
@@ -15,12 +15,12 @@
   {
    "model": "claude-sonnet-5-5",
    "provider": "anthropic",
-   "calls": 308,
-   "input": 862,
-   "output": 165876,
-   "cache_read": 34246315,
-   "cache_write": 1375807,
-   "cost": 17.92
+   "calls": 310,
+   "input": 866,
+   "output": 166914,
+   "cache_read": 34643233,
+   "cache_write": 1380146,
+   "cost": 18.07
   },
   {
    "model": "qwen36-moe-64k:latest",
@@ -33,8 +33,8 @@
    "cost": 0
   }
  ],
- "cloud_cost_month": 17.92,
- "cloud_tokens_month": 35788860,
+ "cloud_cost_month": 18.07,
+ "cloud_tokens_month": 36191159,
  "budget_usd": 20.0,
  "jobs_total": 7,
  "jobs_done": 0,
@@ -46,9 +46,9 @@
  "plan": {
   "weekly_pct": 10,
   "session_pct": 9,
-  "weekly_reset": "Mon 3:59 AM",
-  "session_reset": "Wed 10:59 PM",
-  "as_of": "Dec 9 8:52 PM",
+  "weekly_reset": "Mon 4:00 AM",
+  "session_reset": "Wed 11:00 PM",
+  "as_of": "Dec 9 8:54 PM",
   "live": true
  },
  "headline": "Statute check: FL 456.47 and NH 329:1-d done, 7 findings. Rest of the statutes next.",

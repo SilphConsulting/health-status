@@ -1,8 +1,8 @@
 {
- "updated": 1796902938,
+ "updated": 1796903298,
  "gpu": {
   "util": 0,
-  "vram_used": 1140,
+  "vram_used": 1143,
   "vram_total": 12227,
   "temp": 29
  },
@@ -44,7 +44,7 @@
   "session_pct": 4,
   "weekly_reset": "Mon 4:00 AM",
   "session_reset": "Thu 9:40 AM",
-  "as_of": "Dec 10 6:42 AM",
+  "as_of": "Dec 10 6:48 AM",
   "live": true
  },
  "headline": "Local audit clean, 42 app + 22 rules tests pass. Next: Lighthouse via Chrome, M4 sandbox prescribing.",

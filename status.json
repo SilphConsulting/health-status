@@ -1,8 +1,8 @@
 {
- "updated": 1796904738,
+ "updated": 1796905098,
  "gpu": {
   "util": 0,
-  "vram_used": 1157,
+  "vram_used": 1160,
   "vram_total": 12227,
   "temp": 29
  },
@@ -15,12 +15,12 @@
   {
    "model": "claude-sonnet-5-5",
    "provider": "anthropic",
-   "calls": 536,
-   "input": 13803,
-   "output": 327450,
-   "cache_read": 61616169,
-   "cache_write": 2091449,
-   "cost": 31.28
+   "calls": 541,
+   "input": 13817,
+   "output": 330720,
+   "cache_read": 62254505,
+   "cache_write": 2112044,
+   "cost": 31.6
   },
   {
    "model": "qwen36-moe-64k:latest",
@@ -33,18 +33,18 @@
    "cost": 0
   }
  ],
- "cloud_cost_month": 31.28,
- "cloud_tokens_month": 64048871,
+ "cloud_cost_month": 31.6,
+ "cloud_tokens_month": 64711086,
  "budget_usd": 20.0,
  "jobs_total": 7,
  "jobs_done": 6,
  "current": null,
  "plan": {
   "weekly_pct": 13,
-  "session_pct": 7,
+  "session_pct": 8,
   "weekly_reset": "Mon 4:00 AM",
   "session_reset": "Thu 9:40 AM",
-  "as_of": "Dec 10 7:12 AM",
+  "as_of": "Dec 10 7:18 AM",
   "live": true
  },
  "headline": "Local audit clean, 42 app + 22 rules tests pass. Next: Lighthouse via Chrome, M4 sandbox prescribing.",

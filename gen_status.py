@@ -25,6 +25,26 @@ for u in cloud:
 cloud_cost=round(sum(u["cost"] for u in cloud),2)
 last=c.execute("select model,max(last_seen) from session_model_usage group by 1 order by 2 desc limit 1").fetchone()
 active=last[0] if last and time.time()-last[1]<600 else None
+
+# Real Claude plan usage via the same OAuth usage endpoint Claude Code reads. Read-only. Token is never written out.
+def plan_usage(fallback):
+    import urllib.request
+    from zoneinfo import ZoneInfo
+    tz=ZoneInfo("America/New_York")
+    def when(iso):
+        t=datetime.datetime.fromisoformat(iso).astimezone(tz)
+        return t.strftime("%a %-I:%M %p")
+    try:
+        tok=json.load(open('/root/.hermes/auth.json'))['credential_pool']['anthropic'][0]['access_token']
+        r=urllib.request.Request('https://api.anthropic.com/api/oauth/usage',headers={'Authorization':'Bearer '+tok,'anthropic-beta':'oauth-2025-04-20','User-Agent':'hermes-status/1.0'})
+        u=json.loads(urllib.request.urlopen(r,timeout=15).read().decode())
+        wk,se=u["seven_day"],u["five_hour"]
+        return {"weekly_pct":round(wk["utilization"]),"session_pct":round(se["utilization"]),
+                "weekly_reset":when(wk["resets_at"]),"session_reset":when(se["resets_at"]),
+                "as_of":datetime.datetime.now(tz).strftime("%b %-d %-I:%M %p"),"live":True}
+    except Exception as e:
+        fb=dict(fallback or {}); fb["live"]=False; return fb
+
 # jobs (maintained by Hermes in jobs.json)
 jobs=json.load(open(os.path.join(HERE,"jobs.json")))
 done=sum(1 for j in jobs["jobs"] if j["status"]=="done")
@@ -36,7 +56,7 @@ out={"updated":int(time.time()),"gpu":gpu,"ram":ram,"ollama_loaded":loaded,"acti
  "usage_month":usage,"cloud_cost_month":cloud_cost,"cloud_tokens_month":sum(u["input"]+u["output"]+u["cache_read"]+u["cache_write"] for u in cloud),
  "budget_usd":BUDGET_USD,"jobs_total":len(jobs["jobs"]),"jobs_done":done,
  "current":{"n":jobs["jobs"].index(cur)+1,"name":cur["name"],"eta_min":eta} if cur else None,
- "plan":jobs.get("plan"),"headline":jobs.get("headline",""),"blockers":jobs.get("blockers",[]),"log":jobs.get("log",[])[-6:],
+ "plan":plan_usage(jobs.get("plan")),"headline":jobs.get("headline",""),"blockers":jobs.get("blockers",[]),"log":jobs.get("log",[])[-6:],
  "jobs":[{"name":j["name"],"status":j["status"]} for j in jobs["jobs"]]}
 json.dump(out,open(os.path.join(HERE,"status.json"),"w"),indent=1)
 print("ok",cloud_cost,done,len(jobs["jobs"]))

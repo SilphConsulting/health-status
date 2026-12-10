@@ -56,7 +56,7 @@ if(d.gpu){$('gpu').textContent=d.gpu.util+'%';bar('gbar',d.gpu.util);$('gsub').t
 $('ram').textContent=d.ram.pct+'%';bar('rbar',d.ram.pct);
 const pl=d.plan||{};$('cost').textContent=(pl.weekly_pct!=null?pl.weekly_pct+'%':'--');bar('cbar',pl.weekly_pct||0);$('csub').textContent=pl.weekly_reset?'WK, RESETS '+pl.weekly_reset.toUpperCase():'';
 $('model').textContent=d.active_model?'Active '+d.active_model:'Idle';$('local').textContent=d.ollama_loaded.length?'Local '+d.ollama_loaded[0]:'Local not loaded';
-$('tok').textContent=pl.as_of?'Claude plan usage entered by hand from the Usage screen, as of '+pl.as_of+'. Session '+pl.session_pct+'% used.':'';
+$('tok').textContent=pl.as_of?(pl.live?'Live from Claude plan meter. ':'Last known (live read failed). ')+'Session '+pl.session_pct+'% used'+(pl.session_reset?', resets '+pl.session_reset:'')+'. As of '+pl.as_of+'.':'';
 $('jobs').innerHTML=d.jobs.map(j=>'<div class="jl '+j.status+'"><span class="dot"></span>'+j.name+'</div>').join('');
 $('blu').className=d.blockers.length?'need':'';$('blu').innerHTML=d.blockers.length?d.blockers.map(b=>'<li>! '+b+'</li>').join(''):'<li class="ok">ALL CLEAR</li>';
 $('log').innerHTML=d.log.slice().reverse().map(l=>'<li>'+l+'</li>').join('')}catch(e){$('upd').textContent='LOAD ERROR';$('upd').className='stale'}}

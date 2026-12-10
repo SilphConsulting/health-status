@@ -1,13 +1,13 @@
 {
- "updated": 1796914098,
+ "updated": 1796914458,
  "gpu": {
   "util": 0,
-  "vram_used": 947,
+  "vram_used": 950,
   "vram_total": 12227,
   "temp": 29
  },
  "ram": {
-  "pct": 7
+  "pct": 6
  },
  "ollama_loaded": [],
  "active_model": null,

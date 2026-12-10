@@ -1,8 +1,8 @@
 {
- "updated": 1796896458,
+ "updated": 1796896818,
  "gpu": {
   "util": 0,
-  "vram_used": 1080,
+  "vram_used": 1083,
   "vram_total": 12227,
   "temp": 29
  },
@@ -10,7 +10,7 @@
   "pct": 7
  },
  "ollama_loaded": [],
- "active_model": "claude-sonnet-5-5",
+ "active_model": null,
  "usage_month": [
   {
    "model": "claude-sonnet-5-5",
@@ -44,7 +44,7 @@
   "session_pct": 2,
   "weekly_reset": "Mon 4:00 AM",
   "session_reset": "Thu 9:40 AM",
-  "as_of": "Dec 10 4:54 AM",
+  "as_of": "Dec 10 5:00 AM",
   "live": true
  },
  "headline": "M3 review queue done on fake data; 37 app + 22 rules tests pass. Next: AI summaries (fake data).",

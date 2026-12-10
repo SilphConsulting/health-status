@@ -1,13 +1,13 @@
 {
- "updated": 1796875994,
+ "updated": 1796876298,
  "gpu": {
   "util": 7,
-  "vram_used": 1406,
+  "vram_used": 1415,
   "vram_total": 12227,
-  "temp": 33
+  "temp": 32
  },
  "ram": {
-  "pct": 6
+  "pct": 7
  },
  "ollama_loaded": [],
  "active_model": "claude-sonnet-5-5",
@@ -15,12 +15,12 @@
   {
    "model": "claude-sonnet-5-5",
    "provider": "anthropic",
-   "calls": 358,
-   "input": 980,
-   "output": 206819,
-   "cache_read": 45675927,
-   "cache_write": 1483655,
-   "cost": 22.37
+   "calls": 361,
+   "input": 988,
+   "output": 211120,
+   "cache_read": 46418441,
+   "cache_write": 1489502,
+   "cost": 22.68
   },
   {
    "model": "qwen36-moe-64k:latest",
@@ -33,22 +33,22 @@
    "cost": 0
   }
  ],
- "cloud_cost_month": 22.37,
- "cloud_tokens_month": 47367381,
+ "cloud_cost_month": 22.68,
+ "cloud_tokens_month": 48120051,
  "budget_usd": 20.0,
  "jobs_total": 7,
  "jobs_done": 1,
  "current": {
   "n": 2,
   "name": "M1: sign-in, roles, installable app shell",
-  "eta_min": 79
+  "eta_min": 74
  },
  "plan": {
   "weekly_pct": 11,
-  "session_pct": 0,
+  "session_pct": 1,
   "weekly_reset": "Mon 4:00 AM",
   "session_reset": "Thu 4:10 AM",
-  "as_of": "Dec 9 11:13 PM",
+  "as_of": "Dec 9 11:18 PM",
   "live": true
  },
  "headline": "M1: roles and security rules done with 15/15 tests passing. Next: sign-in screens.",

@@ -1,8 +1,8 @@
 {
- "updated": 1796884589,
+ "updated": 1796884938,
  "gpu": {
   "util": 0,
-  "vram_used": 1008,
+  "vram_used": 1010,
   "vram_total": 12227,
   "temp": 29
  },
@@ -15,12 +15,12 @@
   {
    "model": "claude-sonnet-5-5",
    "provider": "anthropic",
-   "calls": 441,
-   "input": 4911,
-   "output": 268573,
-   "cache_read": 58174906,
-   "cache_write": 1703783,
-   "cost": 27.88
+   "calls": 442,
+   "input": 4913,
+   "output": 268865,
+   "cache_read": 58214989,
+   "cache_write": 1704737,
+   "cost": 27.9
   },
   {
    "model": "qwen36-moe-64k:latest",
@@ -33,22 +33,22 @@
    "cost": 0
   }
  ],
- "cloud_cost_month": 27.88,
- "cloud_tokens_month": 60152173,
+ "cloud_cost_month": 27.9,
+ "cloud_tokens_month": 60193504,
  "budget_usd": 20.0,
  "jobs_total": 7,
  "jobs_done": 2,
  "current": {
   "n": 3,
   "name": "M2: questionnaire + rules engine + tests (engine done, questionnaire screens next)",
-  "eta_min": 119
+  "eta_min": 113
  },
  "plan": {
   "weekly_pct": 12,
   "session_pct": 11,
   "weekly_reset": "Mon 3:59 AM",
   "session_reset": "Thu 4:09 AM",
-  "as_of": "Dec 10 1:36 AM",
+  "as_of": "Dec 10 1:42 AM",
   "live": true
  },
  "headline": "M1 done. M2 started: safety rules engine built from the spec table (DRAFT, awaiting physician sign-off) with 21 passing tests; next: questionnaire screens.",

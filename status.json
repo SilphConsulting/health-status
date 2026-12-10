@@ -1,53 +1,53 @@
 {
- "updated": 1796908338,
+ "updated": 1796908698,
  "gpu": {
-  "util": 61,
-  "vram_used": 11140,
+  "util": 0,
+  "vram_used": 11144,
   "vram_total": 12227,
-  "temp": 45
+  "temp": 30
  },
  "ram": {
-  "pct": 33
+  "pct": 32
  },
  "ollama_loaded": [
   "qwen36-moe-64k:latest"
  ],
- "active_model": "qwen36-moe-64k:latest",
+ "active_model": "claude-sonnet-5-5",
  "usage_month": [
   {
    "model": "claude-sonnet-5-5",
    "provider": "anthropic",
-   "calls": 587,
-   "input": 15189,
-   "output": 352361,
-   "cache_read": 67473444,
-   "cache_write": 2199932,
-   "cost": 33.82
+   "calls": 590,
+   "input": 15199,
+   "output": 353350,
+   "cache_read": 67922652,
+   "cache_write": 2202983,
+   "cost": 33.98
   },
   {
    "model": "qwen36-moe-64k:latest",
    "provider": "custom",
-   "calls": 16,
-   "input": 156863,
-   "output": 16339,
-   "cache_read": 151579,
+   "calls": 17,
+   "input": 164762,
+   "output": 17899,
+   "cache_read": 170305,
    "cache_write": 0,
    "cost": 0
   }
  ],
- "cloud_cost_month": 33.82,
- "cloud_tokens_month": 70040926,
+ "cloud_cost_month": 33.98,
+ "cloud_tokens_month": 70494184,
  "budget_usd": 20.0,
  "jobs_total": 8,
  "jobs_done": 7,
  "current": null,
  "plan": {
-  "weekly_pct": 13,
-  "session_pct": 11,
-  "weekly_reset": "Mon 4:00 AM",
-  "session_reset": "Thu 9:40 AM",
-  "as_of": "Dec 10 8:12 AM",
-  "live": true
+  "weekly_pct": 10,
+  "session_pct": 6,
+  "weekly_reset": "Mon 3:59 AM",
+  "as_of": "Dec 9 7:47 PM",
+  "live": false,
+  "err": "HTTPError: HTTP Error 401: Unauthorized"
  },
  "headline": "M4 fake checkout and prescribing interface built, 48 app tests pass. Next: M5 follow-up, Lighthouse.",
  "blockers": [],

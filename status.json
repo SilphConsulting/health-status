@@ -1,13 +1,13 @@
 {
- "updated": 1796911578,
+ "updated": 1796911938,
  "gpu": {
-  "util": 52,
-  "vram_used": 11134,
+  "util": 0,
+  "vram_used": 11142,
   "vram_total": 12227,
-  "temp": 47
+  "temp": 31
  },
  "ram": {
-  "pct": 19
+  "pct": 21
  },
  "ollama_loaded": [
   "qwen36-moe-64k:latest"
@@ -27,10 +27,10 @@
   {
    "model": "qwen36-moe-64k:latest",
    "provider": "custom",
-   "calls": 24,
-   "input": 237205,
-   "output": 28896,
-   "cache_read": 207722,
+   "calls": 27,
+   "input": 272563,
+   "output": 35386,
+   "cache_read": 306730,
    "cache_write": 0,
    "cost": 0
   }
@@ -46,7 +46,7 @@
   "session_pct": 12,
   "weekly_reset": "Mon 3:59 AM",
   "session_reset": "Thu 9:39 AM",
-  "as_of": "Dec 10 9:06 AM",
+  "as_of": "Dec 10 9:12 AM",
   "live": true
  },
  "headline": "M5 follow-up core built, 53 app tests pass. Next: staging deploy + audit (Lighthouse needs Linux Chrome).",

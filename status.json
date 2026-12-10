@@ -1,13 +1,13 @@
 {
- "updated": 1796919858,
+ "updated": 1796919874,
  "gpu": {
   "util": 0,
-  "vram_used": 1138,
+  "vram_used": 1139,
   "vram_total": 12227,
   "temp": 29
  },
  "ram": {
-  "pct": 8
+  "pct": 7
  },
  "ollama_loaded": [],
  "active_model": "claude-sonnet-5-5",
@@ -15,12 +15,12 @@
   {
    "model": "claude-sonnet-5-5",
    "provider": "anthropic",
-   "calls": 658,
-   "input": 20319,
-   "output": 375128,
-   "cache_read": 73460101,
-   "cache_write": 2516269,
-   "cost": 37.16
+   "calls": 659,
+   "input": 20321,
+   "output": 376125,
+   "cache_read": 73639934,
+   "cache_write": 2517006,
+   "cost": 37.23
   },
   {
    "model": "qwen36-moe-64k:latest",
@@ -33,29 +33,29 @@
    "cost": 0
   }
  ],
- "cloud_cost_month": 37.16,
- "cloud_tokens_month": 76371817,
+ "cloud_cost_month": 37.23,
+ "cloud_tokens_month": 76553386,
  "budget_usd": 20.0,
  "jobs_total": 9,
- "jobs_done": 8,
+ "jobs_done": 9,
  "current": null,
  "plan": {
   "weekly_pct": 14,
   "session_pct": 6,
-  "weekly_reset": "Mon 4:00 AM",
-  "session_reset": "Thu 3:00 PM",
+  "weekly_reset": "Mon 3:59 AM",
+  "session_reset": "Thu 2:59 PM",
   "as_of": "Dec 10 11:24 AM",
   "live": true
  },
- "headline": "M5 follow-up core built, 53 app tests pass. Next: staging deploy + audit (Lighthouse needs Linux Chrome).",
+ "headline": "Build complete: 9/9 jobs. Private staging deployed; Lighthouse a11y 100. Waiting on physician and counsel review.",
  "blockers": [],
  "log": [
-  "Dec 10: Local audit done (analyze clean, 42 tests, release build, PWA manifest ok); Lighthouse needs Chrome, public deploy deferred",
   "Dec 10: M4 started vendor-neutral: consent and payment gate (unset price blocks checkout), receipts with no drug or condition names, physician-signature check, pharmacy-choice notice, all on fake vendors; 48 app tests pass",
   "Dec 10: Tried Lighthouse with the Windows Chrome from WSL; it cannot launch from there. Needs a Linux Chrome or a desktop-side task, retry later",
   "Dec 10: M5 follow-up core built: photo timeline; refill reminders and check-in schedule stay off until owners set intervals; any reported side effect goes to a physician; 53 app tests pass",
   "Dec 10: Re-verified everything: analyze clean, 53 app tests and 22 rules tests pass, repo clean. Only public deploy and Lighthouse remain, both held (no Linux Chrome libraries, no public deploy before counsel)",
-  "Dec 10: Downloaded a Linux Chrome for Lighthouse but it lacks system libraries (libnspr4 etc.) and I have no root to install them; audit stays local-only, public deploy still deferred"
+  "Dec 10: Downloaded a Linux Chrome for Lighthouse but it lacks system libraries (libnspr4 etc.) and I have no root to install them; audit stays local-only, public deploy still deferred",
+  "Dec 10: Private staging preview deployed (unlisted URL, noindex, expires in 30 days). Lighthouse on mobile settings: accessibility 100, best practices 81, performance 56 (Flutter web load time)"
  ],
  "jobs": [
   {
@@ -92,7 +92,7 @@
   },
   {
    "name": "Staging deploy + audit",
-   "status": "todo"
+   "status": "done"
   }
  ]
 }

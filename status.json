@@ -1,5 +1,5 @@
 {
- "updated": 1796863698,
+ "updated": 1796863713,
  "gpu": {
   "util": 0,
   "vram_used": 973,
@@ -7,7 +7,7 @@
   "temp": 30
  },
  "ram": {
-  "pct": 7
+  "pct": 6
  },
  "ollama_loaded": [],
  "active_model": "claude-sonnet-5-5",
@@ -15,12 +15,12 @@
   {
    "model": "claude-sonnet-5-5",
    "provider": "anthropic",
-   "calls": 297,
-   "input": 834,
-   "output": 155335,
-   "cache_read": 32435732,
-   "cache_write": 1192191,
-   "cost": 16.53
+   "calls": 298,
+   "input": 838,
+   "output": 157863,
+   "cache_read": 32448790,
+   "cache_write": 1352161,
+   "cost": 17.18
   },
   {
    "model": "qwen36-moe-64k:latest",
@@ -33,15 +33,21 @@
    "cost": 0
   }
  ],
- "cloud_cost_month": 16.53,
- "cloud_tokens_month": 33784092,
+ "cloud_cost_month": 17.18,
+ "cloud_tokens_month": 33959652,
  "budget_usd": 20.0,
  "jobs_total": 7,
  "jobs_done": 0,
  "current": {
   "n": 1,
   "name": "Statute check (FL 456.47, NH RSA 329:1-d)",
-  "eta_min": 0
+  "eta_min": 60
+ },
+ "plan": {
+  "weekly_pct": 10,
+  "session_pct": 6,
+  "weekly_reset": "Mon 3:59 AM",
+  "as_of": "Dec 9 7:47 PM"
  },
  "headline": "Setting up. Build starts with the statute check.",
  "blockers": [

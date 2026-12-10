@@ -36,7 +36,7 @@ out={"updated":int(time.time()),"gpu":gpu,"ram":ram,"ollama_loaded":loaded,"acti
  "usage_month":usage,"cloud_cost_month":cloud_cost,"cloud_tokens_month":sum(u["input"]+u["output"]+u["cache_read"]+u["cache_write"] for u in cloud),
  "budget_usd":BUDGET_USD,"jobs_total":len(jobs["jobs"]),"jobs_done":done,
  "current":{"n":jobs["jobs"].index(cur)+1,"name":cur["name"],"eta_min":eta} if cur else None,
- "headline":jobs.get("headline",""),"blockers":jobs.get("blockers",[]),"log":jobs.get("log",[])[-6:],
+ "plan":jobs.get("plan"),"headline":jobs.get("headline",""),"blockers":jobs.get("blockers",[]),"log":jobs.get("log",[])[-6:],
  "jobs":[{"name":j["name"],"status":j["status"]} for j in jobs["jobs"]]}
 json.dump(out,open(os.path.join(HERE,"status.json"),"w"),indent=1)
 print("ok",cloud_cost,done,len(jobs["jobs"]))

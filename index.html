@@ -35,7 +35,7 @@ ul{margin:8px 0 0;padding-left:16px;color:var(--steel);font-size:12px}.need li{c
 <div class="grid">
 <div class="card"><div class="lbl">GPU</div><div class="val" id="gpu"></div><div class="bar"><i id="gbar"></i></div><div class="sub" id="gsub"></div></div>
 <div class="card"><div class="lbl">RAM</div><div class="val" id="ram"></div><div class="bar"><i id="rbar"></i></div><div class="sub">&nbsp;</div></div>
-<div class="card"><div class="lbl">Claude</div><div class="val" id="cost"></div><div class="bar"><i id="cbar"></i></div><div class="sub" id="csub"></div></div>
+<div class="card"><div class="lbl">Claude wk</div><div class="val" id="cost"></div><div class="bar"><i id="cbar"></i></div><div class="sub" id="csub"></div></div>
 </div>
 <div class="card"><div class="lbl">Model</div><span class="pill" id="model"></span><span class="pill" id="local"></span><div class="note" id="tok"></div></div>
 <div class="card"><div class="lbl">Job list</div><div id="jobs" style="margin-top:6px"></div></div>
@@ -54,9 +54,9 @@ $('jname').textContent=d.current?d.current.name:'';
 $('segs').innerHTML=d.jobs.map(j=>'<i class="'+(j.status=='done'?'d':j.status=='running'?'c':'')+'"></i>').join('');
 if(d.gpu){$('gpu').textContent=d.gpu.util+'%';bar('gbar',d.gpu.util);$('gsub').textContent=Math.round(100*d.gpu.vram_used/d.gpu.vram_total)+'% VRAM '+d.gpu.temp+'C'}
 $('ram').textContent=d.ram.pct+'%';bar('rbar',d.ram.pct);
-const pc=100*d.cloud_cost_month/d.budget_usd;$('cost').textContent='$'+d.cloud_cost_month.toFixed(1);bar('cbar',pc);$('csub').textContent='OF $'+d.budget_usd+' EST';
+const pl=d.plan||{};$('cost').textContent=(pl.weekly_pct!=null?pl.weekly_pct+'%':'--');bar('cbar',pl.weekly_pct||0);$('csub').textContent=pl.weekly_reset?'WK, RESETS '+pl.weekly_reset.toUpperCase():'';
 $('model').textContent=d.active_model?'Active '+d.active_model:'Idle';$('local').textContent=d.ollama_loaded.length?'Local '+d.ollama_loaded[0]:'Local not loaded';
-$('tok').textContent=(d.cloud_tokens_month/1e6).toFixed(1)+'M tokens this month, mostly cached. Dollar figure is an estimate from list prices, not a real bill.';
+$('tok').textContent=pl.as_of?'Claude plan usage entered by hand from the Usage screen, as of '+pl.as_of+'. Session '+pl.session_pct+'% used.':'';
 $('jobs').innerHTML=d.jobs.map(j=>'<div class="jl '+j.status+'"><span class="dot"></span>'+j.name+'</div>').join('');
 $('blu').className=d.blockers.length?'need':'';$('blu').innerHTML=d.blockers.length?d.blockers.map(b=>'<li>! '+b+'</li>').join(''):'<li class="ok">ALL CLEAR</li>';
 $('log').innerHTML=d.log.slice().reverse().map(l=>'<li>'+l+'</li>').join('')}catch(e){$('upd').textContent='LOAD ERROR';$('upd').className='stale'}}

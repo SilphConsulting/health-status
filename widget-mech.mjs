@@ -72,11 +72,12 @@ w.addSpacer(9);
 
 const row = w.addStack();
 const gpuP = d.gpu ? d.gpu.util : 0;
-const claudeP = mul(d.cloud_cost_month / d.budget_usd, 100);
+const plan = d.plan || {};
+const claudeP = plan.weekly_pct != null ? plan.weekly_pct : 0;
 const cols = [
   ["GPU", gpuP + "%", gpuP, d.gpu ? Math.round(mul(d.gpu.vram_used / d.gpu.vram_total, 100)) + "% VRAM" : ""],
   ["RAM", d.ram.pct + "%", d.ram.pct, ""],
-  ["CLAUDE", "$" + d.cloud_cost_month.toFixed(1), claudeP, "OF $" + d.budget_usd]
+  ["CLAUDE WK", claudeP + "%", claudeP, plan.weekly_reset ? "RESETS " + plan.weekly_reset.toUpperCase() : ""]
 ];
 for (let i = 0; i < cols.length; i++) {
   const c = cols[i];

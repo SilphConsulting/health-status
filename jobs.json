@@ -7,7 +7,7 @@
   {
    "name": "Statute check (FL 456.47, NH RSA 329:1-d)",
    "status": "running",
-   "started": 1796857147.7217069,
+   "started": 1796863713.1920066,
    "est_minutes": 60
   },
   {
@@ -37,5 +37,11 @@
  ],
  "log": [
   "Dec 9: GitHub, Google Cloud, boot task and update pause set up"
- ]
+ ],
+ "plan": {
+  "weekly_pct": 10,
+  "session_pct": 6,
+  "weekly_reset": "Mon 3:59 AM",
+  "as_of": "Dec 9 7:47 PM"
+ }
 }

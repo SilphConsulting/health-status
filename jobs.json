@@ -76,6 +76,7 @@
   "Dec 10: M4 started vendor-neutral: consent and payment gate (unset price blocks checkout), receipts with no drug or condition names, physician-signature check, pharmacy-choice notice, all on fake vendors; 48 app tests pass",
   "Dec 10: Tried Lighthouse with the Windows Chrome from WSL; it cannot launch from there. Needs a Linux Chrome or a desktop-side task, retry later",
   "Dec 10: M5 follow-up core built: photo timeline; refill reminders and check-in schedule stay off until owners set intervals; any reported side effect goes to a physician; 53 app tests pass"
+  ,"Dec 10: Re-verified everything: analyze clean, 53 app tests and 22 rules tests pass, repo clean. Only public deploy and Lighthouse remain, both held (no Linux Chrome libraries, no public deploy before counsel)"
   ,"Dec 10: Downloaded a Linux Chrome for Lighthouse but it lacks system libraries (libnspr4 etc.) and I have no root to install them; audit stays local-only, public deploy still deferred"
  ],
  "plan": {

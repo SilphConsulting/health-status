@@ -1,26 +1,26 @@
 {
- "updated": 1796915178,
+ "updated": 1796915348,
  "gpu": {
   "util": 0,
-  "vram_used": 957,
+  "vram_used": 959,
   "vram_total": 12227,
   "temp": 29
  },
  "ram": {
-  "pct": 6
+  "pct": 7
  },
  "ollama_loaded": [],
- "active_model": null,
+ "active_model": "claude-sonnet-5-5",
  "usage_month": [
   {
    "model": "claude-sonnet-5-5",
    "provider": "anthropic",
-   "calls": 617,
-   "input": 17739,
-   "output": 361956,
-   "cache_read": 68549624,
-   "cache_write": 2284657,
-   "cost": 34.61
+   "calls": 625,
+   "input": 18997,
+   "output": 363727,
+   "cache_read": 68718912,
+   "cache_write": 2311722,
+   "cost": 34.8
   },
   {
    "model": "qwen36-moe-64k:latest",
@@ -33,28 +33,28 @@
    "cost": 0
   }
  ],
- "cloud_cost_month": 34.61,
- "cloud_tokens_month": 71213976,
+ "cloud_cost_month": 34.8,
+ "cloud_tokens_month": 71413358,
  "budget_usd": 20.0,
  "jobs_total": 9,
  "jobs_done": 8,
  "current": null,
  "plan": {
-  "weekly_pct": 10,
-  "session_pct": 6,
-  "weekly_reset": "Mon 3:59 AM",
-  "as_of": "Dec 9 7:47 PM",
-  "live": false,
-  "err": "TypeError: fromisoformat: argument must be str"
+  "weekly_pct": 14,
+  "session_pct": 0,
+  "weekly_reset": "Mon 4:00 AM",
+  "session_reset": "Thu 3:00 PM",
+  "as_of": "Dec 10 10:09 AM",
+  "live": true
  },
  "headline": "M5 follow-up core built, 53 app tests pass. Next: staging deploy + audit (Lighthouse needs Linux Chrome).",
  "blockers": [],
  "log": [
-  "Dec 10: AI intake summary built on a fake model: flags copied from the rules engine only, prompt carries no flags, unsafe model text falls back to a plain template; 42 app tests pass",
   "Dec 10: Local audit done (analyze clean, 42 tests, release build, PWA manifest ok); Lighthouse needs Chrome, public deploy deferred",
   "Dec 10: M4 started vendor-neutral: consent and payment gate (unset price blocks checkout), receipts with no drug or condition names, physician-signature check, pharmacy-choice notice, all on fake vendors; 48 app tests pass",
   "Dec 10: Tried Lighthouse with the Windows Chrome from WSL; it cannot launch from there. Needs a Linux Chrome or a desktop-side task, retry later",
   "Dec 10: M5 follow-up core built: photo timeline; refill reminders and check-in schedule stay off until owners set intervals; any reported side effect goes to a physician; 53 app tests pass",
+  "Dec 10: Re-verified everything: analyze clean, 53 app tests and 22 rules tests pass, repo clean. Only public deploy and Lighthouse remain, both held (no Linux Chrome libraries, no public deploy before counsel)",
   "Dec 10: Downloaded a Linux Chrome for Lighthouse but it lacks system libraries (libnspr4 etc.) and I have no root to install them; audit stays local-only, public deploy still deferred"
  ],
  "jobs": [

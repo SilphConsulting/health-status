@@ -1,26 +1,26 @@
 {
- "updated": 1796895738,
+ "updated": 1796895874,
  "gpu": {
   "util": 0,
-  "vram_used": 1070,
+  "vram_used": 1075,
   "vram_total": 12227,
   "temp": 29
  },
  "ram": {
-  "pct": 7
+  "pct": 10
  },
  "ollama_loaded": [],
- "active_model": null,
+ "active_model": "claude-sonnet-5-5",
  "usage_month": [
   {
    "model": "claude-sonnet-5-5",
    "provider": "anthropic",
-   "calls": 470,
-   "input": 8695,
-   "output": 286981,
-   "cache_read": 58903332,
-   "cache_write": 1814725,
-   "cost": 28.81
+   "calls": 488,
+   "input": 9973,
+   "output": 302279,
+   "cache_read": 59625374,
+   "cache_write": 1873728,
+   "cost": 29.48
   },
   {
    "model": "qwen36-moe-64k:latest",
@@ -33,29 +33,29 @@
    "cost": 0
   }
  ],
- "cloud_cost_month": 28.81,
- "cloud_tokens_month": 61013733,
+ "cloud_cost_month": 29.48,
+ "cloud_tokens_month": 61811354,
  "budget_usd": 20.0,
  "jobs_total": 7,
- "jobs_done": 4,
+ "jobs_done": 5,
  "current": null,
  "plan": {
-  "weekly_pct": 10,
-  "session_pct": 6,
-  "weekly_reset": "Mon 3:59 AM",
-  "as_of": "Dec 9 7:47 PM",
-  "live": false,
-  "err": "TypeError: fromisoformat: argument must be str"
+  "weekly_pct": 12,
+  "session_pct": 2,
+  "weekly_reset": "Mon 4:00 AM",
+  "session_reset": "Thu 9:40 AM",
+  "as_of": "Dec 10 4:44 AM",
+  "live": true
  },
- "headline": "M2 complete: intake questionnaire and guided photos work on fake data; 33 app tests pass. Next: M3 physician review queue.",
+ "headline": "M3 review queue done on fake data; 37 app + 22 rules tests pass. Next: AI summaries (fake data).",
  "blockers": [],
  "log": [
-  "Dec 9: App now has sign-in screen and role-based home (patient/physician/admin) on fake accounts; 2 app tests + 15 rules tests pass",
   "Dec 10: App can now sign in against the local Firebase emulator (role read from the users record); build, analysis and all tests pass",
   "Dec 10: Safety rules engine written from the spec table (7 medications, red flags, eligibility stops), marked DRAFT pending Marcelo and Arty; 19 new tests, 21 app tests pass",
   "Dec 10: Questionnaire model (age/state/sex, hair-loss module, history, pregnancy branch) maps answers to rule facts; 7 new tests, 28 total pass",
   "Dec 10: Questionnaire screens built (one question at a time, neutral outcome message, no reason shown to patient); linked from patient home; 30 app tests pass",
-  "Dec 10: Guided photo capture built (hair front/top/crown, skin front/left/right, outline, retake, fake camera source for tests); 33 app tests pass"
+  "Dec 10: Guided photo capture built (hair front/top/crown, skin front/left/right, outline, retake, fake camera source for tests); 33 app tests pass",
+  "Dec 10: Physician review queue built: visit rules limit doctors to their licensed states, claim and decide only; queue sorts urgent first then oldest; 22 rules tests and 37 app tests pass"
  ],
  "jobs": [
   {
@@ -76,7 +76,7 @@
   },
   {
    "name": "M3: physician review queue",
-   "status": "todo"
+   "status": "done"
   },
   {
    "name": "M3: AI summaries (fake data)",

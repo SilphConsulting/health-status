@@ -45,7 +45,8 @@
   "Dec 9: Firestore rules for patient/physician/admin roles, 15 emulator tests pass",
   "Dec 9: Firebase project linked (new project id ...-956fb); Windows pause set to Dec 24",
   "Dec 9: App now has sign-in screen and role-based home (patient/physician/admin) on fake accounts; 2 app tests + 15 rules tests pass",
-  "Dec 10: App can now sign in against the local Firebase emulator (role read from the users record); build, analysis and all tests pass"
+  "Dec 10: App can now sign in against the local Firebase emulator (role read from the users record); build, analysis and all tests pass",
+  "Dec 10: Safety rules engine written from the spec table (7 medications, red flags, eligibility stops), marked DRAFT pending Marcelo and Arty; 19 new tests, 21 app tests pass"
  ],
  "plan": {
   "weekly_pct": 10,

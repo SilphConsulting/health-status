@@ -1,13 +1,13 @@
 {
- "updated": 1796927058,
+ "updated": 1796927418,
  "gpu": {
   "util": 0,
-  "vram_used": 1138,
+  "vram_used": 1129,
   "vram_total": 12227,
   "temp": 29
  },
  "ram": {
-  "pct": 7
+  "pct": 6
  },
  "ollama_loaded": [],
  "active_model": "claude-sonnet-5-5",
@@ -44,7 +44,7 @@
   "session_pct": 20,
   "weekly_reset": "Mon 4:00 AM",
   "session_reset": "Thu 3:00 PM",
-  "as_of": "Dec 10 1:24 PM",
+  "as_of": "Dec 10 1:30 PM",
   "live": true
  },
  "headline": "Quick SIG entry (1 PO QD) and 30/60/90-day quantity autofill added. 70 tests pass.",

@@ -1,8 +1,8 @@
 {
- "updated": 1796893578,
+ "updated": 1796893938,
  "gpu": {
   "util": 0,
-  "vram_used": 1054,
+  "vram_used": 1057,
   "vram_total": 12227,
   "temp": 29
  },
@@ -10,7 +10,7 @@
   "pct": 7
  },
  "ollama_loaded": [],
- "active_model": "claude-sonnet-5-5",
+ "active_model": null,
  "usage_month": [
   {
    "model": "claude-sonnet-5-5",
@@ -40,12 +40,12 @@
  "jobs_done": 4,
  "current": null,
  "plan": {
-  "weekly_pct": 12,
-  "session_pct": 14,
-  "weekly_reset": "Mon 4:00 AM",
-  "session_reset": "Thu 4:10 AM",
-  "as_of": "Dec 10 4:06 AM",
-  "live": true
+  "weekly_pct": 10,
+  "session_pct": 6,
+  "weekly_reset": "Mon 3:59 AM",
+  "as_of": "Dec 9 7:47 PM",
+  "live": false,
+  "err": "TypeError: fromisoformat: argument must be str"
  },
  "headline": "M2 complete: intake questionnaire and guided photos work on fake data; 33 app tests pass. Next: M3 physician review queue.",
  "blockers": [],

@@ -1,16 +1,16 @@
 {
- "updated": 1796880258,
+ "updated": 1796880618,
  "gpu": {
   "util": 0,
-  "vram_used": 1183,
+  "vram_used": 1185,
   "vram_total": 12227,
-  "temp": 30
+  "temp": 29
  },
  "ram": {
   "pct": 7
  },
  "ollama_loaded": [],
- "active_model": "claude-sonnet-5-5",
+ "active_model": null,
  "usage_month": [
   {
    "model": "claude-sonnet-5-5",
@@ -41,14 +41,14 @@
  "current": {
   "n": 2,
   "name": "M1: sign-in, roles, installable app shell",
-  "eta_min": 8
+  "eta_min": 2
  },
  "plan": {
   "weekly_pct": 11,
   "session_pct": 8,
   "weekly_reset": "Mon 4:00 AM",
   "session_reset": "Thu 4:10 AM",
-  "as_of": "Dec 10 12:24 AM",
+  "as_of": "Dec 10 12:30 AM",
   "live": true
  },
  "headline": "M1: sign-in screen and role-based app shell built on fake accounts; all tests pass. Next: wire real Firebase Auth emulator, then M2.",

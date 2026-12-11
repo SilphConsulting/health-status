@@ -1,5 +1,5 @@
 {
- "headline": "Phase 2 under way: job 11 of 14 done (pharmacy messages back to us). Next: security hardening in the app.",
+ "headline": "Phase 2 under way: job 12 of 14 done (security hardening in the app). Next: troubleshooting tools.",
  "blockers": [],
  "jobs": [
   {
@@ -129,7 +129,8 @@
   },
   {
    "name": "Phase 2 - 12: Security hardening in the app",
-   "status": "todo",
+   "status": "done",
+   "started": 1797000900,
    "est_minutes": 90
   },
   {
@@ -173,6 +174,7 @@
   "Dec 11: Phase 2 job 3 done: patient mobile number is asked after the ID check (validated US format), shown to the physician, carried onto the prescription, and an order without a valid phone is refused; prescriber callback phone is an empty placeholder until chosen. 78 app tests pass."
 ,
   "Dec 10: New visual theme across patient, physician and admin screens; fonts bundled, no third-party font loading.",
+  "Dec 11: Phase 2 job 12 done: physicians, pharmacists and admins must pass a second sign-in step (fake code; locks after 5 wrong tries), idle sessions sign out after a placeholder 15 minutes, sign-out empties in-memory data, photos use signed 5-minute links with storage rules denying direct reads, release build has no service worker, and logs and error reports are scrubbed of patient details. 173 app tests and 32 rules tests pass.",
   "Dec 10: Phase 2 plan written (14 jobs). Google billing linked to the Firebase project. Build worker switched to Phase 2.",
   "Dec 10: Phase 2 job 1 done: visits, decisions and pharmacy choice now survive a reload (saved in the local emulator), with a reset-to-demo command. 73 app tests and 23 rules tests pass."
   ,"Dec 11: Phase 2 job 2 done: per-role security rules for messages, prescriptions, provider records, pharmacist and an append-only audit trail (admins cannot read clinical content); app records view, claim, prescribe, decline and pharmacy changes with no patient text. 76 app tests and 31 rules tests pass."

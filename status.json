@@ -1,26 +1,26 @@
 {
- "updated": 1796986458,
+ "updated": 1796986803,
  "gpu": {
   "util": 0,
-  "vram_used": 1027,
+  "vram_used": 1035,
   "vram_total": 12227,
   "temp": 27
  },
  "ram": {
-  "pct": 7
+  "pct": 8
  },
  "ollama_loaded": [],
- "active_model": null,
+ "active_model": "claude-sonnet-5-5",
  "usage_month": [
   {
    "model": "claude-sonnet-5-5",
    "provider": "anthropic",
-   "calls": 1178,
-   "input": 59301,
-   "output": 804197,
-   "cache_read": 130013000,
-   "cache_write": 4573162,
-   "cost": 68.39
+   "calls": 1207,
+   "input": 60992,
+   "output": 829900,
+   "cache_read": 131676188,
+   "cache_write": 4664987,
+   "cost": 69.63
   },
   {
    "model": "qwen36-moe-64k:latest",
@@ -33,21 +33,21 @@
    "cost": 0
   }
  ],
- "cloud_cost_month": 68.39,
- "cloud_tokens_month": 135449660,
+ "cloud_cost_month": 69.63,
+ "cloud_tokens_month": 137232067,
  "budget_usd": 20.0,
  "jobs_total": 24,
- "jobs_done": 21,
+ "jobs_done": 22,
  "current": null,
  "plan": {
-  "weekly_pct": 21,
-  "session_pct": 19,
-  "weekly_reset": "Mon 4:00 AM",
-  "session_reset": "Fri 6:00 AM",
-  "as_of": "Dec 11 5:54 AM",
-  "live": true
+  "weekly_pct": 10,
+  "session_pct": 6,
+  "weekly_reset": "Mon 3:59 AM",
+  "as_of": "Dec 9 7:47 PM",
+  "live": false,
+  "err": "TypeError: fromisoformat: argument must be str"
  },
- "headline": "Phase 2 under way: job 11 of 14 done (pharmacy messages back to us). Next: security hardening in the app.",
+ "headline": "Phase 2 under way: job 12 of 14 done (security hardening in the app). Next: troubleshooting tools.",
  "blockers": [],
  "log": [
   "Dec 11: Phase 2 job 6 done: patients choose a shipping address after picking a pharmacy; a PO box or an address different from the ID needs a (fake) text code and flags the visit for pharmacist review, addresses outside served states are refused, and the physician page shows it. 101 app tests and 31 rules tests pass.",
@@ -144,7 +144,7 @@
   },
   {
    "name": "Phase 2 - 12: Security hardening in the app",
-   "status": "todo"
+   "status": "done"
   },
   {
    "name": "Phase 2 - 13: Troubleshooting tools",

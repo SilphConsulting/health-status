@@ -1,8 +1,8 @@
 {
- "updated": 1796975298,
+ "updated": 1796975658,
  "gpu": {
   "util": 0,
-  "vram_used": 1175,
+  "vram_used": 1177,
   "vram_total": 12227,
   "temp": 28
  },
@@ -10,7 +10,7 @@
   "pct": 7
  },
  "ollama_loaded": [],
- "active_model": "claude-sonnet-5-5",
+ "active_model": null,
  "usage_month": [
   {
    "model": "claude-sonnet-5-5",
@@ -44,7 +44,7 @@
   "session_pct": 9,
   "weekly_reset": "Mon 4:00 AM",
   "session_reset": "Fri 6:00 AM",
-  "as_of": "Dec 11 2:48 AM",
+  "as_of": "Dec 11 2:54 AM",
   "live": true
  },
  "headline": "Phase 2 under way: job 6 of 14 done (shipping address safeguards). Next: provider roster and license tracking.",

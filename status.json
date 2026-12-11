@@ -1,8 +1,8 @@
 {
- "updated": 1796966298,
+ "updated": 1796966658,
  "gpu": {
   "util": 0,
-  "vram_used": 1054,
+  "vram_used": 1055,
   "vram_total": 12227,
   "temp": 28
  },
@@ -44,7 +44,7 @@
   "session_pct": 20,
   "weekly_reset": "Mon 4:00 AM",
   "session_reset": "Fri 1:00 AM",
-  "as_of": "Dec 11 12:18 AM",
+  "as_of": "Dec 11 12:24 AM",
   "live": true
  },
  "headline": "Phase 2 under way: job 1 of 14 done (data now persists). Next: security rules and audit trail.",

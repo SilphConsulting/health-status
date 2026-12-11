@@ -1,5 +1,5 @@
 {
- "headline": "Phase 2 under way: job 6 of 14 done (shipping address safeguards). Next: provider roster and license tracking.",
+ "headline": "Phase 2 under way: job 7 of 14 done (provider roster and licenses). Next: clinician onboarding.",
  "blockers": [],
  "jobs": [
   {
@@ -99,7 +99,8 @@
   },
   {
    "name": "Phase 2 - 7: Provider roster and license tracking",
-   "status": "todo",
+   "status": "done",
+   "started": 1797070000,
    "est_minutes": 75
   },
   {
@@ -174,6 +175,7 @@
   ,"Dec 11: Phase 2 job 5 done: patients get a Billing and membership page (first-visit fee plus monthly plan from config, 'charged only after physician approves' wording, payment history with neutral receipts, one-tap pause and cancel). Prices stay unset until Bruno decides. 91 app tests pass."
   ,"Dec 11: Phase 2 job 4 done: patients get a My prescriptions page (signed, sent, filled, shipped from a fake pharmacy feed; refills left; days left) and a Request refill button that lands in the physician queue for approval. 86 app tests and 31 rules tests pass."
   ,"Dec 11: Phase 2 job 6 done: patients choose a shipping address after picking a pharmacy; a PO box or an address different from the ID needs a (fake) text code and flags the visit for pharmacist review, addresses outside served states are refused, and the physician page shows it. 101 app tests and 31 rules tests pass."
+  ,"Dec 11: Phase 2 job 7 done: license records per state with expiry, renewal alerts, and new assignments pause automatically when a license is expired, missing or the provider is not approved; providers see their own licenses and patients, admin sees all providers (counts only for patients). 109 app tests pass."
  ],
  "plan": {
   "weekly_pct": 10,

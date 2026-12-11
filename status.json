@@ -1,13 +1,13 @@
 {
- "updated": 1796962901,
+ "updated": 1796963058,
  "gpu": {
   "util": 0,
-  "vram_used": 1271,
+  "vram_used": 1272,
   "vram_total": 12227,
   "temp": 28
  },
  "ram": {
-  "pct": 6
+  "pct": 7
  },
  "ollama_loaded": [],
  "active_model": "claude-sonnet-5-5",
@@ -15,12 +15,12 @@
   {
    "model": "claude-sonnet-5-5",
    "provider": "anthropic",
-   "calls": 908,
-   "input": 40785,
-   "output": 605016,
-   "cache_read": 109807006,
-   "cache_write": 3695902,
-   "cost": 56.0
+   "calls": 916,
+   "input": 40803,
+   "output": 613019,
+   "cache_read": 112337085,
+   "cache_write": 3723573,
+   "cost": 56.98
   },
   {
    "model": "qwen36-moe-64k:latest",
@@ -33,18 +33,18 @@
    "cost": 0
   }
  ],
- "cloud_cost_month": 56.0,
- "cloud_tokens_month": 114148709,
+ "cloud_cost_month": 56.98,
+ "cloud_tokens_month": 116714480,
  "budget_usd": 20.0,
  "jobs_total": 24,
  "jobs_done": 10,
  "current": null,
  "plan": {
   "weekly_pct": 18,
-  "session_pct": 14,
-  "weekly_reset": "Mon 4:00 AM",
-  "session_reset": "Fri 1:00 AM",
-  "as_of": "Dec 10 11:21 PM",
+  "session_pct": 15,
+  "weekly_reset": "Mon 3:59 AM",
+  "session_reset": "Fri 12:59 AM",
+  "as_of": "Dec 10 11:24 PM",
   "live": true
  },
  "headline": "Phase 2 build queued: 14 jobs (security, prescriptions history, provider and pharmacist portals, live data). Beta complete.",

@@ -1,13 +1,13 @@
 {
- "updated": 1796962698,
+ "updated": 1796962901,
  "gpu": {
   "util": 0,
-  "vram_used": 1268,
+  "vram_used": 1271,
   "vram_total": 12227,
   "temp": 28
  },
  "ram": {
-  "pct": 7
+  "pct": 6
  },
  "ollama_loaded": [],
  "active_model": "claude-sonnet-5-5",
@@ -15,12 +15,12 @@
   {
    "model": "claude-sonnet-5-5",
    "provider": "anthropic",
-   "calls": 905,
-   "input": 40779,
-   "output": 600217,
-   "cache_read": 108908492,
-   "cache_write": 3687004,
-   "cost": 55.62
+   "calls": 908,
+   "input": 40785,
+   "output": 605016,
+   "cache_read": 109807006,
+   "cache_write": 3695902,
+   "cost": 56.0
   },
   {
    "model": "qwen36-moe-64k:latest",
@@ -33,29 +33,29 @@
    "cost": 0
   }
  ],
- "cloud_cost_month": 55.62,
- "cloud_tokens_month": 113236492,
+ "cloud_cost_month": 56.0,
+ "cloud_tokens_month": 114148709,
  "budget_usd": 20.0,
- "jobs_total": 10,
+ "jobs_total": 24,
  "jobs_done": 10,
  "current": null,
  "plan": {
   "weekly_pct": 18,
-  "session_pct": 13,
+  "session_pct": 14,
   "weekly_reset": "Mon 4:00 AM",
   "session_reset": "Fri 1:00 AM",
-  "as_of": "Dec 10 11:18 PM",
+  "as_of": "Dec 10 11:21 PM",
   "live": true
  },
- "headline": "Premium look added (ivory and ink, serif headings, minimal). 70 tests pass. Staging updated.",
+ "headline": "Phase 2 build queued: 14 jobs (security, prescriptions history, provider and pharmacist portals, live data). Beta complete.",
  "blockers": [],
  "log": [
-  "Dec 10: Bruno tried staging: patient flow ends at 'physician will review', physician can only claim, admin is empty. Photos, summary, checkout and follow-up exist as tested modules but are not connected. Added job 10 to wire them together.",
   "Dec 10: Wired end to end. Patient: questions, photos, consent, sandbox payment, status screen. Physician: visit page with plain-language flags, claim, approve or decline. Patient sees the decision. Admin home. Sign-in polish. 56 app tests pass (3 end-to-end).",
   "Dec 10: Intake now starts with an ID check (test IDs); age and home state come from it, current-state question kept. 60 app tests pass.",
   "Dec 10: Physician can prescribe combinations; review page shows patient name/DOB/address, prescriber license/NPI, pharmacy, SIG, quantity, days supply, refills. Patient sees the Rx, can change pharmacy, and the preference is saved. 65 app tests pass.",
   "Dec 10: Physicians can type SIG abbreviations (1 PO QD, 1 PO BID, 1 ML TOP BID...) that expand to full directions; picking 30, 60 or 90 days fills the quantity from the SIG. 70 app tests pass.",
-  "Dec 10: New visual theme across patient, physician and admin screens; fonts bundled, no third-party font loading."
+  "Dec 10: New visual theme across patient, physician and admin screens; fonts bundled, no third-party font loading.",
+  "Dec 10: Phase 2 plan written (14 jobs). Google billing linked to the Firebase project. Build worker switched to Phase 2."
  ],
  "jobs": [
   {
@@ -97,6 +97,62 @@
   {
    "name": "Wire it end to end: patient flow, physician decision, admin home, UI polish",
    "status": "done"
+  },
+  {
+   "name": "Phase 2 - 1: Persistence on the emulator",
+   "status": "todo"
+  },
+  {
+   "name": "Phase 2 - 2: Security rules v2 and audit trail",
+   "status": "todo"
+  },
+  {
+   "name": "Phase 2 - 3: Phone number and contact data",
+   "status": "todo"
+  },
+  {
+   "name": "Phase 2 - 4: Patient prescription history and refills",
+   "status": "todo"
+  },
+  {
+   "name": "Phase 2 - 5: Patient billing and membership view (sandbox)",
+   "status": "todo"
+  },
+  {
+   "name": "Phase 2 - 6: Shipping address safeguards",
+   "status": "todo"
+  },
+  {
+   "name": "Phase 2 - 7: Provider roster and license tracking",
+   "status": "todo"
+  },
+  {
+   "name": "Phase 2 - 8: Clinician onboarding (admin)",
+   "status": "todo"
+  },
+  {
+   "name": "Phase 2 - 9: Messaging with routing lanes",
+   "status": "todo"
+  },
+  {
+   "name": "Phase 2 - 10: Pharmacist role and portal",
+   "status": "todo"
+  },
+  {
+   "name": "Phase 2 - 11: Pharmacy messages back to us",
+   "status": "todo"
+  },
+  {
+   "name": "Phase 2 - 12: Security hardening in the app",
+   "status": "todo"
+  },
+  {
+   "name": "Phase 2 - 13: Troubleshooting tools",
+   "status": "todo"
+  },
+  {
+   "name": "Phase 2 - 14: Phase 2 staging deploy and audit",
+   "status": "todo"
   }
  ]
 }

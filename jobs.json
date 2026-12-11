@@ -1,5 +1,5 @@
 {
- "headline": "Premium look added (ivory and ink, serif headings, minimal). 70 tests pass. Staging updated.",
+ "headline": "Phase 2 build queued: 14 jobs (security, prescriptions history, provider and pharmacist portals, live data). Beta complete.",
  "blockers": [],
  "jobs": [
   {
@@ -60,6 +60,76 @@
    "name": "Wire it end to end: patient flow, physician decision, admin home, UI polish",
    "status": "done",
    "est_minutes": 240
+  },
+  {
+   "name": "Phase 2 - 1: Persistence on the emulator",
+   "status": "todo",
+   "est_minutes": 90
+  },
+  {
+   "name": "Phase 2 - 2: Security rules v2 and audit trail",
+   "status": "todo",
+   "est_minutes": 60
+  },
+  {
+   "name": "Phase 2 - 3: Phone number and contact data",
+   "status": "todo",
+   "est_minutes": 45
+  },
+  {
+   "name": "Phase 2 - 4: Patient prescription history and refills",
+   "status": "todo",
+   "est_minutes": 90
+  },
+  {
+   "name": "Phase 2 - 5: Patient billing and membership view (sandbox)",
+   "status": "todo",
+   "est_minutes": 60
+  },
+  {
+   "name": "Phase 2 - 6: Shipping address safeguards",
+   "status": "todo",
+   "est_minutes": 60
+  },
+  {
+   "name": "Phase 2 - 7: Provider roster and license tracking",
+   "status": "todo",
+   "est_minutes": 75
+  },
+  {
+   "name": "Phase 2 - 8: Clinician onboarding (admin)",
+   "status": "todo",
+   "est_minutes": 75
+  },
+  {
+   "name": "Phase 2 - 9: Messaging with routing lanes",
+   "status": "todo",
+   "est_minutes": 90
+  },
+  {
+   "name": "Phase 2 - 10: Pharmacist role and portal",
+   "status": "todo",
+   "est_minutes": 90
+  },
+  {
+   "name": "Phase 2 - 11: Pharmacy messages back to us",
+   "status": "todo",
+   "est_minutes": 60
+  },
+  {
+   "name": "Phase 2 - 12: Security hardening in the app",
+   "status": "todo",
+   "est_minutes": 90
+  },
+  {
+   "name": "Phase 2 - 13: Troubleshooting tools",
+   "status": "todo",
+   "est_minutes": 75
+  },
+  {
+   "name": "Phase 2 - 14: Phase 2 staging deploy and audit",
+   "status": "todo",
+   "est_minutes": 45
   }
  ],
  "log": [
@@ -89,7 +159,8 @@
   "Dec 10: Intake now starts with an ID check (test IDs); age and home state come from it, current-state question kept. 60 app tests pass.",
   "Dec 10: Physician can prescribe combinations; review page shows patient name/DOB/address, prescriber license/NPI, pharmacy, SIG, quantity, days supply, refills. Patient sees the Rx, can change pharmacy, and the preference is saved. 65 app tests pass.",
   "Dec 10: Physicians can type SIG abbreviations (1 PO QD, 1 PO BID, 1 ML TOP BID...) that expand to full directions; picking 30, 60 or 90 days fills the quantity from the SIG. 70 app tests pass.",
-  "Dec 10: New visual theme across patient, physician and admin screens; fonts bundled, no third-party font loading."
+  "Dec 10: New visual theme across patient, physician and admin screens; fonts bundled, no third-party font loading.",
+  "Dec 10: Phase 2 plan written (14 jobs). Google billing linked to the Firebase project. Build worker switched to Phase 2."
  ],
  "plan": {
   "weekly_pct": 10,

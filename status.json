@@ -1,8 +1,8 @@
 {
- "updated": 1796950458,
+ "updated": 1796950818,
  "gpu": {
   "util": 0,
-  "vram_used": 1162,
+  "vram_used": 1163,
   "vram_total": 12227,
   "temp": 29
  },
@@ -10,7 +10,7 @@
   "pct": 7
  },
  "ollama_loaded": [],
- "active_model": "claude-sonnet-5-5",
+ "active_model": null,
  "usage_month": [
   {
    "model": "claude-sonnet-5-5",
@@ -40,12 +40,12 @@
  "jobs_done": 10,
  "current": null,
  "plan": {
-  "weekly_pct": 17,
-  "session_pct": 7,
-  "weekly_reset": "Mon 4:00 AM",
-  "session_reset": "Thu 8:00 PM",
-  "as_of": "Dec 10 7:54 PM",
-  "live": true
+  "weekly_pct": 10,
+  "session_pct": 6,
+  "weekly_reset": "Mon 3:59 AM",
+  "as_of": "Dec 9 7:47 PM",
+  "live": false,
+  "err": "TypeError: fromisoformat: argument must be str"
  },
  "headline": "Premium look added (ivory and ink, serif headings, minimal). 70 tests pass. Staging updated.",
  "blockers": [],

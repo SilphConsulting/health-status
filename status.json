@@ -1,13 +1,13 @@
 {
- "updated": 1796982138,
+ "updated": 1796982498,
  "gpu": {
   "util": 0,
-  "vram_used": 1270,
+  "vram_used": 1271,
   "vram_total": 12227,
   "temp": 27
  },
  "ram": {
-  "pct": 7
+  "pct": 8
  },
  "ollama_loaded": [],
  "active_model": null,
@@ -44,7 +44,7 @@
   "session_pct": 14,
   "weekly_reset": "Mon 4:00 AM",
   "session_reset": "Fri 6:00 AM",
-  "as_of": "Dec 11 4:42 AM",
+  "as_of": "Dec 11 4:48 AM",
   "live": true
  },
  "headline": "Phase 2 under way: job 9 of 14 done (messaging with routing lanes). Next: pharmacist role and portal.",

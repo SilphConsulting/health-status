@@ -1,13 +1,13 @@
 {
- "updated": 1796986819,
+ "updated": 1796987179,
  "gpu": {
   "util": 0,
-  "vram_used": 1035,
+  "vram_used": 1042,
   "vram_total": 12227,
   "temp": 27
  },
  "ram": {
-  "pct": 8
+  "pct": 7
  },
  "ollama_loaded": [],
  "active_model": "claude-sonnet-5-5",
@@ -44,7 +44,7 @@
   "session_pct": 0,
   "weekly_reset": "Mon 3:59 AM",
   "session_reset": "Fri 10:59 AM",
-  "as_of": "Dec 11 6:00 AM",
+  "as_of": "Dec 11 6:06 AM",
   "live": true
  },
  "headline": "Phase 2 under way: job 12 of 14 done (security hardening in the app). Next: troubleshooting tools.",

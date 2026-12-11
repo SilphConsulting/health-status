@@ -1,8 +1,8 @@
 {
- "updated": 1796970979,
+ "updated": 1796971338,
  "gpu": {
   "util": 0,
-  "vram_used": 1143,
+  "vram_used": 1149,
   "vram_total": 12227,
   "temp": 28
  },
@@ -42,9 +42,9 @@
  "plan": {
   "weekly_pct": 20,
   "session_pct": 5,
-  "weekly_reset": "Mon 3:59 AM",
-  "session_reset": "Fri 5:59 AM",
-  "as_of": "Dec 11 1:36 AM",
+  "weekly_reset": "Mon 4:00 AM",
+  "session_reset": "Fri 6:00 AM",
+  "as_of": "Dec 11 1:42 AM",
   "live": true
  },
  "headline": "Phase 2 under way: job 4 of 14 done (prescription history and refills). Next: patient billing and membership view.",

@@ -1,16 +1,16 @@
 {
- "updated": 1797004458,
+ "updated": 1797004818,
  "gpu": {
   "util": 0,
-  "vram_used": 1111,
+  "vram_used": 1112,
   "vram_total": 12227,
-  "temp": 27
+  "temp": 26
  },
  "ram": {
   "pct": 7
  },
  "ollama_loaded": [],
- "active_model": "claude-sonnet-5-5",
+ "active_model": null,
  "usage_month": [
   {
    "model": "claude-sonnet-5-5",
@@ -40,12 +40,12 @@
  "jobs_done": 24,
  "current": null,
  "plan": {
-  "weekly_pct": 23,
-  "session_pct": 9,
-  "weekly_reset": "Mon 4:00 AM",
-  "session_reset": "Fri 11:00 AM",
-  "as_of": "Dec 11 10:54 AM",
-  "live": true
+  "weekly_pct": 10,
+  "session_pct": 6,
+  "weekly_reset": "Mon 3:59 AM",
+  "as_of": "Dec 9 7:47 PM",
+  "live": false,
+  "err": "TypeError: fromisoformat: argument must be str"
  },
  "headline": "Phase 2 complete: all 14 jobs done and deployed to the private staging preview. 181 app tests and 32 rules tests pass.",
  "blockers": [],

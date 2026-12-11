@@ -1,8 +1,8 @@
 {
- "updated": 1796974578,
+ "updated": 1796974807,
  "gpu": {
   "util": 0,
-  "vram_used": 1166,
+  "vram_used": 1170,
   "vram_total": 12227,
   "temp": 28
  },
@@ -10,17 +10,17 @@
   "pct": 7
  },
  "ollama_loaded": [],
- "active_model": null,
+ "active_model": "claude-sonnet-5-5",
  "usage_month": [
   {
    "model": "claude-sonnet-5-5",
    "provider": "anthropic",
-   "calls": 1044,
-   "input": 49235,
-   "output": 705984,
-   "cache_read": 122966147,
-   "cache_write": 4141645,
-   "cost": 63.16
+   "calls": 1068,
+   "input": 50916,
+   "output": 726096,
+   "cache_read": 124139567,
+   "cache_write": 4218697,
+   "cost": 64.11
   },
   {
    "model": "qwen36-moe-64k:latest",
@@ -33,29 +33,29 @@
    "cost": 0
   }
  ],
- "cloud_cost_month": 63.16,
- "cloud_tokens_month": 127863011,
+ "cloud_cost_month": 64.11,
+ "cloud_tokens_month": 129135276,
  "budget_usd": 20.0,
  "jobs_total": 24,
- "jobs_done": 15,
+ "jobs_done": 16,
  "current": null,
  "plan": {
   "weekly_pct": 20,
-  "session_pct": 7,
+  "session_pct": 9,
   "weekly_reset": "Mon 4:00 AM",
   "session_reset": "Fri 6:00 AM",
-  "as_of": "Dec 11 2:36 AM",
+  "as_of": "Dec 11 2:40 AM",
   "live": true
  },
- "headline": "Phase 2 under way: job 5 of 14 done (billing and membership view). Next: shipping address safeguards.",
+ "headline": "Phase 2 under way: job 6 of 14 done (shipping address safeguards). Next: provider roster and license tracking.",
  "blockers": [],
  "log": [
-  "Dec 10: New visual theme across patient, physician and admin screens; fonts bundled, no third-party font loading.",
   "Dec 10: Phase 2 plan written (14 jobs). Google billing linked to the Firebase project. Build worker switched to Phase 2.",
   "Dec 10: Phase 2 job 1 done: visits, decisions and pharmacy choice now survive a reload (saved in the local emulator), with a reset-to-demo command. 73 app tests and 23 rules tests pass.",
   "Dec 11: Phase 2 job 2 done: per-role security rules for messages, prescriptions, provider records, pharmacist and an append-only audit trail (admins cannot read clinical content); app records view, claim, prescribe, decline and pharmacy changes with no patient text. 76 app tests and 31 rules tests pass.",
   "Dec 11: Phase 2 job 5 done: patients get a Billing and membership page (first-visit fee plus monthly plan from config, 'charged only after physician approves' wording, payment history with neutral receipts, one-tap pause and cancel). Prices stay unset until Bruno decides. 91 app tests pass.",
-  "Dec 11: Phase 2 job 4 done: patients get a My prescriptions page (signed, sent, filled, shipped from a fake pharmacy feed; refills left; days left) and a Request refill button that lands in the physician queue for approval. 86 app tests and 31 rules tests pass."
+  "Dec 11: Phase 2 job 4 done: patients get a My prescriptions page (signed, sent, filled, shipped from a fake pharmacy feed; refills left; days left) and a Request refill button that lands in the physician queue for approval. 86 app tests and 31 rules tests pass.",
+  "Dec 11: Phase 2 job 6 done: patients choose a shipping address after picking a pharmacy; a PO box or an address different from the ID needs a (fake) text code and flags the visit for pharmacist review, addresses outside served states are refused, and the physician page shows it. 101 app tests and 31 rules tests pass."
  ],
  "jobs": [
   {
@@ -120,7 +120,7 @@
   },
   {
    "name": "Phase 2 - 6: Shipping address safeguards",
-   "status": "todo"
+   "status": "done"
   },
   {
    "name": "Phase 2 - 7: Provider roster and license tracking",

@@ -1,8 +1,8 @@
 {
- "updated": 1797027858,
+ "updated": 1797028218,
  "gpu": {
   "util": 0,
-  "vram_used": 1272,
+  "vram_used": 1276,
   "vram_total": 12227,
   "temp": 27
  },
@@ -10,17 +10,17 @@
   "pct": 8
  },
  "ollama_loaded": [],
- "active_model": null,
+ "active_model": "claude-sonnet-5-5",
  "usage_month": [
   {
    "model": "claude-sonnet-5-5",
    "provider": "anthropic",
-   "calls": 1452,
-   "input": 95883,
-   "output": 927717,
-   "cache_read": 155490370,
-   "cache_write": 5861049,
-   "cost": 82.83
+   "calls": 1458,
+   "input": 97532,
+   "output": 928758,
+   "cache_read": 155724597,
+   "cache_write": 6056019,
+   "cost": 83.65
   },
   {
    "model": "qwen36-moe-64k:latest",
@@ -33,19 +33,19 @@
    "cost": 0
   }
  ],
- "cloud_cost_month": 82.83,
- "cloud_tokens_month": 162375019,
+ "cloud_cost_month": 83.65,
+ "cloud_tokens_month": 162806906,
  "budget_usd": 20.0,
  "jobs_total": 24,
  "jobs_done": 24,
  "current": null,
  "plan": {
-  "weekly_pct": 10,
-  "session_pct": 6,
-  "weekly_reset": "Mon 3:59 AM",
-  "as_of": "Dec 9 7:47 PM",
-  "live": false,
-  "err": "HTTPError: HTTP Error 429: Too Many Requests"
+  "weekly_pct": 26,
+  "session_pct": 5,
+  "weekly_reset": "Mon 4:00 AM",
+  "session_reset": "Fri 9:10 PM",
+  "as_of": "Dec 11 5:30 PM",
+  "live": true
  },
  "headline": "Phase 2 complete: all 14 jobs done and deployed to the private staging preview. 181 app tests and 32 rules tests pass.",
  "blockers": [],

@@ -1,26 +1,26 @@
 {
- "updated": 1796972418,
+ "updated": 1796972778,
  "gpu": {
   "util": 0,
-  "vram_used": 1159,
+  "vram_used": 1161,
   "vram_total": 12227,
   "temp": 28
  },
  "ram": {
-  "pct": 7
+  "pct": 9
  },
  "ollama_loaded": [],
- "active_model": null,
+ "active_model": "claude-sonnet-5-5",
  "usage_month": [
   {
    "model": "claude-sonnet-5-5",
    "provider": "anthropic",
-   "calls": 1031,
-   "input": 47576,
-   "output": 698348,
-   "cache_read": 122557346,
-   "cache_write": 4093470,
-   "cost": 62.74
+   "calls": 1041,
+   "input": 49229,
+   "output": 704718,
+   "cache_read": 122833640,
+   "cache_write": 4133894,
+   "cost": 63.07
   },
   {
    "model": "qwen36-moe-64k:latest",
@@ -33,18 +33,18 @@
    "cost": 0
   }
  ],
- "cloud_cost_month": 62.74,
- "cloud_tokens_month": 127396740,
+ "cloud_cost_month": 63.07,
+ "cloud_tokens_month": 127721481,
  "budget_usd": 20.0,
  "jobs_total": 24,
  "jobs_done": 14,
  "current": null,
  "plan": {
   "weekly_pct": 20,
-  "session_pct": 5,
+  "session_pct": 6,
   "weekly_reset": "Mon 4:00 AM",
   "session_reset": "Fri 6:00 AM",
-  "as_of": "Dec 11 2:00 AM",
+  "as_of": "Dec 11 2:06 AM",
   "live": true
  },
  "headline": "Phase 2 under way: job 4 of 14 done (prescription history and refills). Next: patient billing and membership view.",

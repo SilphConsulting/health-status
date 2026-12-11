@@ -1,13 +1,13 @@
 {
- "updated": 1796997258,
+ "updated": 1796997618,
  "gpu": {
   "util": 0,
-  "vram_used": 1009,
+  "vram_used": 1013,
   "vram_total": 12227,
   "temp": 27
  },
  "ram": {
-  "pct": 7
+  "pct": 8
  },
  "ollama_loaded": [],
  "active_model": null,
@@ -40,12 +40,12 @@
  "jobs_done": 24,
  "current": null,
  "plan": {
-  "weekly_pct": 22,
-  "session_pct": 5,
-  "weekly_reset": "Mon 4:00 AM",
-  "session_reset": "Fri 11:00 AM",
-  "as_of": "Dec 11 8:54 AM",
-  "live": true
+  "weekly_pct": 10,
+  "session_pct": 6,
+  "weekly_reset": "Mon 3:59 AM",
+  "as_of": "Dec 9 7:47 PM",
+  "live": false,
+  "err": "HTTPError: HTTP Error 401: Unauthorized"
  },
  "headline": "Phase 2 complete: all 14 jobs done and deployed to the private staging preview. 181 app tests and 32 rules tests pass.",
  "blockers": [],

@@ -1,5 +1,5 @@
 {
- "headline": "Phase 2 under way: job 1 of 14 done (data now persists). Next: security rules and audit trail.",
+ "headline": "Phase 2 under way: job 2 of 14 done (per-role security rules and audit trail). Next: phone number and contact data.",
  "blockers": [],
  "jobs": [
   {
@@ -69,7 +69,8 @@
   },
   {
    "name": "Phase 2 - 2: Security rules v2 and audit trail",
-   "status": "todo",
+   "status": "done",
+   "started": 1797000400,
    "est_minutes": 60
   },
   {
@@ -163,6 +164,7 @@
   "Dec 10: New visual theme across patient, physician and admin screens; fonts bundled, no third-party font loading.",
   "Dec 10: Phase 2 plan written (14 jobs). Google billing linked to the Firebase project. Build worker switched to Phase 2.",
   "Dec 10: Phase 2 job 1 done: visits, decisions and pharmacy choice now survive a reload (saved in the local emulator), with a reset-to-demo command. 73 app tests and 23 rules tests pass."
+  ,"Dec 11: Phase 2 job 2 done: per-role security rules for messages, prescriptions, provider records, pharmacist and an append-only audit trail (admins cannot read clinical content); app records view, claim, prescribe, decline and pharmacy changes with no patient text. 76 app tests and 31 rules tests pass."
  ],
  "plan": {
   "weekly_pct": 10,

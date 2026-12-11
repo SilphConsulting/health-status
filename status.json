@@ -1,26 +1,26 @@
 {
- "updated": 1796966658,
+ "updated": 1796966888,
  "gpu": {
   "util": 0,
-  "vram_used": 1055,
+  "vram_used": 1057,
   "vram_total": 12227,
   "temp": 28
  },
  "ram": {
-  "pct": 7
+  "pct": 8
  },
  "ollama_loaded": [],
- "active_model": null,
+ "active_model": "claude-sonnet-5-5",
  "usage_month": [
   {
    "model": "claude-sonnet-5-5",
    "provider": "anthropic",
-   "calls": 956,
-   "input": 42525,
-   "output": 643094,
-   "cache_read": 118039949,
-   "cache_write": 3838089,
-   "cost": 59.58
+   "calls": 974,
+   "input": 44194,
+   "output": 656931,
+   "cache_read": 118782551,
+   "cache_write": 3907107,
+   "cost": 60.27
   },
   {
    "model": "qwen36-moe-64k:latest",
@@ -33,29 +33,29 @@
    "cost": 0
   }
  ],
- "cloud_cost_month": 59.58,
- "cloud_tokens_month": 122563657,
+ "cloud_cost_month": 60.27,
+ "cloud_tokens_month": 123390783,
  "budget_usd": 20.0,
  "jobs_total": 24,
- "jobs_done": 11,
+ "jobs_done": 12,
  "current": null,
  "plan": {
   "weekly_pct": 19,
-  "session_pct": 20,
-  "weekly_reset": "Mon 4:00 AM",
-  "session_reset": "Fri 1:00 AM",
-  "as_of": "Dec 11 12:24 AM",
+  "session_pct": 22,
+  "weekly_reset": "Mon 3:59 AM",
+  "session_reset": "Fri 12:59 AM",
+  "as_of": "Dec 11 12:28 AM",
   "live": true
  },
- "headline": "Phase 2 under way: job 1 of 14 done (data now persists). Next: security rules and audit trail.",
+ "headline": "Phase 2 under way: job 2 of 14 done (per-role security rules and audit trail). Next: phone number and contact data.",
  "blockers": [],
  "log": [
-  "Dec 10: Intake now starts with an ID check (test IDs); age and home state come from it, current-state question kept. 60 app tests pass.",
   "Dec 10: Physician can prescribe combinations; review page shows patient name/DOB/address, prescriber license/NPI, pharmacy, SIG, quantity, days supply, refills. Patient sees the Rx, can change pharmacy, and the preference is saved. 65 app tests pass.",
   "Dec 10: Physicians can type SIG abbreviations (1 PO QD, 1 PO BID, 1 ML TOP BID...) that expand to full directions; picking 30, 60 or 90 days fills the quantity from the SIG. 70 app tests pass.",
   "Dec 10: New visual theme across patient, physician and admin screens; fonts bundled, no third-party font loading.",
   "Dec 10: Phase 2 plan written (14 jobs). Google billing linked to the Firebase project. Build worker switched to Phase 2.",
-  "Dec 10: Phase 2 job 1 done: visits, decisions and pharmacy choice now survive a reload (saved in the local emulator), with a reset-to-demo command. 73 app tests and 23 rules tests pass."
+  "Dec 10: Phase 2 job 1 done: visits, decisions and pharmacy choice now survive a reload (saved in the local emulator), with a reset-to-demo command. 73 app tests and 23 rules tests pass.",
+  "Dec 11: Phase 2 job 2 done: per-role security rules for messages, prescriptions, provider records, pharmacist and an append-only audit trail (admins cannot read clinical content); app records view, claim, prescribe, decline and pharmacy changes with no patient text. 76 app tests and 31 rules tests pass."
  ],
  "jobs": [
   {
@@ -104,7 +104,7 @@
   },
   {
    "name": "Phase 2 - 2: Security rules v2 and audit trail",
-   "status": "todo"
+   "status": "done"
   },
   {
    "name": "Phase 2 - 3: Phone number and contact data",

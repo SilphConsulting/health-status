@@ -1,8 +1,8 @@
 {
- "updated": 1797026778,
+ "updated": 1797027138,
  "gpu": {
   "util": 0,
-  "vram_used": 1228,
+  "vram_used": 1232,
   "vram_total": 12227,
   "temp": 27
  },
@@ -10,7 +10,7 @@
   "pct": 8
  },
  "ollama_loaded": [],
- "active_model": "claude-sonnet-5-5",
+ "active_model": null,
  "usage_month": [
   {
    "model": "claude-sonnet-5-5",

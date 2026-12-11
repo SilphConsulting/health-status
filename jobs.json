@@ -1,5 +1,5 @@
 {
- "headline": "Phase 2 under way: job 7 of 14 done (provider roster and licenses). Next: clinician onboarding.",
+ "headline": "Phase 2 under way: job 8 of 14 done (clinician onboarding). Next: messaging with routing lanes.",
  "blockers": [],
  "jobs": [
   {
@@ -105,7 +105,8 @@
   },
   {
    "name": "Phase 2 - 8: Clinician onboarding (admin)",
-   "status": "todo",
+   "status": "done",
+   "started": 1797065000,
    "est_minutes": 75
   },
   {
@@ -176,6 +177,7 @@
   ,"Dec 11: Phase 2 job 4 done: patients get a My prescriptions page (signed, sent, filled, shipped from a fake pharmacy feed; refills left; days left) and a Request refill button that lands in the physician queue for approval. 86 app tests and 31 rules tests pass."
   ,"Dec 11: Phase 2 job 6 done: patients choose a shipping address after picking a pharmacy; a PO box or an address different from the ID needs a (fake) text code and flags the visit for pharmacist review, addresses outside served states are refused, and the physician page shows it. 101 app tests and 31 rules tests pass."
   ,"Dec 11: Phase 2 job 7 done: license records per state with expiry, renewal alerts, and new assignments pause automatically when a license is expired, missing or the provider is not approved; providers see their own licenses and patients, admin sees all providers (counts only for patients). 109 app tests pass."
+  ,"Dec 11: Phase 2 job 8 done: admin can onboard a new physician or NP with a document checklist, license, 10-digit NPI and an agreement placeholder (draft, sent, signed); approval is blocked until all is complete, and until approved no visits are assigned. 115 app tests pass."
  ],
  "plan": {
   "weekly_pct": 10,

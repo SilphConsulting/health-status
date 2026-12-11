@@ -1,8 +1,8 @@
 {
- "updated": 1796969178,
+ "updated": 1796969538,
  "gpu": {
   "util": 0,
-  "vram_used": 1088,
+  "vram_used": 1094,
   "vram_total": 12227,
   "temp": 28
  },
@@ -10,7 +10,7 @@
   "pct": 7
  },
  "ollama_loaded": [],
- "active_model": "claude-sonnet-5-5",
+ "active_model": null,
  "usage_month": [
   {
    "model": "claude-sonnet-5-5",
@@ -44,7 +44,7 @@
   "session_pct": 3,
   "weekly_reset": "Mon 4:00 AM",
   "session_reset": "Fri 6:00 AM",
-  "as_of": "Dec 11 1:06 AM",
+  "as_of": "Dec 11 1:12 AM",
   "live": true
  },
  "headline": "Phase 2 under way: job 3 of 14 done (phone number and contact data). Next: prescription history and refills.",

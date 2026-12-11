@@ -1,8 +1,8 @@
 {
- "updated": 1796951178,
+ "updated": 1796951538,
  "gpu": {
   "util": 0,
-  "vram_used": 1164,
+  "vram_used": 1200,
   "vram_total": 12227,
   "temp": 29
  },
@@ -10,17 +10,17 @@
   "pct": 7
  },
  "ollama_loaded": [],
- "active_model": null,
+ "active_model": "claude-sonnet-5-5",
  "usage_month": [
   {
    "model": "claude-sonnet-5-5",
    "provider": "anthropic",
-   "calls": 842,
-   "input": 34429,
-   "output": 521634,
-   "cache_read": 98570809,
-   "cache_write": 3228619,
-   "cost": 49.61
+   "calls": 845,
+   "input": 35677,
+   "output": 522051,
+   "cache_read": 98614554,
+   "cache_write": 3254701,
+   "cost": 49.73
   },
   {
    "model": "qwen36-moe-64k:latest",
@@ -33,19 +33,19 @@
    "cost": 0
   }
  ],
- "cloud_cost_month": 49.61,
- "cloud_tokens_month": 102355491,
+ "cloud_cost_month": 49.73,
+ "cloud_tokens_month": 102426983,
  "budget_usd": 20.0,
  "jobs_total": 10,
  "jobs_done": 10,
  "current": null,
  "plan": {
-  "weekly_pct": 10,
-  "session_pct": 6,
-  "weekly_reset": "Mon 3:59 AM",
-  "as_of": "Dec 9 7:47 PM",
-  "live": false,
-  "err": "TypeError: fromisoformat: argument must be str"
+  "weekly_pct": 17,
+  "session_pct": 0,
+  "weekly_reset": "Mon 4:00 AM",
+  "session_reset": "Fri 1:00 AM",
+  "as_of": "Dec 10 8:12 PM",
+  "live": true
  },
  "headline": "Premium look added (ivory and ink, serif headings, minimal). 70 tests pass. Staging updated.",
  "blockers": [],

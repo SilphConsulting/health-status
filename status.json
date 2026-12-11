@@ -1,8 +1,8 @@
 {
- "updated": 1796964138,
+ "updated": 1796964498,
  "gpu": {
   "util": 0,
-  "vram_used": 1025,
+  "vram_used": 1030,
   "vram_total": 12227,
   "temp": 28
  },
@@ -44,7 +44,7 @@
   "session_pct": 17,
   "weekly_reset": "Mon 4:00 AM",
   "session_reset": "Fri 1:00 AM",
-  "as_of": "Dec 10 11:42 PM",
+  "as_of": "Dec 10 11:48 PM",
   "live": true
  },
  "headline": "Phase 2 build queued: 14 jobs (security, prescriptions history, provider and pharmacist portals, live data). Beta complete.",

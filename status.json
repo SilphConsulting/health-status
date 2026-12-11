@@ -1,26 +1,26 @@
 {
- "updated": 1796980338,
+ "updated": 1796980635,
  "gpu": {
   "util": 0,
-  "vram_used": 1245,
+  "vram_used": 1251,
   "vram_total": 12227,
-  "temp": 27
+  "temp": 28
  },
  "ram": {
-  "pct": 7
+  "pct": 9
  },
  "ollama_loaded": [],
- "active_model": null,
+ "active_model": "claude-sonnet-5-5",
  "usage_month": [
   {
    "model": "claude-sonnet-5-5",
    "provider": "anthropic",
-   "calls": 1103,
-   "input": 54252,
-   "output": 748469,
-   "cache_read": 125628294,
-   "cache_write": 4338379,
-   "cost": 65.35
+   "calls": 1117,
+   "input": 55913,
+   "output": 764143,
+   "cache_read": 126138204,
+   "cache_write": 4396625,
+   "cost": 65.96
   },
   {
    "model": "qwen36-moe-64k:latest",
@@ -33,29 +33,29 @@
    "cost": 0
   }
  ],
- "cloud_cost_month": 65.35,
- "cloud_tokens_month": 130769394,
+ "cloud_cost_month": 65.96,
+ "cloud_tokens_month": 131354885,
  "budget_usd": 20.0,
  "jobs_total": 24,
- "jobs_done": 18,
+ "jobs_done": 19,
  "current": null,
  "plan": {
   "weekly_pct": 21,
-  "session_pct": 12,
-  "weekly_reset": "Mon 4:00 AM",
-  "session_reset": "Fri 6:00 AM",
-  "as_of": "Dec 11 4:12 AM",
+  "session_pct": 14,
+  "weekly_reset": "Mon 3:59 AM",
+  "session_reset": "Fri 5:59 AM",
+  "as_of": "Dec 11 4:17 AM",
   "live": true
  },
- "headline": "Phase 2 under way: job 8 of 14 done (clinician onboarding). Next: messaging with routing lanes.",
+ "headline": "Phase 2 under way: job 9 of 14 done (messaging with routing lanes). Next: pharmacist role and portal.",
  "blockers": [],
  "log": [
-  "Dec 11: Phase 2 job 2 done: per-role security rules for messages, prescriptions, provider records, pharmacist and an append-only audit trail (admins cannot read clinical content); app records view, claim, prescribe, decline and pharmacy changes with no patient text. 76 app tests and 31 rules tests pass.",
   "Dec 11: Phase 2 job 5 done: patients get a Billing and membership page (first-visit fee plus monthly plan from config, 'charged only after physician approves' wording, payment history with neutral receipts, one-tap pause and cancel). Prices stay unset until Bruno decides. 91 app tests pass.",
   "Dec 11: Phase 2 job 4 done: patients get a My prescriptions page (signed, sent, filled, shipped from a fake pharmacy feed; refills left; days left) and a Request refill button that lands in the physician queue for approval. 86 app tests and 31 rules tests pass.",
   "Dec 11: Phase 2 job 6 done: patients choose a shipping address after picking a pharmacy; a PO box or an address different from the ID needs a (fake) text code and flags the visit for pharmacist review, addresses outside served states are refused, and the physician page shows it. 101 app tests and 31 rules tests pass.",
   "Dec 11: Phase 2 job 7 done: license records per state with expiry, renewal alerts, and new assignments pause automatically when a license is expired, missing or the provider is not approved; providers see their own licenses and patients, admin sees all providers (counts only for patients). 109 app tests pass.",
-  "Dec 11: Phase 2 job 8 done: admin can onboard a new physician or NP with a document checklist, license, 10-digit NPI and an agreement placeholder (draft, sent, signed); approval is blocked until all is complete, and until approved no visits are assigned. 115 app tests pass."
+  "Dec 11: Phase 2 job 8 done: admin can onboard a new physician or NP with a document checklist, license, 10-digit NPI and an agreement placeholder (draft, sent, signed); approval is blocked until all is complete, and until approved no visits are assigned. 115 app tests pass.",
+  "Dec 11: Phase 2 job 9 done: patients can message their care team by category; rules route each message to physician, pharmacist, pharmacy or customer service, red-flag words show a 911 banner and page the physician, every handoff is recorded, response-time targets stay unset until owners choose. 133 app tests pass."
  ],
  "jobs": [
   {
@@ -132,7 +132,7 @@
   },
   {
    "name": "Phase 2 - 9: Messaging with routing lanes",
-   "status": "todo"
+   "status": "done"
   },
   {
    "name": "Phase 2 - 10: Pharmacist role and portal",

@@ -1,5 +1,5 @@
 {
- "headline": "Phase 2 under way: job 4 of 14 done (prescription history and refills). Next: patient billing and membership view.",
+ "headline": "Phase 2 under way: job 5 of 14 done (billing and membership view). Next: shipping address safeguards.",
  "blockers": [],
  "jobs": [
   {
@@ -87,7 +87,8 @@
   },
   {
    "name": "Phase 2 - 5: Patient billing and membership view (sandbox)",
-   "status": "todo",
+   "status": "done",
+   "started": 1797020000,
    "est_minutes": 60
   },
   {
@@ -169,6 +170,7 @@
   "Dec 10: Phase 2 plan written (14 jobs). Google billing linked to the Firebase project. Build worker switched to Phase 2.",
   "Dec 10: Phase 2 job 1 done: visits, decisions and pharmacy choice now survive a reload (saved in the local emulator), with a reset-to-demo command. 73 app tests and 23 rules tests pass."
   ,"Dec 11: Phase 2 job 2 done: per-role security rules for messages, prescriptions, provider records, pharmacist and an append-only audit trail (admins cannot read clinical content); app records view, claim, prescribe, decline and pharmacy changes with no patient text. 76 app tests and 31 rules tests pass."
+  ,"Dec 11: Phase 2 job 5 done: patients get a Billing and membership page (first-visit fee plus monthly plan from config, 'charged only after physician approves' wording, payment history with neutral receipts, one-tap pause and cancel). Prices stay unset until Bruno decides. 91 app tests pass."
   ,"Dec 11: Phase 2 job 4 done: patients get a My prescriptions page (signed, sent, filled, shipped from a fake pharmacy feed; refills left; days left) and a Request refill button that lands in the physician queue for approval. 86 app tests and 31 rules tests pass."
  ],
  "plan": {

@@ -1,5 +1,5 @@
 {
- "updated": 1796976738,
+ "updated": 1796976739,
  "gpu": {
   "util": 0,
   "vram_used": 1192,
@@ -42,8 +42,8 @@
  "plan": {
   "weekly_pct": 21,
   "session_pct": 11,
-  "weekly_reset": "Mon 3:59 AM",
-  "session_reset": "Fri 5:59 AM",
+  "weekly_reset": "Mon 4:00 AM",
+  "session_reset": "Fri 6:00 AM",
   "as_of": "Dec 11 3:12 AM",
   "live": true
  },

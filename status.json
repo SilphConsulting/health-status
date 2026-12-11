@@ -1,16 +1,16 @@
 {
- "updated": 1797032178,
+ "updated": 1797032538,
  "gpu": {
   "util": 0,
-  "vram_used": 1310,
+  "vram_used": 1311,
   "vram_total": 12227,
   "temp": 27
  },
  "ram": {
-  "pct": 7
+  "pct": 8
  },
  "ollama_loaded": [],
- "active_model": "claude-sonnet-5-5",
+ "active_model": null,
  "usage_month": [
   {
    "model": "claude-sonnet-5-5",
@@ -44,7 +44,7 @@
   "session_pct": 10,
   "weekly_reset": "Mon 4:00 AM",
   "session_reset": "Fri 9:10 PM",
-  "as_of": "Dec 11 6:36 PM",
+  "as_of": "Dec 11 6:42 PM",
   "live": true
  },
  "headline": "Phase 2 complete: all 14 jobs done and deployed to the private staging preview. 181 app tests and 32 rules tests pass.",

@@ -1,13 +1,13 @@
 {
- "updated": 1796956218,
+ "updated": 1796956578,
  "gpu": {
   "util": 0,
-  "vram_used": 1167,
+  "vram_used": 1168,
   "vram_total": 12227,
-  "temp": 31
+  "temp": 29
  },
  "ram": {
-  "pct": 7
+  "pct": 6
  },
  "ollama_loaded": [],
  "active_model": "claude-sonnet-5-5",
@@ -44,7 +44,7 @@
   "session_pct": 4,
   "weekly_reset": "Mon 4:00 AM",
   "session_reset": "Fri 1:00 AM",
-  "as_of": "Dec 10 9:30 PM",
+  "as_of": "Dec 10 9:36 PM",
   "live": true
  },
  "headline": "Premium look added (ivory and ink, serif headings, minimal). 70 tests pass. Staging updated.",

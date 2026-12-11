@@ -1,5 +1,5 @@
 {
- "updated": 1796986803,
+ "updated": 1796986819,
  "gpu": {
   "util": 0,
   "vram_used": 1035,
@@ -15,12 +15,12 @@
   {
    "model": "claude-sonnet-5-5",
    "provider": "anthropic",
-   "calls": 1207,
-   "input": 60992,
-   "output": 829900,
-   "cache_read": 131676188,
-   "cache_write": 4664987,
-   "cost": 69.63
+   "calls": 1208,
+   "input": 60994,
+   "output": 830347,
+   "cache_read": 131768013,
+   "cache_write": 4666241,
+   "cost": 69.67
   },
   {
    "model": "qwen36-moe-64k:latest",
@@ -33,19 +33,19 @@
    "cost": 0
   }
  ],
- "cloud_cost_month": 69.63,
- "cloud_tokens_month": 137232067,
+ "cloud_cost_month": 69.67,
+ "cloud_tokens_month": 137325595,
  "budget_usd": 20.0,
  "jobs_total": 24,
  "jobs_done": 22,
  "current": null,
  "plan": {
-  "weekly_pct": 10,
-  "session_pct": 6,
+  "weekly_pct": 22,
+  "session_pct": 0,
   "weekly_reset": "Mon 3:59 AM",
-  "as_of": "Dec 9 7:47 PM",
-  "live": false,
-  "err": "TypeError: fromisoformat: argument must be str"
+  "session_reset": "Fri 10:59 AM",
+  "as_of": "Dec 11 6:00 AM",
+  "live": true
  },
  "headline": "Phase 2 under way: job 12 of 14 done (security hardening in the app). Next: troubleshooting tools.",
  "blockers": [],

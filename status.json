@@ -1,8 +1,8 @@
 {
- "updated": 1796988618,
+ "updated": 1796988741,
  "gpu": {
   "util": 0,
-  "vram_used": 1054,
+  "vram_used": 1057,
   "vram_total": 12227,
   "temp": 27
  },
@@ -10,17 +10,17 @@
   "pct": 8
  },
  "ollama_loaded": [],
- "active_model": null,
+ "active_model": "claude-sonnet-5-5",
  "usage_month": [
   {
    "model": "claude-sonnet-5-5",
    "provider": "anthropic",
-   "calls": 1208,
-   "input": 60994,
-   "output": 830347,
-   "cache_read": 131768013,
-   "cache_write": 4666241,
-   "cost": 69.67
+   "calls": 1230,
+   "input": 62671,
+   "output": 844252,
+   "cache_read": 132832813,
+   "cache_write": 4736051,
+   "cost": 70.46
   },
   {
    "model": "qwen36-moe-64k:latest",
@@ -33,28 +33,28 @@
    "cost": 0
   }
  ],
- "cloud_cost_month": 69.67,
- "cloud_tokens_month": 137325595,
+ "cloud_cost_month": 70.46,
+ "cloud_tokens_month": 138475787,
  "budget_usd": 20.0,
  "jobs_total": 24,
- "jobs_done": 22,
+ "jobs_done": 23,
  "current": null,
  "plan": {
   "weekly_pct": 22,
-  "session_pct": 0,
+  "session_pct": 2,
   "weekly_reset": "Mon 4:00 AM",
   "session_reset": "Fri 11:00 AM",
-  "as_of": "Dec 11 6:30 AM",
+  "as_of": "Dec 11 6:32 AM",
   "live": true
  },
- "headline": "Phase 2 under way: job 12 of 14 done (security hardening in the app). Next: troubleshooting tools.",
+ "headline": "Phase 2 under way: job 13 of 14 done (troubleshooting tools). Next: Phase 2 staging deploy and audit.",
  "blockers": [],
  "log": [
-  "Dec 11: Phase 2 job 6 done: patients choose a shipping address after picking a pharmacy; a PO box or an address different from the ID needs a (fake) text code and flags the visit for pharmacist review, addresses outside served states are refused, and the physician page shows it. 101 app tests and 31 rules tests pass.",
   "Dec 11: Phase 2 job 7 done: license records per state with expiry, renewal alerts, and new assignments pause automatically when a license is expired, missing or the provider is not approved; providers see their own licenses and patients, admin sees all providers (counts only for patients). 109 app tests pass.",
   "Dec 11: Phase 2 job 8 done: admin can onboard a new physician or NP with a document checklist, license, 10-digit NPI and an agreement placeholder (draft, sent, signed); approval is blocked until all is complete, and until approved no visits are assigned. 115 app tests pass.",
   "Dec 11: Phase 2 job 9 done: patients can message their care team by category; rules route each message to physician, pharmacist, pharmacy or customer service, red-flag words show a 911 banner and page the physician, every handoff is recorded, response-time targets stay unset until owners choose. 133 app tests pass.",
   "Dec 11: Phase 2 job 10 done: pharmacist role and portal. Pharmacists see only medication questions from states where they are licensed, use editable reply helpers (unfilled blanks are refused), replies are labeled with the state license, and anything that could change treatment goes to the physician with the reason recorded. Physician gets a patient messages list. 145 app tests and 32 rules tests pass.",
+  "Dec 11: Phase 2 job 13 done: admins get Support tools (admin-only): per-visit timeline and step-by-step replay built from the audit trail, one-tap reset of test accounts and demo data, and error reports with no patient data. 181 app tests pass.",
   "Dec 11: Phase 2 job 11 done: a fake pharmacy feed now sends refill requests (into the physician refill queue, never auto-approved), status updates (forward only) and questions (physician queue, hidden from patients; drug-detail ones open to a licensed pharmacist for an internal note). 153 app tests pass."
  ],
  "jobs": [
@@ -148,7 +148,7 @@
   },
   {
    "name": "Phase 2 - 13: Troubleshooting tools",
-   "status": "todo"
+   "status": "done"
   },
   {
    "name": "Phase 2 - 14: Phase 2 staging deploy and audit",

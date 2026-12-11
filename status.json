@@ -1,8 +1,8 @@
 {
- "updated": 1796989338,
+ "updated": 1796989698,
  "gpu": {
   "util": 0,
-  "vram_used": 1065,
+  "vram_used": 1069,
   "vram_total": 12227,
   "temp": 27
  },
@@ -10,7 +10,7 @@
   "pct": 7
  },
  "ollama_loaded": [],
- "active_model": "claude-sonnet-5-5",
+ "active_model": null,
  "usage_month": [
   {
    "model": "claude-sonnet-5-5",
@@ -44,7 +44,7 @@
   "session_pct": 3,
   "weekly_reset": "Mon 4:00 AM",
   "session_reset": "Fri 11:00 AM",
-  "as_of": "Dec 11 6:42 AM",
+  "as_of": "Dec 11 6:48 AM",
   "live": true
  },
  "headline": "Phase 2 under way: job 13 of 14 done (troubleshooting tools). Next: Phase 2 staging deploy and audit.",

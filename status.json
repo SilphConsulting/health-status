@@ -1,13 +1,13 @@
 {
- "updated": 1796970258,
+ "updated": 1796970618,
  "gpu": {
   "util": 0,
-  "vram_used": 1133,
+  "vram_used": 1136,
   "vram_total": 12227,
   "temp": 28
  },
  "ram": {
-  "pct": 7
+  "pct": 6
  },
  "ollama_loaded": [],
  "active_model": null,
@@ -44,7 +44,7 @@
   "session_pct": 3,
   "weekly_reset": "Mon 4:00 AM",
   "session_reset": "Fri 6:00 AM",
-  "as_of": "Dec 11 1:24 AM",
+  "as_of": "Dec 11 1:30 AM",
   "live": true
  },
  "headline": "Phase 2 under way: job 3 of 14 done (phone number and contact data). Next: prescription history and refills.",

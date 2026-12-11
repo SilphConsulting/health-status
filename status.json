@@ -1,13 +1,13 @@
 {
- "updated": 1796968818,
+ "updated": 1796968848,
  "gpu": {
   "util": 0,
-  "vram_used": 1079,
+  "vram_used": 1081,
   "vram_total": 12227,
   "temp": 28
  },
  "ram": {
-  "pct": 9
+  "pct": 8
  },
  "ollama_loaded": [],
  "active_model": "claude-sonnet-5-5",
@@ -15,12 +15,12 @@
   {
    "model": "claude-sonnet-5-5",
    "provider": "anthropic",
-   "calls": 998,
-   "input": 45877,
-   "output": 675361,
-   "cache_read": 120258938,
-   "cache_write": 3988576,
-   "cost": 61.3
+   "calls": 1003,
+   "input": 45887,
+   "output": 676763,
+   "cache_read": 120672899,
+   "cache_write": 3992817,
+   "cost": 61.46
   },
   {
    "model": "qwen36-moe-64k:latest",
@@ -33,25 +33,25 @@
    "cost": 0
   }
  ],
- "cloud_cost_month": 61.3,
- "cloud_tokens_month": 124968752,
+ "cloud_cost_month": 61.46,
+ "cloud_tokens_month": 125388366,
  "budget_usd": 20.0,
  "jobs_total": 24,
- "jobs_done": 12,
+ "jobs_done": 13,
  "current": null,
  "plan": {
-  "weekly_pct": 10,
-  "session_pct": 6,
-  "weekly_reset": "Mon 3:59 AM",
-  "as_of": "Dec 9 7:47 PM",
-  "live": false,
-  "err": "TypeError: fromisoformat: argument must be str"
+  "weekly_pct": 19,
+  "session_pct": 0,
+  "weekly_reset": "Mon 4:00 AM",
+  "session_reset": "Fri 6:00 AM",
+  "as_of": "Dec 11 1:00 AM",
+  "live": true
  },
- "headline": "Phase 2 under way: job 2 of 14 done (per-role security rules and audit trail). Next: phone number and contact data.",
+ "headline": "Phase 2 under way: job 3 of 14 done (phone number and contact data). Next: prescription history and refills.",
  "blockers": [],
  "log": [
-  "Dec 10: Physician can prescribe combinations; review page shows patient name/DOB/address, prescriber license/NPI, pharmacy, SIG, quantity, days supply, refills. Patient sees the Rx, can change pharmacy, and the preference is saved. 65 app tests pass.",
   "Dec 10: Physicians can type SIG abbreviations (1 PO QD, 1 PO BID, 1 ML TOP BID...) that expand to full directions; picking 30, 60 or 90 days fills the quantity from the SIG. 70 app tests pass.",
+  "Dec 11: Phase 2 job 3 done: patient mobile number is asked after the ID check (validated US format), shown to the physician, carried onto the prescription, and an order without a valid phone is refused; prescriber callback phone is an empty placeholder until chosen. 78 app tests pass.",
   "Dec 10: New visual theme across patient, physician and admin screens; fonts bundled, no third-party font loading.",
   "Dec 10: Phase 2 plan written (14 jobs). Google billing linked to the Firebase project. Build worker switched to Phase 2.",
   "Dec 10: Phase 2 job 1 done: visits, decisions and pharmacy choice now survive a reload (saved in the local emulator), with a reset-to-demo command. 73 app tests and 23 rules tests pass.",
@@ -108,7 +108,7 @@
   },
   {
    "name": "Phase 2 - 3: Phone number and contact data",
-   "status": "todo"
+   "status": "done"
   },
   {
    "name": "Phase 2 - 4: Patient prescription history and refills",

@@ -1,5 +1,5 @@
 {
- "headline": "Phase 2 under way: job 9 of 14 done (messaging with routing lanes). Next: pharmacist role and portal.",
+ "headline": "Phase 2 under way: job 10 of 14 done (pharmacist role and portal). Next: pharmacy messages back to us.",
  "blockers": [],
  "jobs": [
   {
@@ -117,7 +117,8 @@
   },
   {
    "name": "Phase 2 - 10: Pharmacist role and portal",
-   "status": "todo",
+   "status": "done",
+   "started": 1797000000,
    "est_minutes": 90
   },
   {
@@ -180,6 +181,7 @@
   ,"Dec 11: Phase 2 job 7 done: license records per state with expiry, renewal alerts, and new assignments pause automatically when a license is expired, missing or the provider is not approved; providers see their own licenses and patients, admin sees all providers (counts only for patients). 109 app tests pass."
   ,"Dec 11: Phase 2 job 8 done: admin can onboard a new physician or NP with a document checklist, license, 10-digit NPI and an agreement placeholder (draft, sent, signed); approval is blocked until all is complete, and until approved no visits are assigned. 115 app tests pass."
   ,"Dec 11: Phase 2 job 9 done: patients can message their care team by category; rules route each message to physician, pharmacist, pharmacy or customer service, red-flag words show a 911 banner and page the physician, every handoff is recorded, response-time targets stay unset until owners choose. 133 app tests pass."
+  ,"Dec 11: Phase 2 job 10 done: pharmacist role and portal. Pharmacists see only medication questions from states where they are licensed, use editable reply helpers (unfilled blanks are refused), replies are labeled with the state license, and anything that could change treatment goes to the physician with the reason recorded. Physician gets a patient messages list. 145 app tests and 32 rules tests pass."
  ],
  "plan": {
   "weekly_pct": 10,

@@ -1,13 +1,13 @@
 {
- "updated": 1796968458,
+ "updated": 1796968818,
  "gpu": {
   "util": 0,
-  "vram_used": 1075,
+  "vram_used": 1079,
   "vram_total": 12227,
   "temp": 28
  },
  "ram": {
-  "pct": 7
+  "pct": 9
  },
  "ollama_loaded": [],
  "active_model": "claude-sonnet-5-5",
@@ -15,12 +15,12 @@
   {
    "model": "claude-sonnet-5-5",
    "provider": "anthropic",
-   "calls": 976,
-   "input": 44200,
-   "output": 657291,
-   "cache_read": 119174418,
-   "cache_write": 3907230,
-   "cost": 60.4
+   "calls": 998,
+   "input": 45877,
+   "output": 675361,
+   "cache_read": 120258938,
+   "cache_write": 3988576,
+   "cost": 61.3
   },
   {
    "model": "qwen36-moe-64k:latest",
@@ -33,19 +33,19 @@
    "cost": 0
   }
  ],
- "cloud_cost_month": 60.4,
- "cloud_tokens_month": 123783139,
+ "cloud_cost_month": 61.3,
+ "cloud_tokens_month": 124968752,
  "budget_usd": 20.0,
  "jobs_total": 24,
  "jobs_done": 12,
  "current": null,
  "plan": {
-  "weekly_pct": 19,
-  "session_pct": 22,
-  "weekly_reset": "Mon 4:00 AM",
-  "session_reset": "Fri 1:00 AM",
-  "as_of": "Dec 11 12:54 AM",
-  "live": true
+  "weekly_pct": 10,
+  "session_pct": 6,
+  "weekly_reset": "Mon 3:59 AM",
+  "as_of": "Dec 9 7:47 PM",
+  "live": false,
+  "err": "TypeError: fromisoformat: argument must be str"
  },
  "headline": "Phase 2 under way: job 2 of 14 done (per-role security rules and audit trail). Next: phone number and contact data.",
  "blockers": [],

@@ -1,10 +1,10 @@
 {
- "updated": 1796979978,
+ "updated": 1796980338,
  "gpu": {
   "util": 0,
-  "vram_used": 1243,
+  "vram_used": 1245,
   "vram_total": 12227,
-  "temp": 28
+  "temp": 27
  },
  "ram": {
   "pct": 7
@@ -44,7 +44,7 @@
   "session_pct": 12,
   "weekly_reset": "Mon 4:00 AM",
   "session_reset": "Fri 6:00 AM",
-  "as_of": "Dec 11 4:06 AM",
+  "as_of": "Dec 11 4:12 AM",
   "live": true
  },
  "headline": "Phase 2 under way: job 8 of 14 done (clinician onboarding). Next: messaging with routing lanes.",

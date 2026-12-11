@@ -1,8 +1,8 @@
 {
- "updated": 1796988979,
+ "updated": 1796989338,
  "gpu": {
   "util": 0,
-  "vram_used": 1062,
+  "vram_used": 1065,
   "vram_total": 12227,
   "temp": 27
  },
@@ -42,9 +42,9 @@
  "plan": {
   "weekly_pct": 22,
   "session_pct": 3,
-  "weekly_reset": "Mon 3:59 AM",
-  "session_reset": "Fri 10:59 AM",
-  "as_of": "Dec 11 6:36 AM",
+  "weekly_reset": "Mon 4:00 AM",
+  "session_reset": "Fri 11:00 AM",
+  "as_of": "Dec 11 6:42 AM",
   "live": true
  },
  "headline": "Phase 2 under way: job 13 of 14 done (troubleshooting tools). Next: Phase 2 staging deploy and audit.",

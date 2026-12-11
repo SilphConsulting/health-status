@@ -1,8 +1,8 @@
 {
- "updated": 1796967019,
+ "updated": 1796967378,
  "gpu": {
   "util": 0,
-  "vram_used": 1061,
+  "vram_used": 1064,
   "vram_total": 12227,
   "temp": 28
  },
@@ -42,9 +42,9 @@
  "plan": {
   "weekly_pct": 19,
   "session_pct": 22,
-  "weekly_reset": "Mon 3:59 AM",
-  "session_reset": "Fri 12:59 AM",
-  "as_of": "Dec 11 12:30 AM",
+  "weekly_reset": "Mon 4:00 AM",
+  "session_reset": "Fri 1:00 AM",
+  "as_of": "Dec 11 12:36 AM",
   "live": true
  },
  "headline": "Phase 2 under way: job 2 of 14 done (per-role security rules and audit trail). Next: phone number and contact data.",

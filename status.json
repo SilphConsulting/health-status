@@ -1,13 +1,13 @@
 {
- "updated": 1796964858,
+ "updated": 1796964916,
  "gpu": {
   "util": 0,
-  "vram_used": 1037,
+  "vram_used": 1038,
   "vram_total": 12227,
-  "temp": 28
+  "temp": 29
  },
  "ram": {
-  "pct": 8
+  "pct": 7
  },
  "ollama_loaded": [],
  "active_model": "claude-sonnet-5-5",
@@ -15,12 +15,12 @@
   {
    "model": "claude-sonnet-5-5",
    "provider": "anthropic",
-   "calls": 943,
-   "input": 42497,
-   "output": 637806,
-   "cache_read": 116387347,
-   "cache_write": 3823901,
-   "cost": 58.95
+   "calls": 952,
+   "input": 42515,
+   "output": 641685,
+   "cache_read": 117001948,
+   "cache_write": 3835627,
+   "cost": 59.24
   },
   {
    "model": "qwen36-moe-64k:latest",
@@ -33,29 +33,29 @@
    "cost": 0
   }
  ],
- "cloud_cost_month": 58.95,
- "cloud_tokens_month": 120891551,
+ "cloud_cost_month": 59.24,
+ "cloud_tokens_month": 121521775,
  "budget_usd": 20.0,
  "jobs_total": 24,
- "jobs_done": 10,
+ "jobs_done": 11,
  "current": null,
  "plan": {
   "weekly_pct": 19,
   "session_pct": 19,
   "weekly_reset": "Mon 3:59 AM",
   "session_reset": "Fri 12:59 AM",
-  "as_of": "Dec 10 11:54 PM",
+  "as_of": "Dec 10 11:55 PM",
   "live": true
  },
- "headline": "Phase 2 build queued: 14 jobs (security, prescriptions history, provider and pharmacist portals, live data). Beta complete.",
+ "headline": "Phase 2 under way: job 1 of 14 done (data now persists). Next: security rules and audit trail.",
  "blockers": [],
  "log": [
-  "Dec 10: Wired end to end. Patient: questions, photos, consent, sandbox payment, status screen. Physician: visit page with plain-language flags, claim, approve or decline. Patient sees the decision. Admin home. Sign-in polish. 56 app tests pass (3 end-to-end).",
   "Dec 10: Intake now starts with an ID check (test IDs); age and home state come from it, current-state question kept. 60 app tests pass.",
   "Dec 10: Physician can prescribe combinations; review page shows patient name/DOB/address, prescriber license/NPI, pharmacy, SIG, quantity, days supply, refills. Patient sees the Rx, can change pharmacy, and the preference is saved. 65 app tests pass.",
   "Dec 10: Physicians can type SIG abbreviations (1 PO QD, 1 PO BID, 1 ML TOP BID...) that expand to full directions; picking 30, 60 or 90 days fills the quantity from the SIG. 70 app tests pass.",
   "Dec 10: New visual theme across patient, physician and admin screens; fonts bundled, no third-party font loading.",
-  "Dec 10: Phase 2 plan written (14 jobs). Google billing linked to the Firebase project. Build worker switched to Phase 2."
+  "Dec 10: Phase 2 plan written (14 jobs). Google billing linked to the Firebase project. Build worker switched to Phase 2.",
+  "Dec 10: Phase 2 job 1 done: visits, decisions and pharmacy choice now survive a reload (saved in the local emulator), with a reset-to-demo command. 73 app tests and 23 rules tests pass."
  ],
  "jobs": [
   {
@@ -100,7 +100,7 @@
   },
   {
    "name": "Phase 2 - 1: Persistence on the emulator",
-   "status": "todo"
+   "status": "done"
   },
   {
    "name": "Phase 2 - 2: Security rules v2 and audit trail",

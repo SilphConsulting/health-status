@@ -1,13 +1,13 @@
 {
- "updated": 1796984298,
+ "updated": 1796984658,
  "gpu": {
   "util": 0,
-  "vram_used": 1293,
+  "vram_used": 1270,
   "vram_total": 12227,
   "temp": 27
  },
  "ram": {
-  "pct": 7
+  "pct": 8
  },
  "ollama_loaded": [],
  "active_model": null,
@@ -44,7 +44,7 @@
   "session_pct": 17,
   "weekly_reset": "Mon 4:00 AM",
   "session_reset": "Fri 6:00 AM",
-  "as_of": "Dec 11 5:18 AM",
+  "as_of": "Dec 11 5:24 AM",
   "live": true
  },
  "headline": "Phase 2 under way: job 10 of 14 done (pharmacist role and portal). Next: pharmacy messages back to us.",

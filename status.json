@@ -1,13 +1,13 @@
 {
- "updated": 1797048738,
+ "updated": 1797049098,
  "gpu": {
-  "util": 22,
-  "vram_used": 11190,
+  "util": 27,
+  "vram_used": 11189,
   "vram_total": 12227,
   "temp": 44
  },
  "ram": {
-  "pct": 17
+  "pct": 23
  },
  "ollama_loaded": [
   "qwen36-moe-64k:latest"
@@ -46,7 +46,7 @@
   "session_pct": 7,
   "weekly_reset": "Mon 4:00 AM",
   "session_reset": "Sat 2:10 AM",
-  "as_of": "Dec 11 11:12 PM",
+  "as_of": "Dec 11 11:18 PM",
   "live": true
  },
  "headline": "Phase 2 complete: all 14 jobs done and deployed to the private staging preview. 181 app tests and 32 rules tests pass.",

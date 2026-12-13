@@ -1,8 +1,8 @@
 {
- "updated": 1797137298,
+ "updated": 1797137658,
  "gpu": {
   "util": 0,
-  "vram_used": 1049,
+  "vram_used": 1057,
   "vram_total": 12227,
   "temp": 26
  },
@@ -42,9 +42,9 @@
  "plan": {
   "weekly_pct": 30,
   "session_pct": 1,
-  "weekly_reset": "Mon 3:59 AM",
-  "session_reset": "Sun 3:49 AM",
-  "as_of": "Dec 12 11:48 PM",
+  "weekly_reset": "Mon 4:00 AM",
+  "session_reset": "Sun 3:50 AM",
+  "as_of": "Dec 12 11:54 PM",
   "live": true
  },
  "headline": "Phase 2 complete: all 14 jobs done and deployed to the private staging preview. 181 app tests and 32 rules tests pass.",

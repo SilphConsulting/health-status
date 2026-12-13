@@ -1,8 +1,8 @@
 {
- "updated": 1797174738,
+ "updated": 1797175098,
  "gpu": {
   "util": 0,
-  "vram_used": 1182,
+  "vram_used": 1184,
   "vram_total": 12227,
   "temp": 26
  },
@@ -10,17 +10,17 @@
   "pct": 6
  },
  "ollama_loaded": [],
- "active_model": null,
+ "active_model": "claude-sonnet-5-5",
  "usage_month": [
   {
    "model": "claude-sonnet-5-5",
    "provider": "anthropic",
-   "calls": 1859,
-   "input": 225852,
-   "output": 1033660,
-   "cache_read": 176461425,
-   "cache_write": 9253838,
-   "cost": 103.82
+   "calls": 1863,
+   "input": 227494,
+   "output": 1034308,
+   "cache_read": 176531855,
+   "cache_write": 9284538,
+   "cost": 103.97
   },
   {
    "model": "qwen36-moe-64k:latest",
@@ -33,19 +33,19 @@
    "cost": 0
   }
  ],
- "cloud_cost_month": 103.82,
- "cloud_tokens_month": 186974775,
+ "cloud_cost_month": 103.97,
+ "cloud_tokens_month": 187078195,
  "budget_usd": 20.0,
  "jobs_total": 24,
  "jobs_done": 24,
  "current": null,
  "plan": {
-  "weekly_pct": 10,
+  "weekly_pct": 32,
   "session_pct": 6,
   "weekly_reset": "Mon 3:59 AM",
-  "as_of": "Dec 9 7:47 PM",
-  "live": false,
-  "err": "HTTPError: HTTP Error 401: Unauthorized"
+  "session_reset": "Sun 1:59 PM",
+  "as_of": "Dec 13 10:18 AM",
+  "live": true
  },
  "headline": "Phase 2 complete: all 14 jobs done and deployed to the private staging preview. 181 app tests and 32 rules tests pass.",
  "blockers": [],

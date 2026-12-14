@@ -1,13 +1,13 @@
 {
- "updated": 1797257178,
+ "updated": 1797257538,
  "gpu": {
   "util": 31,
-  "vram_used": 11298,
+  "vram_used": 11305,
   "vram_total": 12227,
-  "temp": 46
+  "temp": 47
  },
  "ram": {
-  "pct": 16
+  "pct": 23
  },
  "ollama_loaded": [
   "qwen36-moe-64k:latest"
@@ -27,10 +27,10 @@
   {
    "model": "qwen36-moe-64k:latest",
    "provider": "custom",
-   "calls": 49,
-   "input": 473603,
-   "output": 58038,
-   "cache_read": 469453,
+   "calls": 54,
+   "input": 520905,
+   "output": 71848,
+   "cache_read": 555104,
    "cache_write": 0,
    "cost": 0
   }
@@ -46,7 +46,7 @@
   "session_pct": 6,
   "weekly_reset": "Mon 3:59 AM",
   "session_reset": "Mon 10:49 AM",
-  "as_of": "Dec 14 9:06 AM",
+  "as_of": "Dec 14 9:12 AM",
   "live": true
  },
  "headline": "Phase 2 complete: all 14 jobs done and deployed to the private staging preview. 181 app tests and 32 rules tests pass.",

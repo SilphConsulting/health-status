@@ -1,8 +1,8 @@
 {
- "updated": 1797207498,
+ "updated": 1797207858,
  "gpu": {
   "util": 0,
-  "vram_used": 990,
+  "vram_used": 997,
   "vram_total": 12227,
   "temp": 28
  },
@@ -40,12 +40,12 @@
  "jobs_done": 24,
  "current": null,
  "plan": {
-  "weekly_pct": 33,
-  "session_pct": 8,
+  "weekly_pct": 10,
+  "session_pct": 6,
   "weekly_reset": "Mon 3:59 AM",
-  "session_reset": "Sun 7:19 PM",
-  "as_of": "Dec 13 7:18 PM",
-  "live": true
+  "as_of": "Dec 9 7:47 PM",
+  "live": false,
+  "err": "TypeError: fromisoformat: argument must be str"
  },
  "headline": "Phase 2 complete: all 14 jobs done and deployed to the private staging preview. 181 app tests and 32 rules tests pass.",
  "blockers": [],

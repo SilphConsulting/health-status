@@ -1,8 +1,8 @@
 {
- "updated": 1797536475,
+ "updated": 1797536835,
  "gpu": {
   "util": 0,
-  "vram_used": 981,
+  "vram_used": 985,
   "vram_total": 12227,
   "temp": 24
  },
@@ -10,17 +10,17 @@
   "pct": 6
  },
  "ollama_loaded": [],
- "active_model": null,
+ "active_model": "claude-sonnet-5-5",
  "usage_month": [
   {
    "model": "claude-sonnet-5-5",
    "provider": "anthropic",
-   "calls": 2264,
-   "input": 368890,
-   "output": 1135623,
-   "cache_read": 191140715,
-   "cache_write": 12833864,
-   "cost": 123.61
+   "calls": 2268,
+   "input": 370532,
+   "output": 1136254,
+   "cache_read": 191211669,
+   "cache_write": 12864727,
+   "cost": 123.76
   },
   {
    "model": "qwen36-moe-64k:latest",
@@ -33,19 +33,19 @@
    "cost": 0
   }
  ],
- "cloud_cost_month": 123.61,
- "cloud_tokens_month": 205479092,
+ "cloud_cost_month": 123.76,
+ "cloud_tokens_month": 205583182,
  "budget_usd": 20.0,
  "jobs_total": 24,
  "jobs_done": 24,
  "current": null,
  "plan": {
-  "weekly_pct": 10,
-  "session_pct": 6,
-  "weekly_reset": "Mon 3:59 AM",
-  "as_of": "Dec 9 7:47 PM",
-  "live": false,
-  "err": "TypeError: fromisoformat: argument must be str"
+  "weekly_pct": 5,
+  "session_pct": 0,
+  "weekly_reset": "Mon 4:00 AM",
+  "session_reset": "Thu 7:40 PM",
+  "as_of": "Dec 17 2:47 PM",
+  "live": true
  },
  "headline": "Phase 2 complete: all 14 jobs done and deployed to the private staging preview. 181 app tests and 32 rules tests pass.",
  "blockers": [],

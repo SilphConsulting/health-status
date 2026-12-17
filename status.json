@@ -1,13 +1,13 @@
 {
- "updated": 1797534315,
+ "updated": 1797534675,
  "gpu": {
   "util": 0,
-  "vram_used": 961,
+  "vram_used": 966,
   "vram_total": 12227,
   "temp": 24
  },
  "ram": {
-  "pct": 7
+  "pct": 6
  },
  "ollama_loaded": [],
  "active_model": null,
@@ -44,7 +44,7 @@
   "session_pct": 5,
   "weekly_reset": "Mon 4:00 AM",
   "session_reset": "Thu 2:20 PM",
-  "as_of": "Dec 17 2:05 PM",
+  "as_of": "Dec 17 2:11 PM",
   "live": true
  },
  "headline": "Phase 2 complete: all 14 jobs done and deployed to the private staging preview. 181 app tests and 32 rules tests pass.",

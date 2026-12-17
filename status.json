@@ -1,8 +1,8 @@
 {
- "updated": 1797544035,
+ "updated": 1797544395,
  "gpu": {
   "util": 0,
-  "vram_used": 786,
+  "vram_used": 789,
   "vram_total": 12227,
   "temp": 25
  },
@@ -10,17 +10,17 @@
   "pct": 6
  },
  "ollama_loaded": [],
- "active_model": null,
+ "active_model": "claude-sonnet-5-5",
  "usage_month": [
   {
    "model": "claude-sonnet-5-5",
    "provider": "anthropic",
-   "calls": 2281,
-   "input": 375462,
-   "output": 1138397,
-   "cache_read": 191417500,
-   "cache_write": 12975127,
-   "cost": 124.28
+   "calls": 2285,
+   "input": 377104,
+   "output": 1139063,
+   "cache_read": 191488458,
+   "cache_write": 13005998,
+   "cost": 124.44
   },
   {
    "model": "qwen36-moe-64k:latest",
@@ -33,8 +33,8 @@
    "cost": 0
   }
  ],
- "cloud_cost_month": 124.28,
- "cloud_tokens_month": 205906486,
+ "cloud_cost_month": 124.44,
+ "cloud_tokens_month": 206010623,
  "budget_usd": 20.0,
  "jobs_total": 24,
  "jobs_done": 24,
@@ -44,7 +44,7 @@
   "session_pct": 3,
   "weekly_reset": "Mon 4:00 AM",
   "session_reset": "Thu 7:40 PM",
-  "as_of": "Dec 17 4:47 PM",
+  "as_of": "Dec 17 4:53 PM",
   "live": true
  },
  "headline": "Phase 2 complete: all 14 jobs done and deployed to the private staging preview. 181 app tests and 32 rules tests pass.",

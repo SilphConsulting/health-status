@@ -1,10 +1,10 @@
 {
- "updated": 1797599475,
+ "updated": 1797599835,
  "gpu": {
   "util": 0,
-  "vram_used": 10907,
+  "vram_used": 10916,
   "vram_total": 12227,
-  "temp": 25
+  "temp": 24
  },
  "ram": {
   "pct": 12
@@ -12,7 +12,7 @@
  "ollama_loaded": [
   "qwen36-moe-64k:latest"
  ],
- "active_model": "qwen36-moe-64k:latest",
+ "active_model": null,
  "usage_month": [
   {
    "model": "claude-sonnet-5-5",
@@ -46,7 +46,7 @@
   "session_pct": 2,
   "weekly_reset": "Mon 4:00 AM",
   "session_reset": "Fri 11:10 AM",
-  "as_of": "Dec 18 8:11 AM",
+  "as_of": "Dec 18 8:17 AM",
   "live": true
  },
  "headline": "Phase 2 complete: all 14 jobs done and deployed to the private staging preview. 181 app tests and 32 rules tests pass.",
